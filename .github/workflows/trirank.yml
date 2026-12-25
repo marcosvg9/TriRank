@@ -1,0 +1,68 @@
+name: TriRank
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+concurrency:
+  group: pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      failed: ${{ steps.sync.outputs.failed }}
+      publish: ${{ steps.save.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - if: github.event_name == 'push'
+        run: node pages.mjs
+      - id: sync
+        if: github.event_name != 'push'
+        run: node sync.mjs
+      - id: save
+        run: |
+          git add source_data/*.json wtcs_2026_data.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Actualizar clasificaciones verificadas"
+            git push
+          elif [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            exit 0
+          fi
+          echo "publish=yes" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.save.outputs.publish == 'yes'
+        with:
+          path: dist
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'yes'
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment
+  alert:
+    needs: build
+    if: needs.build.outputs.failed != ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Fuentes sin actualizar: ${{ needs.build.outputs.failed }}"
+          exit 1

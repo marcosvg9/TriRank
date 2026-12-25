@@ -1,0 +1,23 @@
+h1{display:flex;align-items:center;letter-spacing:-.055em;font-style:italic}
+h1 span{color:var(--cyan)}
+h1 small{font:700 12px system-ui;letter-spacing:.08em;margin-left:12px;color:#b9cad8}
+.mark{width:26px;height:23px;background:linear-gradient(to right,#fff 25%,transparent 25% 38%,#34d5ee 38% 63%,transparent 63% 75%,#34d5ee 75%);transform:skew(-22deg);clip-path:polygon(0 60%,38% 60%,38% 30%,75% 30%,75% 0,100% 0,100% 100%,0 100%);margin:0 12px 0 5px}
+table{width:max(100%,calc(var(--lt) + var(--total) + var(--races)*102px))}
+.quick{min-width:0;max-width:100%}
+.context>div:first-child{flex:none}
+@media(max-width:700px){
+:root{--pos:34px;--ath:clamp(112px,34vw,165px);--la:var(--pos);--lt:calc(var(--pos) + var(--ath));--total:69px}
+.hero{padding:12px 14px}.hero h1{font-size:28px;margin:6px 0 0}.subtitle,.yob,.quick,.watch,.rulebar strong{display:none}
+.eyebrow{font-size:9px;letter-spacing:.04em}
+.series-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding-bottom:6px}
+.series-tab{white-space:normal;font-size:10px;padding:8px 2px;min-height:36px}
+.rulebar{display:block;font-size:11px;padding:7px 10px}.rulebar a{margin-left:4px}
+.topbar{padding:7px;gap:6px}.controls{gap:5px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.select,.filter-btn,.reset-btn,.gender-tab,.search{min-width:0;min-height:38px}.search{font-size:16px}
+.context,.legend{padding:7px;font-size:10px}.context>div:first-child{display:flex;flex-wrap:wrap}
+.table-shell{height:74dvh;min-height:340px}
+th.total,td.total{left:var(--lt)}td.total,td.pos{font-size:11px}
+td.athlete{padding:3px 4px}.athlete-name{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+.athlete-line{gap:1px;display:block}.athlete-name:before{content:attr(data-flag) " "}
+.foot{flex-wrap:wrap;gap:4px}
+}

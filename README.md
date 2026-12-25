@@ -1,0 +1,137 @@
+# TriRank · Clasificaciones de triatlón 2026
+
+Web instalable e independiente. Con Node 24, `node pages.mjs` genera los HTML locales y la carpeta pública `dist/`. Para previsualizar: `python -m http.server 8772 --bind 127.0.0.1 --directory dist`. En el móvil abre la web HTTPS en Safari o Chrome y elige «Añadir a pantalla de inicio» o «Instalar». Tras la primera carga se guarda una copia sin conexión.
+
+## Publicación y actualización
+
+En GitHub: Settings → Pages → Source → GitHub Actions. En Actions → TriRank → Run workflow se puede iniciar una revisión manual. Cada envío a main valida y publica dist. La tarea diaria (06:23 UTC) ejecuta `node sync.mjs`, guarda en main solo datos modificados y vuelve a publicar si hay novedades. Requiere permiso de escritura en main para el bot. Consulta Actions para detectar errores o reactivar la programación si GitHub la suspende por inactividad.
+
+Si falla una fuente, se recupera su última copia, se procesan las demás y se marca un aviso de fallo en Actions. No se garantiza la actualización inmediata. Las fechas de la interfaz corresponden al ranking, no a cada comprobación.
+
+Alcance: WTCS, IRONMAN y T100 de 2026, y LA28. World Triathlon se lee desde /api/rankings y sus desgloses; LA28 incorpora columnas nuevas según esos resultados. Se conservan estados históricos sin puntos, pero los nuevos que no figuren en el desglose requieren contrastar la tabla de salida. T100 usa el calendario 2026 y sus tablas de puntos y resultados. IRONMAN revisa la clasificación completa de 2026 y los resultados de Kona y Zell; las otras carreras se conservan del histórico. Antes de cambiar de temporada hay que configurar calendarios, reglas, importadores y controles de referencia. No se mezclan automáticamente temporadas.
+
+Aplicación HTML autocontenida que reúne cuatro clasificaciones profesionales oficiales, con listas masculina y femenina completas, detalle por carrera, resultados computables/descartados, pruebas futuras y filtros de búsqueda, país, Top 40 y España.
+
+Datos comprobados el **25 de diciembre de 2026**.
+
+## Archivos
+
+- `triathlon_rankings_2026.html`: archivo principal. Funciona directamente con `file:///...`, sin servidor, paquetes, backend ni conexión a Internet.
+- `wtcs_2026_top40.html`: alias compatible con la entrega anterior; contiene exactamente la misma aplicación ampliada.
+- `triathlon_2026_data.json`: copia legible de todos los datos incorporados al HTML.
+- `wtcs_2026_data.json`: extracción WTCS original y auditable.
+- `source_data/*.json`: extracciones oficiales normalizadas de ranking olímpico, IRONMAN y T100.
+- `build_rankings.mjs`: constructor reproducible que separa datos y presentación y vuelve a generar los dos HTML y el JSON unificado.
+- `world.mjs`: actualiza WTCS y LA28; `download.mjs` descarga IRONMAN y T100.
+- `update_ironman_after_nice.mjs`: importador histórico de la actualización de Niza.
+- `import_series_results.mjs`: importa páginas oficiales guardadas de IRONMAN y T100 de 2026.
+- `qa_rankings.mjs`: auditoría automática de integridad, Top 40, sumas, carreras y funcionamiento autocontenido.
+
+Aunque se conserva el nombre histórico `top40`, el selector predeterminado muestra la **clasificación completa**. El control «Top 40» permite reducirla cuando se desee.
+
+## Cobertura oficial
+
+| Clasificación | Hombres | Mujeres | Corte de los datos |
+|---|---:|---:|---|
+| WTCS | 191 | 155 | Final de Pontevedra, 27 de septiembre de 2026 |
+| Olympic Qualification Ranking LA28 | 315 | 243 | 7 de diciembre de 2026, tras Dubái |
+| IRONMAN Pro Series | 328 | 157 | Final de Kona, 10 de octubre de 2026 |
+| T100 Race To Qatar | 49 | 52 | Final de Qatar, 12 de diciembre de 2026 |
+
+World Triathlon publica sus totales y sus marcas de cómputo en los desgloses del ranking. Las tablas oficiales de carrera aportan además los abandonos y las llegadas sin puntos de los atletas clasificados. IRONMAN incorpora los resultados de Kona y los puntos publicados de Zell am See. T100 combina la tabla completa de puntos con las posiciones y los estados de las tablas de carrera.
+
+En T100, los totales que PTO deja vacíos se muestran como **0** con la marca `officialTotalPublished: false`.
+
+## Fuentes oficiales
+
+### World Triathlon
+
+- WTCS masculina: https://triathlon.org/world-rankings/world-triathlon-championship-series/men
+- WTCS femenina: https://triathlon.org/world-rankings/world-triathlon-championship-series/women
+- Ranking olímpico masculino: https://triathlon.org/world-rankings/olympic-qualification/men
+- Ranking olímpico femenino: https://triathlon.org/world-rankings/olympic-qualification/women
+- Camino de clasificación LA28: https://triathlon.org/news/the-olympic-qualification-pathways-to-the-la28-start-line
+- Calendario WTCS: https://triathlon.org/events/wtcs
+- Resultados WTCS Karlovy Vary: https://triathlon.org/events/2026-wtcs-karlovy-vary/results
+- Resultados de Pontevedra: https://triathlon.org/events/2026-wtcf-pontevedra/results
+- Resultados de Tauranga: https://triathlon.org/events/2026-world-triathlon-cup-tauranga/results
+
+### IRONMAN
+
+- Clasificación 2026: https://www.ironman.com/proseries/standings/2026
+- Reglas y puntuación: https://www.ironman.com/proseries/about-ironman-pro-series
+- Calendario: https://www.ironman.com/proseries/pro-series-schedule
+- Resultados Mundial 70.3 masculino de Niza: https://www.ironman.com/proseries/races/im703-world-championship-men/results
+- Resultados del Mundial de Kona: https://www.ironman.com/proseries/races/im-world-championship-kona/results
+- Resultados de Zell am See-Kaprun: https://www.ironman.com/proseries/races/im703-zell-am-see/results
+
+### T100 / PTO
+
+- Puntos masculinos: https://stats.protriathletes.org/t100/points/men
+- Puntos femeninos: https://stats.protriathletes.org/t100/points/women
+- Formato profesional y tabla de puntos: https://t100triathlon.com/pro-racing/
+- Calendario: https://t100triathlon.com/triathlon-world-tour/
+- Resultados de todas las pruebas: https://stats.protriathletes.org/t100/results
+- Fechas de la Final de Qatar: https://t100triathlon.com/qatar/participate/event-info/
+
+## Criterios de puntuación
+
+### WTCS
+
+La clasificación final de 2026 combina hasta cuatro resultados previos elegibles y la Final de Pontevedra. Una WTCS concede hasta 1.000 puntos y la Final hasta 1.250. La aplicación conserva las marcas de cómputo de World Triathlon, incluidos los continentales puntuables. Abu Dabi, disputada después de Pontevedra, aporta puntos al ranking olímpico. [World Triathlon](https://triathlon.org/news/lisa-tertsch-leads-the-line-as-wtcs-abu-dhabi-closes-out-the-championship-series-era)
+
+### Olympic Qualification Ranking LA28
+
+La ventana va del **18 de mayo de 2026 al 18 de mayo de 2028**. El ranking final suma los **12 mejores resultados**, con un máximo de **ocho pruebas de distancia inferior a la olímpica**. La Final concede hasta 1.250 puntos, WTCS/Test Event hasta 1.000, World Cups hasta 500 y campeonatos continentales/Games hasta 400, con los factores oficiales aplicables. Samarkand y Yokohama 2026 no aparecen aquí porque fueron anteriores al inicio de la ventana.
+
+### IRONMAN Pro Series
+
+Suman los **cinco mejores resultados**, con un máximo de **tres IRONMAN completos**. Cada segundo de diferencia respecto al ganador resta un punto. Los máximos son 5.000 en un IRONMAN, 2.500 en un IRONMAN 70.3, 6.000 en el IRONMAN World Championship y 3.000 en el 70.3 World Championship.
+
+Los puntos de Kona y Zell am See-Kaprun proceden de las tablas oficiales de carrera. La selección computable se actualiza con el reglamento de IRONMAN. La columna **TOTAL** conserva el valor publicado en la clasificación.
+
+Cuatro totales oficiales difieren de la suma de los resultados disponibles y llevan el indicador `▲`.
+
+- Jack Sosinski tiene 7.873 puntos oficiales y 7.874 en el desglose.
+- Sam Osborne tiene 6.638 puntos oficiales y 6.639 en el desglose.
+- Kristen Marchant tiene 1.091 puntos oficiales y 1.092 en el desglose.
+- Leonardo Allegri figura con 104 puntos oficiales y una descalificación sin puntos en el desglose. Se conserva el puesto 303 en el orden de la fuente.
+
+### T100 Race To Qatar
+
+El título utiliza los **tres mejores resultados** de las cuatro pruebas ordinarias más la **Final de Qatar**. Las pruebas ordinarias reparten 35–1 puntos entre las posiciones 1–20. Qatar reparte 55, 46, 41, 37, 33, 30, 27, 24, 21, 18, 16, 14, 12, 10, 9, 8, 7, 6, 5 y 4; a partir de la posición 21 se conceden 2 puntos.
+
+## Estructura de los datos
+
+El JSON embebido sigue esta forma:
+
+```js
+{
+  generated,
+  series: {
+    wtcs:    { meta, races, men, women },
+    olympic: { meta, races, men, women },
+    ironman: { meta, races, men, women },
+    t100:    { meta, races, men, women }
+  }
+}
+```
+
+Cada atleta incluye `position`, `name`, `country`, `country2`, `total`, `profile` y `results`. Cada resultado incluye `raceId`, prueba, posición o estado, puntos y `counted`; IRONMAN añade parciales cuando la fuente los publica. La interfaz se genera exclusivamente desde estas estructuras y expone `window.TRI_RANKINGS` para comprobaciones desde la consola.
+
+## Mantenimiento manual de los importadores
+
+1. Volver a extraer **todas** las páginas y desplegables oficiales, no solo el Top 30/40.
+2. Sustituir la extracción correspondiente dentro de `source_data/` —o `wtcs_2026_data.json` para WTCS— sin modificar los totales oficiales.
+3. Actualizar en `build_rankings.mjs` el calendario, los estados `completed`/`upcoming`, las fechas y la fecha oficial de actualización.
+4. Conservar `counted` tal como lo marque la fuente; solo aplicar una regla cuando el organismo no publique esa marca y documentarlo.
+5. Ejecutar `node build_rankings.mjs`.
+6. Ejecutar `node qa_rankings.mjs` y abrir el HTML para probar las cuatro competiciones y ambos géneros.
+
+El proceso ordinario se ejecuta con `node sync.mjs`.
+
+## Controles de calidad
+
+La aplicación audita al arrancar los ocho conjuntos de atletas. Comprueba recuentos, nombres, países, totales, orden de posiciones y sumas computables. La auditoría de Node verifica también las discrepancias documentadas de IRONMAN y que las carreras de esta actualización tengan resultados visibles. El resultado del navegador queda en `window.TRI_RANKINGS.lastAudit` y se muestra en el pie de la tabla.
+
+El HTML no usa `fetch`, módulos, CDN ni recursos externos para presentar los datos. Los enlaces oficiales son informativos y solo se abren si el usuario los pulsa.
