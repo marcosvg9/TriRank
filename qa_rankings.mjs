@@ -48,6 +48,32 @@ for (const [seriesId, series] of Object.entries(data.series)) {
   }
 }
 
+for(const [id,s] of Object.entries(data.next)){
+ const expected={wtcs:10,olympic:35,ironman:17,t100:29};
+ const schedule=s.races.filter(r=>r.date.startsWith('2027'));
+ ok(schedule.length>=expected[id],id+': faltan pruebas 2027');
+ ok(new Set(schedule.map(r=>r.id)).size===schedule.length,id+': carrera repetida');
+ for(const g of ['women','men']){
+  const pool=s.races.filter(r=>!r.gender||r.gender===g||r.gender==='both');
+  const label=id+' 2027 '+g;
+  ok(s[g].length===s.meta[g+'Count'],label+' recuento');
+  if(id==='olympic')ok(s[g].length>=data.series.olympic[g].length,label+' perdió histórico');
+  if(s[g].length)ok(s[g][0].position===1,label+' sin líder');
+  const seen=new Set();
+  for(const [i,a] of s[g].entries()){
+   ok(a.name&&a.country&&a.profile&&!seen.has(a.profile)&&Number.isFinite(a.total)&&Number.isInteger(a.position)&&a.position>0&&(!i||a.position>=s[g][i-1].position),label+' fila inválida '+a.name);
+   seen.add(a.profile);
+   ok(a.results.length&&new Set(a.results.map(r=>r.raceId)).size===a.results.length,label+' desglose '+a.name);
+   let sum=0;
+   for(const r of a.results){
+    const event=pool.find(x=>x.id===r.raceId);
+    ok(event?.status==='completed'&&Number.isFinite(r.points)&&typeof r.counted==='boolean'&&r.position&&(!r.eventUrl||/^https:\/\//.test(r.eventUrl)),label+' resultado '+a.name);
+    if(r.counted)sum+=r.points;
+   }
+   ok(Math.abs(a.total-sum)<0.011,label+' suma '+a.name);
+  }
+ }
+}
 const scripts = [...html.matchAll(/<script(?: [^>]*)?>([\s\S]*?)<\/script>/g)];
 ok(scripts.length === 2, 'HTML: número inesperado de scripts');
 if (scripts.length === 2) {

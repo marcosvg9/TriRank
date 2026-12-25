@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const [series, dir, checked] = process.argv.slice(2);
-if (!dir || !/^\d{4}-\d{2}-\d{2}$/.test(checked || '')) {
+if (series!=='live' && (!dir || !/^\d{4}-\d{2}-\d{2}$/.test(checked || ''))) {
   throw new Error('Uso: node import_series_results.mjs ironman|t100 DIRECTORIO AAAA-MM-DD');
 }
 const input = name => readFileSync(`${dir}/tri-nov-${name}`, 'utf8');
@@ -50,7 +50,9 @@ function ironStandings(html, gender) {
 }
 
 function ironResults(html, race) {
-  const [women, men] = tables(html).filter(t=>t.startsWith('<table class="cols-7"'));
+  const resultTables=tables(html).filter(t=>t.startsWith('<table class="cols-7"'));
+  const [women,men]=resultTables.length===1 && race.gender!=='both' && race.gender ?
+    (race.gender==='men'?['<table></table>',resultTables[0]]:[resultTables[0],'<table></table>']):resultTables;
   if (!women || !men) throw new Error(`Faltan las tablas masculina o femenina de ${race.event}`);
   return Object.fromEntries([['women',women],['men',men]].map(([gender,t])=>[gender,new Map(rows(t).flatMap(row=>{
     const a=ironPerson(row);
@@ -186,7 +188,8 @@ function importT100() {
   save(output);
 }
 
-if (series==='ironman') importIron();
+export {ironStandings,ironResults,markIronCounted,slug,tables,rows,columns,clean,numeric,key};
+if(series==='live'){}else if (series==='ironman') importIron();
 else if (series==='t100') {
   if(readFileSync(dir+'/tri-nov-events','utf8').includes('/race/qatar-t100/2026/results')) t100Races.qat='qatar-t100';
   importT100();

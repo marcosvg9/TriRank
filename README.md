@@ -1,4 +1,17 @@
-# TriRank · Clasificaciones de triatlón 2026
+# TriRank · Temporadas 2027 y 2026
+
+[Web pública](https://marcosvg9.github.io/TriRank/) · [Actualizaciones](https://github.com/marcosvg9/TriRank/actions)
+
+## Temporada 2027 · revisión del 25/12/2026
+
+- `season27.mjs`: calendario y reglas por circuito. [World Triathlon, 23 de diciembre](https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals) prevalece sobre anuncios previos: T50 sustituye a WTCS, Hamburgo decide el Mundial y Doha el Tour. No se asigna al Tour la escala olímpica. Las fechas son ventanas de evento, no necesariamente el día de salida.
+- [LA28](https://triathlon.org/news/the-olympic-qualification-pathways-to-the-la28-start-line) sigue acumulando resultados. Las Copas y los Championship son el calendario del Tour, no un listado exhaustivo de clasificatorios continentales. Las citas de 2026 siguen en la tabla para justificar el total.
+- [IRONMAN](https://www.ironman.com/proseries/pro-series-schedule): 16 sedes; Chattanooga separada por género. [Reglas](https://www.ironman.com/proseries/about-ironman-pro-series). Para Mont-Tremblant se utiliza el [20 de junio de la ficha](https://www.ironman.com/proseries/races/im703-mont-tremblant).
+- [PTO, vías y puntos para Qatar](https://t100triathlon.com/media-releases/triathlon-world-tour-unveils-t100-world-championship/). [Marbella](https://t100triathlon.com/media-releases/registrations-open-for-2027-marbella-t100-triathlon/) está en la relación masculina, pero falta en la tabla general; el fin de semana procede del anuncio de la sede.
+- Desde enero, `sync.mjs` llama a `live.mjs` y solo escribe en `source_data/live_2027.json`. Se validan identidad, temporada, calendario, resultados y suma. No se importan tablas 2026 como nuevas. Hasta disponer de rankings oficiales 2027, los formatos de publicación futuros no se pueden probar de extremo a extremo. Si cambia un identificador o el formato, revisar Actions. Las nuevas carreras y modificaciones de calendario requieren revisar las fuentes y actualizar season27.mjs.
+- `features.js`: selector persistente, calendario, fichas por nombre normalizado y país, favoritos, avisos y variación desde la última clasificación distinta vista en este navegador. Los datos locales no se sincronizan entre dispositivos. No hay avisos push. Simulación local sin alterar totales: tiempo de IRONMAN, tres resultados T100 2027 o variación neta en los demás casos. Los títulos de clasificación directa no se infieren.
+
+## Archivo 2026
 
 Web instalable e independiente. Con Node 24, `node pages.mjs` genera los HTML locales y la carpeta pública `dist/`. Para previsualizar: `python -m http.server 8772 --bind 127.0.0.1 --directory dist`. En el móvil abre la web HTTPS en Safari o Chrome y elige «Añadir a pantalla de inicio» o «Instalar». Tras la primera carga se guarda una copia sin conexión.
 
@@ -8,7 +21,7 @@ En GitHub: Settings → Pages → Source → GitHub Actions. En Actions → TriR
 
 Si falla una fuente, se recupera su última copia, se procesan las demás y se marca un aviso de fallo en Actions. No se garantiza la actualización inmediata. Las fechas de la interfaz corresponden al ranking, no a cada comprobación.
 
-Alcance: WTCS, IRONMAN y T100 de 2026, y LA28. World Triathlon se lee desde /api/rankings y sus desgloses; LA28 incorpora columnas nuevas según esos resultados. Se conservan estados históricos sin puntos, pero los nuevos que no figuren en el desglose requieren contrastar la tabla de salida. T100 usa el calendario 2026 y sus tablas de puntos y resultados. IRONMAN revisa la clasificación completa de 2026 y los resultados de Kona y Zell; las otras carreras se conservan del histórico. Antes de cambiar de temporada hay que configurar calendarios, reglas, importadores y controles de referencia. No se mezclan automáticamente temporadas.
+Alcance del importador histórico: WTCS, IRONMAN y T100 de 2026, y LA28. World Triathlon se lee desde /api/rankings y sus desgloses; LA28 incorpora columnas nuevas según esos resultados. Se conservan estados históricos sin puntos, pero los nuevos que no figuren en el desglose requieren contrastar la tabla de salida. T100 usa el calendario 2026 y sus tablas de puntos y resultados. IRONMAN revisa la clasificación completa de 2026 y los resultados de Kona y Zell; las otras carreras se conservan del histórico. Antes de cambiar de temporada hay que configurar calendarios, reglas, importadores y controles de referencia. No se mezclan automáticamente temporadas.
 
 Aplicación HTML autocontenida que reúne cuatro clasificaciones profesionales oficiales, con listas masculina y femenina completas, detalle por carrera, resultados computables/descartados, pruebas futuras y filtros de búsqueda, país, Top 40 y España.
 

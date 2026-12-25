@@ -21,3 +21,26 @@ td.athlete{padding:3px 4px}.athlete-name{white-space:normal;overflow-wrap:anywhe
 .athlete-line{gap:1px;display:block}.athlete-name:before{content:attr(data-flag) " "}
 .foot{flex-wrap:wrap;gap:4px}
 }
+[hidden]{display:none!important}
+#year{background:#123a55;color:white;border:1px solid #6797aa;border-radius:8px;font:bold 16px system-ui;margin-left:16px;padding:5px 10px}
+#tools{display:flex;gap:6px;margin:0 0 10px;overflow:auto}
+#tools button,dialog button{background:#fff;border:1px solid #cad6e1;border-radius:8px;font-size:12px;padding:8px 11px;color:#0d3952;font-weight:700;white-space:nowrap}
+#tools button.active,#tools button:hover{background:#dbf9fc}
+.star,.athlete-name{border:none;background:none;padding:0;text-align:left;color:inherit}
+.star{font-size:18px;color:#60758a}.star[aria-pressed=true]{color:#b67500}
+.athlete-name:hover{text-decoration:underline}
+.movement{display:block;color:#126681;font-size:9px}
+dialog{border:none;border-radius:16px;width:min(92vw,620px);max-height:85dvh;color:var(--ink);padding:22px}
+dialog::backdrop{background:#071b2e99}dialog form{position:sticky;top:0;float:right;z-index:3}
+#detail,#agenda{font-size:13px;line-height:1.55}
+#agenda{padding:10px 20px;max-height:60vh;overflow:auto}
+#agenda h2,dialog h2{margin:0 32px 0 0}
+.fixture{display:grid;grid-template-columns:94px 1fr auto;align-items:center;gap:8px;padding:11px 0;border-top:1px solid #dfe4eb}
+.fixture b{font-size:11px}.fixture small{display:block;color:#526778}.fixture a{color:#106783}
+dialog select,dialog input{width:100%;padding:9px;border:1px solid #cad6e1;border-radius:7px;margin:4px 0 10px;background:white;color:var(--ink);font-size:16px}
+#answer{background:#dcf7ed;padding:12px;font-weight:800;border-radius:8px}
+.table-shell{height:calc(100vh - 388px)}
+@media(max-width:700px){.table-shell{height:70dvh}.athlete-line{display:flex}.star{font-size:15px}.athlete-name{font-size:10px}.fixture{grid-template-columns:64px 1fr auto;font-size:11px}#tools button{padding:8px 6px;font-size:11px}#agenda{padding:12px}}
+.panel:has(#agenda:not([hidden])) .gender-tabs{max-width:400px;margin:auto}
+.panel:has(#agenda:not([hidden])) .topbar{padding:7px}
+@media(min-width:950px){#agenda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}#agenda h2,#agenda p{grid-column:1/-1}}

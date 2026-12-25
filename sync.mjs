@@ -6,10 +6,16 @@ const check=()=>{run('build_rankings.mjs');run('qa_rankings.mjs')};
 const failures=[];
 check();
 for(const id of ['olympic','wtcs','t100','ironman']){
-  const file=id==='wtcs'?'wtcs_2026_data.json':'source_data/'+id+'_2026_official.json';
+  const live=date>='2027-01-01';
+  const file=live?'source_data/live_2027.json':id==='wtcs'?'wtcs_2026_data.json':'source_data/'+id+'_2026_official.json';
   const original=fs.readFileSync(file);
   const old=JSON.parse(original);
   try{
+    if(live){
+      run('live.mjs','live',id,date);
+      if(!original.equals(fs.readFileSync(file)))check();
+      continue;
+    }
     run(['wtcs','olympic'].includes(id)?'world.mjs':'download.mjs',id,date);
     const fresh=JSON.parse(fs.readFileSync(file));
     if(fresh.meta.standingsUpdated<old.meta.standingsUpdated) throw Error('Fecha anterior');
