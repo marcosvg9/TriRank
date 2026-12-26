@@ -33,6 +33,7 @@ for(const id of ['olympic','wtcs','t100','ironman']){
     failures.push(id);
   }
 }
+try{run('extras.mjs')}catch{failures.push('relevos/horarios')}
 run('pages.mjs');
 if(failures.length){
   if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'failed='+failures.join(',')+'\n');

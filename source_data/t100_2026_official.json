@@ -1,6 +1,6 @@
 {
   "meta": {
-    "dataChecked": "2026-12-25",
+    "dataChecked": "2026-12-26",
     "standingsUpdated": "2026-12-12"
   },
   "men": {
@@ -34,7 +34,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "1",
             "time": "3:21:58",
-            "points": 35
+            "points": 35,
+            "swim": "26:09",
+            "t1": "1:38",
+            "bike": "1:51:32",
+            "t2": "00:48",
+            "run": "1:01:54"
           },
           "sfo": {
             "name": "Hayden Wilde",
@@ -44,7 +49,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "3",
             "time": "3:21:13",
-            "points": 26
+            "points": 26,
+            "swim": "18:27",
+            "t1": "3:03",
+            "bike": "2:00:25",
+            "t2": "00:35",
+            "run": "58:44"
           },
           "riv": {
             "name": "Hayden Wilde",
@@ -54,7 +64,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "1",
             "time": "3:06:24",
-            "points": 35
+            "points": 35,
+            "swim": "24:48",
+            "t1": "00:39",
+            "bike": "1:42:09",
+            "t2": "00:41",
+            "run": "58:09"
           },
           "dub": {
             "name": "Hayden Wilde",
@@ -64,7 +79,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "1",
             "time": "3:11:43",
-            "points": 35
+            "points": 35,
+            "swim": "24:23",
+            "t1": "2:52",
+            "bike": "1:46:58",
+            "t2": "00:47",
+            "run": "56:46"
           },
           "qat": {
             "name": "Hayden Wilde",
@@ -74,7 +94,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "1",
             "time": "2:57:04",
-            "points": 55
+            "points": 55,
+            "swim": "24:48",
+            "t1": "1:50",
+            "bike": "1:33:06",
+            "t2": "00:42",
+            "run": "56:40"
           }
         }
       },
@@ -107,7 +132,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "13",
             "time": "3:46:13",
-            "points": 8
+            "points": 8,
+            "swim": "26:20",
+            "t1": "1:43",
+            "bike": "2:07:56",
+            "t2": "1:08",
+            "run": "1:09:09"
           },
           "riv": {
             "name": "Kyle Smith",
@@ -117,7 +147,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "3",
             "time": "3:06:48",
-            "points": 26
+            "points": 26,
+            "swim": "24:48",
+            "t1": "00:41",
+            "bike": "1:42:11",
+            "t2": "00:34",
+            "run": "58:35"
           },
           "dub": {
             "name": "Kyle Smith",
@@ -127,7 +162,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "2",
             "time": "3:12:52",
-            "points": 29
+            "points": 29,
+            "swim": "24:41",
+            "t1": "2:33",
+            "bike": "1:47:00",
+            "t2": "00:53",
+            "run": "57:48"
           },
           "qat": {
             "name": "Kyle Smith",
@@ -137,7 +177,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "2",
             "time": "2:58:37",
-            "points": 46
+            "points": 46,
+            "swim": "24:56",
+            "t1": "1:51",
+            "bike": "1:33:01",
+            "t2": "00:36",
+            "run": "58:15"
           }
         }
       },
@@ -170,7 +215,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "1",
             "time": "3:17:25",
-            "points": 35
+            "points": 35,
+            "swim": "17:54",
+            "t1": "2:53",
+            "bike": "1:55:34",
+            "t2": "00:30",
+            "run": "1:00:35"
           },
           "riv": {
             "name": "Rico Bogen",
@@ -180,7 +230,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "13",
             "time": "3:14:05",
-            "points": 8
+            "points": 8,
+            "swim": "24:50",
+            "t1": "00:44",
+            "bike": "1:41:40",
+            "t2": "00:34",
+            "run": "1:06:19"
           },
           "dub": {
             "name": "Rico Bogen",
@@ -190,7 +245,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "9",
             "time": "3:17:50",
-            "points": 12
+            "points": 12,
+            "swim": "24:18",
+            "t1": "2:59",
+            "bike": "1:46:51",
+            "t2": "00:50",
+            "run": "1:02:54"
           },
           "qat": {
             "name": "Rico Bogen",
@@ -200,7 +260,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "4",
             "time": "3:01:02",
-            "points": 37
+            "points": 37,
+            "swim": "24:52",
+            "t1": "1:48",
+            "bike": "1:33:02",
+            "t2": "00:43",
+            "run": "1:00:40"
           }
         }
       },
@@ -233,7 +298,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "2",
             "time": "3:18:30",
-            "points": 29
+            "points": 29,
+            "swim": "17:53",
+            "t1": "2:54",
+            "bike": "1:57:58",
+            "t2": "00:38",
+            "run": "59:09"
           },
           "riv": {
             "name": "Lasse Nygaard Priester",
@@ -243,7 +313,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "5",
             "time": "3:09:29",
-            "points": 20
+            "points": 20,
+            "swim": "24:50",
+            "t1": "00:45",
+            "bike": "1:43:52",
+            "t2": "00:31",
+            "run": "59:32"
           },
           "qat": {
             "name": "Lasse Nygaard Priester",
@@ -253,7 +328,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "3",
             "time": "3:00:12",
-            "points": 41
+            "points": 41,
+            "swim": "24:53",
+            "t1": "1:57",
+            "bike": "1:38:33",
+            "t2": "00:36",
+            "run": "54:16"
           }
         }
       },
@@ -286,7 +366,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "3",
             "time": "3:29:11",
-            "points": 26
+            "points": 26,
+            "swim": "26:13",
+            "t1": "1:39",
+            "bike": "1:54:41",
+            "t2": "1:00",
+            "run": "1:05:40"
           },
           "dub": {
             "name": "Mika Noodt",
@@ -296,7 +381,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "3",
             "time": "3:14:01",
-            "points": 26
+            "points": 26,
+            "swim": "24:29",
+            "t1": "2:46",
+            "bike": "1:46:58",
+            "t2": "1:01",
+            "run": "58:50"
           },
           "qat": {
             "name": "Mika Noodt",
@@ -306,7 +396,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "5",
             "time": "3:01:38",
-            "points": 33
+            "points": 33,
+            "swim": "24:51",
+            "t1": "1:55",
+            "bike": "1:33:07",
+            "t2": "00:41",
+            "run": "1:01:05"
           }
         }
       },
@@ -339,7 +434,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "4",
             "time": "3:29:54",
-            "points": 23
+            "points": 23,
+            "swim": "26:02",
+            "t1": "1:25",
+            "bike": "1:56:54",
+            "t2": "1:07",
+            "run": "1:04:28"
           },
           "riv": {
             "name": "Menno Koolhaas",
@@ -349,7 +449,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "8",
             "time": "3:10:22",
-            "points": 14
+            "points": 14,
+            "swim": "24:44",
+            "t1": "00:39",
+            "bike": "1:44:13",
+            "t2": "00:43",
+            "run": "1:00:04"
           },
           "dub": {
             "name": "Menno Koolhaas",
@@ -359,7 +464,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "5",
             "time": "3:15:40",
-            "points": 20
+            "points": 20,
+            "swim": "24:21",
+            "t1": "2:37",
+            "bike": "1:51:04",
+            "t2": "00:55",
+            "run": "56:45"
           },
           "qat": {
             "name": "Menno Koolhaas",
@@ -369,7 +479,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "7",
             "time": "3:04:24",
-            "points": 27
+            "points": 27,
+            "swim": "24:52",
+            "t1": "1:52",
+            "bike": "1:38:31",
+            "t2": "00:33",
+            "run": "58:36"
           }
         }
       },
@@ -402,7 +517,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "15",
             "time": "3:50:26",
-            "points": 6
+            "points": 6,
+            "swim": "26:16",
+            "t1": "1:48",
+            "bike": "2:02:31",
+            "t2": "1:15",
+            "run": "1:18:39"
           },
           "sfo": {
             "name": "Henry Räppo",
@@ -412,7 +532,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "8",
             "time": "3:24:16",
-            "points": 14
+            "points": 14,
+            "swim": "17:50",
+            "t1": "2:58",
+            "bike": "2:01:30",
+            "t2": "00:43",
+            "run": "1:01:17"
           },
           "riv": {
             "name": "Henry Räppo",
@@ -422,7 +547,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "11",
             "time": "3:12:11",
-            "points": 10
+            "points": 10,
+            "swim": "24:51",
+            "t1": "00:52",
+            "bike": "1:43:44",
+            "t2": "00:40",
+            "run": "1:02:06"
           },
           "dub": {
             "name": "Henry Räppo",
@@ -432,7 +562,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "6",
             "time": "3:16:07",
-            "points": 18
+            "points": 18,
+            "swim": "24:23",
+            "t1": "2:45",
+            "bike": "1:47:21",
+            "t2": "00:57",
+            "run": "1:00:41"
           },
           "qat": {
             "name": "Henry Räppo",
@@ -442,7 +577,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "6",
             "time": "3:02:38",
-            "points": 30
+            "points": 30,
+            "swim": "24:53",
+            "t1": "1:59",
+            "bike": "1:36:16",
+            "t2": "00:41",
+            "run": "58:51"
           }
         }
       },
@@ -475,7 +615,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "9",
             "time": "3:36:52",
-            "points": 12
+            "points": 12,
+            "swim": "29:01",
+            "t1": "1:57",
+            "bike": "1:59:55",
+            "t2": "1:04",
+            "run": "1:04:57"
           },
           "sfo": {
             "name": "Gregor Payet",
@@ -485,7 +630,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "9",
             "time": "3:25:06",
-            "points": 12
+            "points": 12,
+            "swim": "19:35",
+            "t1": "3:06",
+            "bike": "2:01:08",
+            "t2": "00:41",
+            "run": "1:00:39"
           },
           "riv": {
             "name": "Gregor Payet",
@@ -495,7 +645,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "7",
             "time": "3:10:14",
-            "points": 16
+            "points": 16,
+            "swim": "24:59",
+            "t1": "00:44",
+            "bike": "1:43:55",
+            "t2": "00:37",
+            "run": "1:00:00"
           },
           "dub": {
             "name": "Gregor Payet",
@@ -505,7 +660,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "7",
             "time": "3:17:01",
-            "points": 16
+            "points": 16,
+            "swim": "24:36",
+            "t1": "2:45",
+            "bike": "1:50:39",
+            "t2": "00:51",
+            "run": "58:12"
           },
           "qat": {
             "name": "Gregor Payet",
@@ -515,7 +675,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "8",
             "time": "3:05:07",
-            "points": 24
+            "points": 24,
+            "swim": "24:58",
+            "t1": "1:53",
+            "bike": "1:39:31",
+            "t2": "00:33",
+            "run": "58:14"
           }
         }
       },
@@ -548,7 +713,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "6",
             "time": "3:31:08",
-            "points": 18
+            "points": 18,
+            "swim": "26:17",
+            "t1": "1:36",
+            "bike": "2:00:59",
+            "t2": "00:54",
+            "run": "1:01:24"
           },
           "sfo": {
             "name": "Jake Birtwhistle",
@@ -558,7 +728,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "6",
             "time": "3:23:23",
-            "points": 18
+            "points": 18,
+            "swim": "17:57",
+            "t1": "3:08",
+            "bike": "2:01:30",
+            "t2": "00:36",
+            "run": "1:00:13"
           },
           "riv": {
             "name": "Jake Birtwhistle",
@@ -568,7 +743,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "4",
             "time": "3:08:22",
-            "points": 23
+            "points": 23,
+            "swim": "24:52",
+            "t1": "00:50",
+            "bike": "1:42:02",
+            "t2": "00:32",
+            "run": "1:00:08"
           }
         }
       },
@@ -601,7 +781,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "10",
             "time": "3:37:18",
-            "points": 11
+            "points": 11,
+            "swim": "27:29",
+            "t1": "1:39",
+            "bike": "1:59:54",
+            "t2": "1:04",
+            "run": "1:07:14"
           },
           "sfo": {
             "name": "Kurt McDonald",
@@ -611,7 +796,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "7",
             "time": "3:23:44",
-            "points": 16
+            "points": 16,
+            "swim": "18:32",
+            "t1": "3:03",
+            "bike": "2:00:46",
+            "t2": "00:37",
+            "run": "1:00:48"
           },
           "riv": {
             "name": "Kurt McDonald",
@@ -621,7 +811,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "16",
             "time": "3:18:48",
-            "points": 5
+            "points": 5,
+            "swim": "25:00",
+            "t1": "00:46",
+            "bike": "1:43:50",
+            "t2": "00:33",
+            "run": "1:08:41"
           },
           "dub": {
             "name": "Kurt McDonald",
@@ -631,7 +826,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "8",
             "time": "3:17:15",
-            "points": 14
+            "points": 14,
+            "swim": "24:42",
+            "t1": "2:44",
+            "bike": "1:48:55",
+            "t2": "00:53",
+            "run": "1:00:03"
           },
           "qat": {
             "name": "Kurt McDonald",
@@ -641,7 +841,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "12",
             "time": "3:08:17",
-            "points": 14
+            "points": 14,
+            "swim": "25:03",
+            "t1": "2:02",
+            "bike": "1:38:27",
+            "t2": "00:39",
+            "run": "1:02:08"
           }
         }
       },
@@ -674,7 +879,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "2",
             "time": "3:28:19",
-            "points": 29
+            "points": 29,
+            "swim": "26:00",
+            "t1": "1:35",
+            "bike": "1:53:57",
+            "t2": "00:47",
+            "run": "1:06:02"
           },
           "riv": {
             "name": "Samuel Dickinson",
@@ -684,7 +894,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "6",
             "time": "3:10:05",
-            "points": 18
+            "points": 18,
+            "swim": "24:42",
+            "t1": "00:45",
+            "bike": "1:42:13",
+            "t2": "00:30",
+            "run": "1:01:57"
           }
         }
       },
@@ -717,7 +932,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "4",
             "time": "3:15:12",
-            "points": 23
+            "points": 23,
+            "swim": "24:25",
+            "t1": "3:02",
+            "bike": "1:46:49",
+            "t2": "00:53",
+            "run": "1:00:06"
           },
           "qat": {
             "name": "Andrea Salvisberg",
@@ -727,7 +947,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "9",
             "time": "3:06:33",
-            "points": 21
+            "points": 21,
+            "swim": "25:03",
+            "t1": "2:09",
+            "bike": "1:38:07",
+            "t2": "00:39",
+            "run": "1:00:38"
           }
         }
       },
@@ -760,7 +985,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "14",
             "time": "3:49:53",
-            "points": 7
+            "points": 7,
+            "swim": "26:20",
+            "t1": "1:48",
+            "bike": "2:09:03",
+            "t2": "1:04",
+            "run": "1:11:40"
           },
           "riv": {
             "name": "Wilhelm Hirsch",
@@ -770,7 +1000,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "10",
             "time": "3:11:25",
-            "points": 11
+            "points": 11,
+            "swim": "24:49",
+            "t1": "00:49",
+            "bike": "1:44:14",
+            "t2": "00:35",
+            "run": "1:00:59"
           },
           "qat": {
             "name": "Wilhelm Hirsch",
@@ -780,7 +1015,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "10",
             "time": "3:07:03",
-            "points": 18
+            "points": 18,
+            "swim": "24:56",
+            "t1": "1:59",
+            "bike": "1:38:32",
+            "t2": "00:30",
+            "run": "1:01:08"
           }
         }
       },
@@ -813,7 +1053,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "7",
             "time": "3:33:27",
-            "points": 16
+            "points": 16,
+            "swim": "26:11",
+            "t1": "1:41",
+            "bike": "1:57:48",
+            "t2": "00:58",
+            "run": "1:06:52"
           },
           "riv": {
             "name": "Youri Keulen",
@@ -823,7 +1068,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "12",
             "time": "3:12:21",
-            "points": 9
+            "points": 9,
+            "swim": "25:05",
+            "t1": "00:51",
+            "bike": "1:43:49",
+            "t2": "00:43",
+            "run": "1:01:56"
           },
           "qat": {
             "name": "Youri Keulen",
@@ -833,7 +1083,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "14",
             "time": "3:09:00",
-            "points": 10
+            "points": 10,
+            "swim": "24:59",
+            "t1": "2:10",
+            "bike": "1:40:49",
+            "t2": "00:48",
+            "run": "1:00:15"
           }
         }
       },
@@ -866,7 +1121,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "9",
             "time": "3:10:36",
-            "points": 12
+            "points": 12,
+            "swim": "24:51",
+            "t1": "00:48",
+            "bike": "1:42:08",
+            "t2": "00:36",
+            "run": "1:02:16"
           },
           "dub": {
             "name": "Antonio Benito López",
@@ -876,7 +1136,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "10",
             "time": "3:22:06",
-            "points": 11
+            "points": 11,
+            "swim": "24:23",
+            "t1": "2:50",
+            "bike": "1:49:13",
+            "t2": "1:02",
+            "run": "1:04:40"
           },
           "qat": {
             "name": "Antonio Benito López",
@@ -886,7 +1151,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "15",
             "time": "3:09:15",
-            "points": 9
+            "points": 9,
+            "swim": "24:53",
+            "t1": "2:00",
+            "bike": "1:38:30",
+            "t2": "00:48",
+            "run": "1:03:06"
           }
         }
       },
@@ -919,7 +1189,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "11",
             "time": "3:26:41",
-            "points": 10
+            "points": 10,
+            "swim": "19:41",
+            "t1": "2:57",
+            "bike": "2:00:53",
+            "t2": "00:42",
+            "run": "1:02:30"
           },
           "riv": {
             "name": "Will Draper",
@@ -929,7 +1204,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "19",
             "time": "3:24:20",
-            "points": 2
+            "points": 2,
+            "swim": "28:32",
+            "t1": "00:52",
+            "bike": "1:47:11",
+            "t2": "00:43",
+            "run": "1:07:04"
           },
           "dub": {
             "name": "Will Draper",
@@ -939,7 +1219,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "11",
             "time": "3:24:15",
-            "points": 10
+            "points": 10,
+            "swim": "27:15",
+            "t1": "3:10",
+            "bike": "1:50:20",
+            "t2": "1:02",
+            "run": "1:02:29"
           },
           "qat": {
             "name": "Will Draper",
@@ -949,7 +1234,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "16",
             "time": "3:10:50",
-            "points": 8
+            "points": 8,
+            "swim": "26:51",
+            "t1": "2:00",
+            "bike": "1:39:36",
+            "t2": "00:40",
+            "run": "1:01:45"
           }
         }
       },
@@ -982,7 +1272,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "12",
             "time": "3:45:11",
-            "points": 9
+            "points": 9,
+            "swim": "26:20",
+            "t1": "1:47",
+            "bike": "2:08:58",
+            "t2": "1:09",
+            "run": "1:06:58"
           },
           "sfo": {
             "name": "Jannik Schaufler",
@@ -992,7 +1287,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "12",
             "time": "3:26:50",
-            "points": 9
+            "points": 9,
+            "swim": "17:47",
+            "t1": "2:56",
+            "bike": "2:03:21",
+            "t2": "00:37",
+            "run": "1:02:10"
           },
           "riv": {
             "name": "Jannik Schaufler",
@@ -1002,7 +1302,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "14",
             "time": "3:15:15",
-            "points": 7
+            "points": 7,
+            "swim": "24:51",
+            "t1": "00:49",
+            "bike": "1:44:12",
+            "t2": "00:33",
+            "run": "1:04:52"
           },
           "dub": {
             "name": "Jannik Schaufler",
@@ -1012,7 +1317,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "24:38",
+            "t1": "2:56",
+            "bike": "1:54:27",
+            "t2": "1:03",
+            "run": ""
           },
           "qat": {
             "name": "Jannik Schaufler",
@@ -1022,7 +1332,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "19",
             "time": "3:15:42",
-            "points": 5
+            "points": 5,
+            "swim": "24:50",
+            "t1": "1:59",
+            "bike": "1:42:04",
+            "t2": "00:46",
+            "run": "1:06:05"
           }
         }
       },
@@ -1055,7 +1370,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "2",
             "time": "3:06:43",
-            "points": 29
+            "points": 29,
+            "swim": "24:49",
+            "t1": "00:44",
+            "bike": "1:42:05",
+            "t2": "00:29",
+            "run": "58:38"
           }
         }
       },
@@ -1088,7 +1408,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "12",
             "time": "3:25:58",
-            "points": 9
+            "points": 9,
+            "swim": "24:45",
+            "t1": "2:56",
+            "bike": "1:54:10",
+            "t2": "1:02",
+            "run": "1:03:07"
           },
           "qat": {
             "name": "Jack Hutchens",
@@ -1098,7 +1423,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "11",
             "time": "3:08:08",
-            "points": 16
+            "points": 16,
+            "swim": "25:02",
+            "t1": "2:06",
+            "bike": "1:43:08",
+            "t2": "00:42",
+            "run": "57:13"
           }
         }
       },
@@ -1131,7 +1461,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "17",
             "time": "3:31:49",
-            "points": 4
+            "points": 4,
+            "swim": "18:31",
+            "t1": "3:03",
+            "bike": "2:06:18",
+            "t2": "00:49",
+            "run": "1:03:10"
           },
           "dub": {
             "name": "Thomas Davis",
@@ -1141,7 +1476,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "13",
             "time": "3:26:36",
-            "points": 8
+            "points": 8,
+            "swim": "25:37",
+            "t1": "3:00",
+            "bike": "1:53:30",
+            "t2": "1:17",
+            "run": "1:03:15"
           },
           "qat": {
             "name": "Thomas Davis",
@@ -1151,7 +1491,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "13",
             "time": "3:08:24",
-            "points": 12
+            "points": 12,
+            "swim": "25:00",
+            "t1": "2:08",
+            "bike": "1:39:23",
+            "t2": "00:48",
+            "run": "1:01:07"
           }
         }
       },
@@ -1184,7 +1529,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "4",
             "time": "3:22:42",
-            "points": 23
+            "points": 23,
+            "swim": "17:42",
+            "t1": "2:48",
+            "bike": "2:03:22",
+            "t2": "00:37",
+            "run": "58:15"
           },
           "riv": {
             "name": "Morgan Pearson",
@@ -1194,7 +1544,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "24:43",
+            "t1": "00:46",
+            "bike": "1:44:21",
+            "t2": "00:45",
+            "run": ""
           }
         }
       },
@@ -1227,7 +1582,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "5",
             "time": "3:23:02",
-            "points": 20
+            "points": 20,
+            "swim": "17:59",
+            "t1": "3:03",
+            "bike": "2:03:13",
+            "t2": "00:32",
+            "run": "58:17"
           }
         }
       },
@@ -1260,7 +1620,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "5",
             "time": "3:30:27",
-            "points": 20
+            "points": 20,
+            "swim": "26:07",
+            "t1": "1:27",
+            "bike": "1:57:35",
+            "t2": "00:52",
+            "run": "1:04:28"
           }
         }
       },
@@ -1293,7 +1658,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "8",
             "time": "3:34:54",
-            "points": 14
+            "points": 14,
+            "swim": "26:16",
+            "t1": "1:44",
+            "bike": "1:53:40",
+            "t2": "1:02",
+            "run": "1:12:14"
           }
         }
       },
@@ -1326,7 +1696,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "14",
             "time": "3:27:01",
-            "points": 7
+            "points": 7,
+            "swim": "24:39",
+            "t1": "3:00",
+            "bike": "1:54:10",
+            "t2": "1:24",
+            "run": "1:03:49"
           },
           "qat": {
             "name": "Paul Schuster",
@@ -1336,7 +1711,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "18",
             "time": "3:12:45",
-            "points": 6
+            "points": 6,
+            "swim": "25:02",
+            "t1": "2:09",
+            "bike": "1:43:11",
+            "t2": "00:58",
+            "run": "1:01:27"
           }
         }
       },
@@ -1369,7 +1749,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "16",
             "time": "3:29:39",
-            "points": 5
+            "points": 5,
+            "swim": "24:27",
+            "t1": "2:53",
+            "bike": "1:57:51",
+            "t2": "1:17",
+            "run": "1:03:14"
           },
           "qat": {
             "name": "Quentin Barreau",
@@ -1379,7 +1764,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "17",
             "time": "3:12:21",
-            "points": 7
+            "points": 7,
+            "swim": "24:57",
+            "t1": "1:56",
+            "bike": "1:43:33",
+            "t2": "00:48",
+            "run": "1:01:08"
           }
         }
       },
@@ -1412,7 +1802,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "13",
             "time": "3:27:28",
-            "points": 8
+            "points": 8,
+            "swim": "19:42",
+            "t1": "3:10",
+            "bike": "2:05:31",
+            "t2": "00:42",
+            "run": "58:24"
           },
           "qat": {
             "name": "Blake Harris",
@@ -1422,7 +1817,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "20",
             "time": "3:17:44",
-            "points": 4
+            "points": 4,
+            "swim": "26:48",
+            "t1": "2:07",
+            "bike": "1:39:39",
+            "t2": "00:50",
+            "run": "1:08:23"
           }
         }
       },
@@ -1455,7 +1855,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "11",
             "time": "3:39:28",
-            "points": 10
+            "points": 10,
+            "swim": "26:01",
+            "t1": "1:41",
+            "bike": "2:02:33",
+            "t2": "1:06",
+            "run": "1:08:09"
           },
           "sfo": {
             "name": "Henri Schoeman",
@@ -1465,7 +1870,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "19",
             "time": "3:36:08",
-            "points": 2
+            "points": 2,
+            "swim": "17:48",
+            "t1": "3:16",
+            "bike": "2:09:39",
+            "t2": "00:47",
+            "run": "1:04:40"
           }
         }
       },
@@ -1498,7 +1908,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "10",
             "time": "3:25:47",
-            "points": 11
+            "points": 11,
+            "swim": "17:43",
+            "t1": "3:20",
+            "bike": "2:01:01",
+            "t2": "00:33",
+            "run": "1:03:13"
           }
         }
       },
@@ -1531,7 +1946,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "15",
             "time": "3:29:12",
-            "points": 6
+            "points": 6,
+            "swim": "27:57",
+            "t1": "3:07",
+            "bike": "1:51:30",
+            "t2": "1:17",
+            "run": "1:05:23"
           },
           "qat": {
             "name": "Ondrej Kubo",
@@ -1541,7 +1961,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "21",
             "time": "3:25:17",
-            "points": 2
+            "points": 2,
+            "swim": "28:26",
+            "t1": "2:13",
+            "bike": "1:45:25",
+            "t2": "1:02",
+            "run": "1:08:12"
           }
         }
       },
@@ -1574,7 +1999,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "14",
             "time": "3:28:39",
-            "points": 7
+            "points": 7,
+            "swim": "18:31",
+            "t1": "3:01",
+            "bike": "2:02:29",
+            "t2": "00:41",
+            "run": "1:03:58"
           }
         }
       },
@@ -1607,7 +2037,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "15",
             "time": "3:16:52",
-            "points": 6
+            "points": 6,
+            "swim": "24:44",
+            "t1": "00:50",
+            "bike": "1:43:59",
+            "t2": "00:29",
+            "run": "1:06:52"
           }
         }
       },
@@ -1640,7 +2075,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "15",
             "time": "3:30:31",
-            "points": 6
+            "points": 6,
+            "swim": "19:42",
+            "t1": "3:00",
+            "bike": "2:04:39",
+            "t2": "00:41",
+            "run": "1:02:31"
           },
           "qat": {
             "name": "Marcel Bolbat",
@@ -1650,7 +2090,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "27:55",
+            "t1": "2:05",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -1683,7 +2128,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "16",
             "time": "3:30:47",
-            "points": 5
+            "points": 5,
+            "swim": "18:32",
+            "t1": "3:11",
+            "bike": "2:02:03",
+            "t2": "00:44",
+            "run": "1:06:17"
           }
         }
       },
@@ -1716,7 +2166,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "16",
             "time": "3:51:46",
-            "points": 5
+            "points": 5,
+            "swim": "26:19",
+            "t1": "1:50",
+            "bike": "2:10:43",
+            "t2": "1:06",
+            "run": "1:11:50"
           }
         }
       },
@@ -1749,7 +2204,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "17",
             "time": "3:31:44",
-            "points": 4
+            "points": 4,
+            "swim": "27:17",
+            "t1": "3:12",
+            "bike": "1:55:45",
+            "t2": "1:18",
+            "run": "1:04:13"
           }
         }
       },
@@ -1782,7 +2242,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "17",
             "time": "3:20:51",
-            "points": 4
+            "points": 4,
+            "swim": "25:09",
+            "t1": "00:52",
+            "bike": "1:50:26",
+            "t2": "00:45",
+            "run": "1:03:41"
           }
         }
       },
@@ -1815,7 +2280,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "17",
             "time": "3:54:45",
-            "points": 4
+            "points": 4,
+            "swim": "27:34",
+            "t1": "1:46",
+            "bike": "2:07:47",
+            "t2": "1:06",
+            "run": "1:16:34"
           }
         }
       },
@@ -1848,7 +2318,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "18",
             "time": "3:34:11",
-            "points": 3
+            "points": 3,
+            "swim": "24:42",
+            "t1": "3:06",
+            "bike": "1:56:24",
+            "t2": "1:15",
+            "run": "1:08:46"
           },
           "qat": {
             "name": "Filipe Azevedo",
@@ -1858,7 +2333,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "24:57",
+            "t1": "2:09",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -1891,7 +2371,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "18",
             "time": "3:23:16",
-            "points": 3
+            "points": 3,
+            "swim": "25:19",
+            "t1": "00:51",
+            "bike": "1:51:16",
+            "t2": "00:38",
+            "run": "1:05:14"
           }
         }
       },
@@ -1924,7 +2409,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "18",
             "time": "3:34:05",
-            "points": 3
+            "points": 3,
+            "swim": "19:41",
+            "t1": "2:58",
+            "bike": "2:05:40",
+            "t2": "00:45",
+            "run": "1:05:03"
           }
         }
       },
@@ -1957,7 +2447,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "19",
             "time": "3:36:40",
-            "points": 2
+            "points": 2,
+            "swim": "24:40",
+            "t1": "2:57",
+            "bike": "1:58:45",
+            "t2": "1:26",
+            "run": "1:08:54"
           }
         }
       },
@@ -1990,7 +2485,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:34",
+            "t1": "3:01",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -2023,7 +2523,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "19:38",
+            "t1": "3:12",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -2056,7 +2561,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "29:06",
+            "t1": "1:44",
+            "bike": "2:21:46",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -2089,7 +2599,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:06",
+            "t1": "1:40",
+            "bike": "2:15:00",
+            "t2": "1:13",
+            "run": ""
           }
         }
       },
@@ -2190,7 +2705,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "1",
             "time": "3:21:58",
-            "points": 35
+            "points": 35,
+            "swim": "26:09",
+            "t1": "1:38",
+            "bike": "1:51:32",
+            "t2": "00:48",
+            "run": "1:01:54"
           },
           "sfo": {
             "name": "Hayden Wilde",
@@ -2200,7 +2720,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "3",
             "time": "3:21:13",
-            "points": 26
+            "points": 26,
+            "swim": "18:27",
+            "t1": "3:03",
+            "bike": "2:00:25",
+            "t2": "00:35",
+            "run": "58:44"
           },
           "riv": {
             "name": "Hayden Wilde",
@@ -2210,7 +2735,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "1",
             "time": "3:06:24",
-            "points": 35
+            "points": 35,
+            "swim": "24:48",
+            "t1": "00:39",
+            "bike": "1:42:09",
+            "t2": "00:41",
+            "run": "58:09"
           },
           "dub": {
             "name": "Hayden Wilde",
@@ -2220,7 +2750,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "1",
             "time": "3:11:43",
-            "points": 35
+            "points": 35,
+            "swim": "24:23",
+            "t1": "2:52",
+            "bike": "1:46:58",
+            "t2": "00:47",
+            "run": "56:46"
           },
           "qat": {
             "name": "Hayden Wilde",
@@ -2230,7 +2765,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "1",
             "time": "2:57:04",
-            "points": 55
+            "points": 55,
+            "swim": "24:48",
+            "t1": "1:50",
+            "bike": "1:33:06",
+            "t2": "00:42",
+            "run": "56:40"
           }
         }
       },
@@ -2263,7 +2803,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "13",
             "time": "3:46:13",
-            "points": 8
+            "points": 8,
+            "swim": "26:20",
+            "t1": "1:43",
+            "bike": "2:07:56",
+            "t2": "1:08",
+            "run": "1:09:09"
           },
           "riv": {
             "name": "Kyle Smith",
@@ -2273,7 +2818,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "3",
             "time": "3:06:48",
-            "points": 26
+            "points": 26,
+            "swim": "24:48",
+            "t1": "00:41",
+            "bike": "1:42:11",
+            "t2": "00:34",
+            "run": "58:35"
           },
           "dub": {
             "name": "Kyle Smith",
@@ -2283,7 +2833,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "2",
             "time": "3:12:52",
-            "points": 29
+            "points": 29,
+            "swim": "24:41",
+            "t1": "2:33",
+            "bike": "1:47:00",
+            "t2": "00:53",
+            "run": "57:48"
           },
           "qat": {
             "name": "Kyle Smith",
@@ -2293,7 +2848,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "2",
             "time": "2:58:37",
-            "points": 46
+            "points": 46,
+            "swim": "24:56",
+            "t1": "1:51",
+            "bike": "1:33:01",
+            "t2": "00:36",
+            "run": "58:15"
           }
         }
       },
@@ -2326,7 +2886,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "1",
             "time": "3:17:25",
-            "points": 35
+            "points": 35,
+            "swim": "17:54",
+            "t1": "2:53",
+            "bike": "1:55:34",
+            "t2": "00:30",
+            "run": "1:00:35"
           },
           "riv": {
             "name": "Rico Bogen",
@@ -2336,7 +2901,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "13",
             "time": "3:14:05",
-            "points": 8
+            "points": 8,
+            "swim": "24:50",
+            "t1": "00:44",
+            "bike": "1:41:40",
+            "t2": "00:34",
+            "run": "1:06:19"
           },
           "dub": {
             "name": "Rico Bogen",
@@ -2346,7 +2916,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "9",
             "time": "3:17:50",
-            "points": 12
+            "points": 12,
+            "swim": "24:18",
+            "t1": "2:59",
+            "bike": "1:46:51",
+            "t2": "00:50",
+            "run": "1:02:54"
           },
           "qat": {
             "name": "Rico Bogen",
@@ -2356,7 +2931,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "4",
             "time": "3:01:02",
-            "points": 37
+            "points": 37,
+            "swim": "24:52",
+            "t1": "1:48",
+            "bike": "1:33:02",
+            "t2": "00:43",
+            "run": "1:00:40"
           }
         }
       },
@@ -2389,7 +2969,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "2",
             "time": "3:18:30",
-            "points": 29
+            "points": 29,
+            "swim": "17:53",
+            "t1": "2:54",
+            "bike": "1:57:58",
+            "t2": "00:38",
+            "run": "59:09"
           },
           "riv": {
             "name": "Lasse Nygaard Priester",
@@ -2399,7 +2984,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "5",
             "time": "3:09:29",
-            "points": 20
+            "points": 20,
+            "swim": "24:50",
+            "t1": "00:45",
+            "bike": "1:43:52",
+            "t2": "00:31",
+            "run": "59:32"
           },
           "qat": {
             "name": "Lasse Nygaard Priester",
@@ -2409,7 +2999,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "3",
             "time": "3:00:12",
-            "points": 41
+            "points": 41,
+            "swim": "24:53",
+            "t1": "1:57",
+            "bike": "1:38:33",
+            "t2": "00:36",
+            "run": "54:16"
           }
         }
       },
@@ -2442,7 +3037,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "3",
             "time": "3:29:11",
-            "points": 26
+            "points": 26,
+            "swim": "26:13",
+            "t1": "1:39",
+            "bike": "1:54:41",
+            "t2": "1:00",
+            "run": "1:05:40"
           },
           "dub": {
             "name": "Mika Noodt",
@@ -2452,7 +3052,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "3",
             "time": "3:14:01",
-            "points": 26
+            "points": 26,
+            "swim": "24:29",
+            "t1": "2:46",
+            "bike": "1:46:58",
+            "t2": "1:01",
+            "run": "58:50"
           },
           "qat": {
             "name": "Mika Noodt",
@@ -2462,7 +3067,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "5",
             "time": "3:01:38",
-            "points": 33
+            "points": 33,
+            "swim": "24:51",
+            "t1": "1:55",
+            "bike": "1:33:07",
+            "t2": "00:41",
+            "run": "1:01:05"
           }
         }
       },
@@ -2495,7 +3105,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "4",
             "time": "3:29:54",
-            "points": 23
+            "points": 23,
+            "swim": "26:02",
+            "t1": "1:25",
+            "bike": "1:56:54",
+            "t2": "1:07",
+            "run": "1:04:28"
           },
           "riv": {
             "name": "Menno Koolhaas",
@@ -2505,7 +3120,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "8",
             "time": "3:10:22",
-            "points": 14
+            "points": 14,
+            "swim": "24:44",
+            "t1": "00:39",
+            "bike": "1:44:13",
+            "t2": "00:43",
+            "run": "1:00:04"
           },
           "dub": {
             "name": "Menno Koolhaas",
@@ -2515,7 +3135,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "5",
             "time": "3:15:40",
-            "points": 20
+            "points": 20,
+            "swim": "24:21",
+            "t1": "2:37",
+            "bike": "1:51:04",
+            "t2": "00:55",
+            "run": "56:45"
           },
           "qat": {
             "name": "Menno Koolhaas",
@@ -2525,7 +3150,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "7",
             "time": "3:04:24",
-            "points": 27
+            "points": 27,
+            "swim": "24:52",
+            "t1": "1:52",
+            "bike": "1:38:31",
+            "t2": "00:33",
+            "run": "58:36"
           }
         }
       },
@@ -2558,7 +3188,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "15",
             "time": "3:50:26",
-            "points": 6
+            "points": 6,
+            "swim": "26:16",
+            "t1": "1:48",
+            "bike": "2:02:31",
+            "t2": "1:15",
+            "run": "1:18:39"
           },
           "sfo": {
             "name": "Henry Räppo",
@@ -2568,7 +3203,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "8",
             "time": "3:24:16",
-            "points": 14
+            "points": 14,
+            "swim": "17:50",
+            "t1": "2:58",
+            "bike": "2:01:30",
+            "t2": "00:43",
+            "run": "1:01:17"
           },
           "riv": {
             "name": "Henry Räppo",
@@ -2578,7 +3218,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "11",
             "time": "3:12:11",
-            "points": 10
+            "points": 10,
+            "swim": "24:51",
+            "t1": "00:52",
+            "bike": "1:43:44",
+            "t2": "00:40",
+            "run": "1:02:06"
           },
           "dub": {
             "name": "Henry Räppo",
@@ -2588,7 +3233,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "6",
             "time": "3:16:07",
-            "points": 18
+            "points": 18,
+            "swim": "24:23",
+            "t1": "2:45",
+            "bike": "1:47:21",
+            "t2": "00:57",
+            "run": "1:00:41"
           },
           "qat": {
             "name": "Henry Räppo",
@@ -2598,7 +3248,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "6",
             "time": "3:02:38",
-            "points": 30
+            "points": 30,
+            "swim": "24:53",
+            "t1": "1:59",
+            "bike": "1:36:16",
+            "t2": "00:41",
+            "run": "58:51"
           }
         }
       },
@@ -2631,7 +3286,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "9",
             "time": "3:36:52",
-            "points": 12
+            "points": 12,
+            "swim": "29:01",
+            "t1": "1:57",
+            "bike": "1:59:55",
+            "t2": "1:04",
+            "run": "1:04:57"
           },
           "sfo": {
             "name": "Gregor Payet",
@@ -2641,7 +3301,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "9",
             "time": "3:25:06",
-            "points": 12
+            "points": 12,
+            "swim": "19:35",
+            "t1": "3:06",
+            "bike": "2:01:08",
+            "t2": "00:41",
+            "run": "1:00:39"
           },
           "riv": {
             "name": "Gregor Payet",
@@ -2651,7 +3316,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "7",
             "time": "3:10:14",
-            "points": 16
+            "points": 16,
+            "swim": "24:59",
+            "t1": "00:44",
+            "bike": "1:43:55",
+            "t2": "00:37",
+            "run": "1:00:00"
           },
           "dub": {
             "name": "Gregor Payet",
@@ -2661,7 +3331,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "7",
             "time": "3:17:01",
-            "points": 16
+            "points": 16,
+            "swim": "24:36",
+            "t1": "2:45",
+            "bike": "1:50:39",
+            "t2": "00:51",
+            "run": "58:12"
           },
           "qat": {
             "name": "Gregor Payet",
@@ -2671,7 +3346,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "8",
             "time": "3:05:07",
-            "points": 24
+            "points": 24,
+            "swim": "24:58",
+            "t1": "1:53",
+            "bike": "1:39:31",
+            "t2": "00:33",
+            "run": "58:14"
           }
         }
       },
@@ -2704,7 +3384,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "6",
             "time": "3:31:08",
-            "points": 18
+            "points": 18,
+            "swim": "26:17",
+            "t1": "1:36",
+            "bike": "2:00:59",
+            "t2": "00:54",
+            "run": "1:01:24"
           },
           "sfo": {
             "name": "Jake Birtwhistle",
@@ -2714,7 +3399,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "6",
             "time": "3:23:23",
-            "points": 18
+            "points": 18,
+            "swim": "17:57",
+            "t1": "3:08",
+            "bike": "2:01:30",
+            "t2": "00:36",
+            "run": "1:00:13"
           },
           "riv": {
             "name": "Jake Birtwhistle",
@@ -2724,7 +3414,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "4",
             "time": "3:08:22",
-            "points": 23
+            "points": 23,
+            "swim": "24:52",
+            "t1": "00:50",
+            "bike": "1:42:02",
+            "t2": "00:32",
+            "run": "1:00:08"
           }
         }
       },
@@ -2757,7 +3452,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "10",
             "time": "3:37:18",
-            "points": 11
+            "points": 11,
+            "swim": "27:29",
+            "t1": "1:39",
+            "bike": "1:59:54",
+            "t2": "1:04",
+            "run": "1:07:14"
           },
           "sfo": {
             "name": "Kurt McDonald",
@@ -2767,7 +3467,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "7",
             "time": "3:23:44",
-            "points": 16
+            "points": 16,
+            "swim": "18:32",
+            "t1": "3:03",
+            "bike": "2:00:46",
+            "t2": "00:37",
+            "run": "1:00:48"
           },
           "riv": {
             "name": "Kurt McDonald",
@@ -2777,7 +3482,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "16",
             "time": "3:18:48",
-            "points": 5
+            "points": 5,
+            "swim": "25:00",
+            "t1": "00:46",
+            "bike": "1:43:50",
+            "t2": "00:33",
+            "run": "1:08:41"
           },
           "dub": {
             "name": "Kurt McDonald",
@@ -2787,7 +3497,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "8",
             "time": "3:17:15",
-            "points": 14
+            "points": 14,
+            "swim": "24:42",
+            "t1": "2:44",
+            "bike": "1:48:55",
+            "t2": "00:53",
+            "run": "1:00:03"
           },
           "qat": {
             "name": "Kurt McDonald",
@@ -2797,7 +3512,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "12",
             "time": "3:08:17",
-            "points": 14
+            "points": 14,
+            "swim": "25:03",
+            "t1": "2:02",
+            "bike": "1:38:27",
+            "t2": "00:39",
+            "run": "1:02:08"
           }
         }
       },
@@ -2830,7 +3550,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "2",
             "time": "3:28:19",
-            "points": 29
+            "points": 29,
+            "swim": "26:00",
+            "t1": "1:35",
+            "bike": "1:53:57",
+            "t2": "00:47",
+            "run": "1:06:02"
           },
           "riv": {
             "name": "Samuel Dickinson",
@@ -2840,7 +3565,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "6",
             "time": "3:10:05",
-            "points": 18
+            "points": 18,
+            "swim": "24:42",
+            "t1": "00:45",
+            "bike": "1:42:13",
+            "t2": "00:30",
+            "run": "1:01:57"
           }
         }
       },
@@ -2873,7 +3603,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "4",
             "time": "3:15:12",
-            "points": 23
+            "points": 23,
+            "swim": "24:25",
+            "t1": "3:02",
+            "bike": "1:46:49",
+            "t2": "00:53",
+            "run": "1:00:06"
           },
           "qat": {
             "name": "Andrea Salvisberg",
@@ -2883,7 +3618,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "9",
             "time": "3:06:33",
-            "points": 21
+            "points": 21,
+            "swim": "25:03",
+            "t1": "2:09",
+            "bike": "1:38:07",
+            "t2": "00:39",
+            "run": "1:00:38"
           }
         }
       },
@@ -2916,7 +3656,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "14",
             "time": "3:49:53",
-            "points": 7
+            "points": 7,
+            "swim": "26:20",
+            "t1": "1:48",
+            "bike": "2:09:03",
+            "t2": "1:04",
+            "run": "1:11:40"
           },
           "riv": {
             "name": "Wilhelm Hirsch",
@@ -2926,7 +3671,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "10",
             "time": "3:11:25",
-            "points": 11
+            "points": 11,
+            "swim": "24:49",
+            "t1": "00:49",
+            "bike": "1:44:14",
+            "t2": "00:35",
+            "run": "1:00:59"
           },
           "qat": {
             "name": "Wilhelm Hirsch",
@@ -2936,7 +3686,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "10",
             "time": "3:07:03",
-            "points": 18
+            "points": 18,
+            "swim": "24:56",
+            "t1": "1:59",
+            "bike": "1:38:32",
+            "t2": "00:30",
+            "run": "1:01:08"
           }
         }
       },
@@ -2969,7 +3724,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "7",
             "time": "3:33:27",
-            "points": 16
+            "points": 16,
+            "swim": "26:11",
+            "t1": "1:41",
+            "bike": "1:57:48",
+            "t2": "00:58",
+            "run": "1:06:52"
           },
           "riv": {
             "name": "Youri Keulen",
@@ -2979,7 +3739,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "12",
             "time": "3:12:21",
-            "points": 9
+            "points": 9,
+            "swim": "25:05",
+            "t1": "00:51",
+            "bike": "1:43:49",
+            "t2": "00:43",
+            "run": "1:01:56"
           },
           "qat": {
             "name": "Youri Keulen",
@@ -2989,7 +3754,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "14",
             "time": "3:09:00",
-            "points": 10
+            "points": 10,
+            "swim": "24:59",
+            "t1": "2:10",
+            "bike": "1:40:49",
+            "t2": "00:48",
+            "run": "1:00:15"
           }
         }
       },
@@ -3022,7 +3792,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "9",
             "time": "3:10:36",
-            "points": 12
+            "points": 12,
+            "swim": "24:51",
+            "t1": "00:48",
+            "bike": "1:42:08",
+            "t2": "00:36",
+            "run": "1:02:16"
           },
           "dub": {
             "name": "Antonio Benito López",
@@ -3032,7 +3807,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "10",
             "time": "3:22:06",
-            "points": 11
+            "points": 11,
+            "swim": "24:23",
+            "t1": "2:50",
+            "bike": "1:49:13",
+            "t2": "1:02",
+            "run": "1:04:40"
           },
           "qat": {
             "name": "Antonio Benito López",
@@ -3042,7 +3822,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "15",
             "time": "3:09:15",
-            "points": 9
+            "points": 9,
+            "swim": "24:53",
+            "t1": "2:00",
+            "bike": "1:38:30",
+            "t2": "00:48",
+            "run": "1:03:06"
           }
         }
       },
@@ -3075,7 +3860,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "11",
             "time": "3:26:41",
-            "points": 10
+            "points": 10,
+            "swim": "19:41",
+            "t1": "2:57",
+            "bike": "2:00:53",
+            "t2": "00:42",
+            "run": "1:02:30"
           },
           "riv": {
             "name": "Will Draper",
@@ -3085,7 +3875,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "19",
             "time": "3:24:20",
-            "points": 2
+            "points": 2,
+            "swim": "28:32",
+            "t1": "00:52",
+            "bike": "1:47:11",
+            "t2": "00:43",
+            "run": "1:07:04"
           },
           "dub": {
             "name": "Will Draper",
@@ -3095,7 +3890,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "11",
             "time": "3:24:15",
-            "points": 10
+            "points": 10,
+            "swim": "27:15",
+            "t1": "3:10",
+            "bike": "1:50:20",
+            "t2": "1:02",
+            "run": "1:02:29"
           },
           "qat": {
             "name": "Will Draper",
@@ -3105,7 +3905,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "16",
             "time": "3:10:50",
-            "points": 8
+            "points": 8,
+            "swim": "26:51",
+            "t1": "2:00",
+            "bike": "1:39:36",
+            "t2": "00:40",
+            "run": "1:01:45"
           }
         }
       },
@@ -3138,7 +3943,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "12",
             "time": "3:45:11",
-            "points": 9
+            "points": 9,
+            "swim": "26:20",
+            "t1": "1:47",
+            "bike": "2:08:58",
+            "t2": "1:09",
+            "run": "1:06:58"
           },
           "sfo": {
             "name": "Jannik Schaufler",
@@ -3148,7 +3958,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "12",
             "time": "3:26:50",
-            "points": 9
+            "points": 9,
+            "swim": "17:47",
+            "t1": "2:56",
+            "bike": "2:03:21",
+            "t2": "00:37",
+            "run": "1:02:10"
           },
           "riv": {
             "name": "Jannik Schaufler",
@@ -3158,7 +3973,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "14",
             "time": "3:15:15",
-            "points": 7
+            "points": 7,
+            "swim": "24:51",
+            "t1": "00:49",
+            "bike": "1:44:12",
+            "t2": "00:33",
+            "run": "1:04:52"
           },
           "dub": {
             "name": "Jannik Schaufler",
@@ -3168,7 +3988,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "24:38",
+            "t1": "2:56",
+            "bike": "1:54:27",
+            "t2": "1:03",
+            "run": ""
           },
           "qat": {
             "name": "Jannik Schaufler",
@@ -3178,7 +4003,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "19",
             "time": "3:15:42",
-            "points": 5
+            "points": 5,
+            "swim": "24:50",
+            "t1": "1:59",
+            "bike": "1:42:04",
+            "t2": "00:46",
+            "run": "1:06:05"
           }
         }
       },
@@ -3211,7 +4041,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "2",
             "time": "3:06:43",
-            "points": 29
+            "points": 29,
+            "swim": "24:49",
+            "t1": "00:44",
+            "bike": "1:42:05",
+            "t2": "00:29",
+            "run": "58:38"
           }
         }
       },
@@ -3244,7 +4079,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "12",
             "time": "3:25:58",
-            "points": 9
+            "points": 9,
+            "swim": "24:45",
+            "t1": "2:56",
+            "bike": "1:54:10",
+            "t2": "1:02",
+            "run": "1:03:07"
           },
           "qat": {
             "name": "Jack Hutchens",
@@ -3254,7 +4094,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "11",
             "time": "3:08:08",
-            "points": 16
+            "points": 16,
+            "swim": "25:02",
+            "t1": "2:06",
+            "bike": "1:43:08",
+            "t2": "00:42",
+            "run": "57:13"
           }
         }
       },
@@ -3287,7 +4132,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "17",
             "time": "3:31:49",
-            "points": 4
+            "points": 4,
+            "swim": "18:31",
+            "t1": "3:03",
+            "bike": "2:06:18",
+            "t2": "00:49",
+            "run": "1:03:10"
           },
           "dub": {
             "name": "Thomas Davis",
@@ -3297,7 +4147,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "13",
             "time": "3:26:36",
-            "points": 8
+            "points": 8,
+            "swim": "25:37",
+            "t1": "3:00",
+            "bike": "1:53:30",
+            "t2": "1:17",
+            "run": "1:03:15"
           },
           "qat": {
             "name": "Thomas Davis",
@@ -3307,7 +4162,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "13",
             "time": "3:08:24",
-            "points": 12
+            "points": 12,
+            "swim": "25:00",
+            "t1": "2:08",
+            "bike": "1:39:23",
+            "t2": "00:48",
+            "run": "1:01:07"
           }
         }
       },
@@ -3340,7 +4200,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "4",
             "time": "3:22:42",
-            "points": 23
+            "points": 23,
+            "swim": "17:42",
+            "t1": "2:48",
+            "bike": "2:03:22",
+            "t2": "00:37",
+            "run": "58:15"
           },
           "riv": {
             "name": "Morgan Pearson",
@@ -3350,7 +4215,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "24:43",
+            "t1": "00:46",
+            "bike": "1:44:21",
+            "t2": "00:45",
+            "run": ""
           }
         }
       },
@@ -3383,7 +4253,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "5",
             "time": "3:23:02",
-            "points": 20
+            "points": 20,
+            "swim": "17:59",
+            "t1": "3:03",
+            "bike": "2:03:13",
+            "t2": "00:32",
+            "run": "58:17"
           }
         }
       },
@@ -3416,7 +4291,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "5",
             "time": "3:30:27",
-            "points": 20
+            "points": 20,
+            "swim": "26:07",
+            "t1": "1:27",
+            "bike": "1:57:35",
+            "t2": "00:52",
+            "run": "1:04:28"
           }
         }
       },
@@ -3449,7 +4329,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "8",
             "time": "3:34:54",
-            "points": 14
+            "points": 14,
+            "swim": "26:16",
+            "t1": "1:44",
+            "bike": "1:53:40",
+            "t2": "1:02",
+            "run": "1:12:14"
           }
         }
       },
@@ -3482,7 +4367,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "14",
             "time": "3:27:01",
-            "points": 7
+            "points": 7,
+            "swim": "24:39",
+            "t1": "3:00",
+            "bike": "1:54:10",
+            "t2": "1:24",
+            "run": "1:03:49"
           },
           "qat": {
             "name": "Paul Schuster",
@@ -3492,7 +4382,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "18",
             "time": "3:12:45",
-            "points": 6
+            "points": 6,
+            "swim": "25:02",
+            "t1": "2:09",
+            "bike": "1:43:11",
+            "t2": "00:58",
+            "run": "1:01:27"
           }
         }
       },
@@ -3525,7 +4420,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "16",
             "time": "3:29:39",
-            "points": 5
+            "points": 5,
+            "swim": "24:27",
+            "t1": "2:53",
+            "bike": "1:57:51",
+            "t2": "1:17",
+            "run": "1:03:14"
           },
           "qat": {
             "name": "Quentin Barreau",
@@ -3535,7 +4435,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "17",
             "time": "3:12:21",
-            "points": 7
+            "points": 7,
+            "swim": "24:57",
+            "t1": "1:56",
+            "bike": "1:43:33",
+            "t2": "00:48",
+            "run": "1:01:08"
           }
         }
       },
@@ -3568,7 +4473,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "13",
             "time": "3:27:28",
-            "points": 8
+            "points": 8,
+            "swim": "19:42",
+            "t1": "3:10",
+            "bike": "2:05:31",
+            "t2": "00:42",
+            "run": "58:24"
           },
           "qat": {
             "name": "Blake Harris",
@@ -3578,7 +4488,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "20",
             "time": "3:17:44",
-            "points": 4
+            "points": 4,
+            "swim": "26:48",
+            "t1": "2:07",
+            "bike": "1:39:39",
+            "t2": "00:50",
+            "run": "1:08:23"
           }
         }
       },
@@ -3611,7 +4526,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "11",
             "time": "3:39:28",
-            "points": 10
+            "points": 10,
+            "swim": "26:01",
+            "t1": "1:41",
+            "bike": "2:02:33",
+            "t2": "1:06",
+            "run": "1:08:09"
           },
           "sfo": {
             "name": "Henri Schoeman",
@@ -3621,7 +4541,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "19",
             "time": "3:36:08",
-            "points": 2
+            "points": 2,
+            "swim": "17:48",
+            "t1": "3:16",
+            "bike": "2:09:39",
+            "t2": "00:47",
+            "run": "1:04:40"
           }
         }
       },
@@ -3654,7 +4579,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "10",
             "time": "3:25:47",
-            "points": 11
+            "points": 11,
+            "swim": "17:43",
+            "t1": "3:20",
+            "bike": "2:01:01",
+            "t2": "00:33",
+            "run": "1:03:13"
           }
         }
       },
@@ -3687,7 +4617,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "15",
             "time": "3:29:12",
-            "points": 6
+            "points": 6,
+            "swim": "27:57",
+            "t1": "3:07",
+            "bike": "1:51:30",
+            "t2": "1:17",
+            "run": "1:05:23"
           },
           "qat": {
             "name": "Ondrej Kubo",
@@ -3697,7 +4632,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "21",
             "time": "3:25:17",
-            "points": 2
+            "points": 2,
+            "swim": "28:26",
+            "t1": "2:13",
+            "bike": "1:45:25",
+            "t2": "1:02",
+            "run": "1:08:12"
           }
         }
       },
@@ -3730,7 +4670,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "14",
             "time": "3:28:39",
-            "points": 7
+            "points": 7,
+            "swim": "18:31",
+            "t1": "3:01",
+            "bike": "2:02:29",
+            "t2": "00:41",
+            "run": "1:03:58"
           }
         }
       },
@@ -3763,7 +4708,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "15",
             "time": "3:16:52",
-            "points": 6
+            "points": 6,
+            "swim": "24:44",
+            "t1": "00:50",
+            "bike": "1:43:59",
+            "t2": "00:29",
+            "run": "1:06:52"
           }
         }
       },
@@ -3796,7 +4746,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "15",
             "time": "3:30:31",
-            "points": 6
+            "points": 6,
+            "swim": "19:42",
+            "t1": "3:00",
+            "bike": "2:04:39",
+            "t2": "00:41",
+            "run": "1:02:31"
           },
           "qat": {
             "name": "Marcel Bolbat",
@@ -3806,7 +4761,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "27:55",
+            "t1": "2:05",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -3839,7 +4799,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "16",
             "time": "3:30:47",
-            "points": 5
+            "points": 5,
+            "swim": "18:32",
+            "t1": "3:11",
+            "bike": "2:02:03",
+            "t2": "00:44",
+            "run": "1:06:17"
           }
         }
       },
@@ -3872,7 +4837,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "16",
             "time": "3:51:46",
-            "points": 5
+            "points": 5,
+            "swim": "26:19",
+            "t1": "1:50",
+            "bike": "2:10:43",
+            "t2": "1:06",
+            "run": "1:11:50"
           }
         }
       },
@@ -3905,7 +4875,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "17",
             "time": "3:31:44",
-            "points": 4
+            "points": 4,
+            "swim": "27:17",
+            "t1": "3:12",
+            "bike": "1:55:45",
+            "t2": "1:18",
+            "run": "1:04:13"
           }
         }
       },
@@ -3938,7 +4913,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "17",
             "time": "3:20:51",
-            "points": 4
+            "points": 4,
+            "swim": "25:09",
+            "t1": "00:52",
+            "bike": "1:50:26",
+            "t2": "00:45",
+            "run": "1:03:41"
           }
         }
       },
@@ -3971,7 +4951,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "17",
             "time": "3:54:45",
-            "points": 4
+            "points": 4,
+            "swim": "27:34",
+            "t1": "1:46",
+            "bike": "2:07:47",
+            "t2": "1:06",
+            "run": "1:16:34"
           }
         }
       },
@@ -4004,7 +4989,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "18",
             "time": "3:34:11",
-            "points": 3
+            "points": 3,
+            "swim": "24:42",
+            "t1": "3:06",
+            "bike": "1:56:24",
+            "t2": "1:15",
+            "run": "1:08:46"
           },
           "qat": {
             "name": "Filipe Azevedo",
@@ -4014,7 +5004,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "24:57",
+            "t1": "2:09",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -4047,7 +5042,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
             "position": "18",
             "time": "3:23:16",
-            "points": 3
+            "points": 3,
+            "swim": "25:19",
+            "t1": "00:51",
+            "bike": "1:51:16",
+            "t2": "00:38",
+            "run": "1:05:14"
           }
         }
       },
@@ -4080,7 +5080,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "18",
             "time": "3:34:05",
-            "points": 3
+            "points": 3,
+            "swim": "19:41",
+            "t1": "2:58",
+            "bike": "2:05:40",
+            "t2": "00:45",
+            "run": "1:05:03"
           }
         }
       },
@@ -4113,7 +5118,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "19",
             "time": "3:36:40",
-            "points": 2
+            "points": 2,
+            "swim": "24:40",
+            "t1": "2:57",
+            "bike": "1:58:45",
+            "t2": "1:26",
+            "run": "1:08:54"
           }
         }
       },
@@ -4146,7 +5156,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:34",
+            "t1": "3:01",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -4179,7 +5194,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "19:38",
+            "t1": "3:12",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -4212,7 +5232,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "29:06",
+            "t1": "1:44",
+            "bike": "2:21:46",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -4245,7 +5270,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:06",
+            "t1": "1:40",
+            "bike": "2:15:00",
+            "t2": "1:13",
+            "run": ""
           }
         }
       },
@@ -4348,7 +5378,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "2",
             "time": "3:39:23",
-            "points": 29
+            "points": 29,
+            "swim": "26:37",
+            "t1": "1:46",
+            "bike": "1:58:42",
+            "t2": "00:34",
+            "run": "1:11:45"
           },
           "van": {
             "name": "Julie Derron",
@@ -4358,7 +5393,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "1",
             "time": "3:33:26",
-            "points": 35
+            "points": 35,
+            "swim": "25:27",
+            "t1": "1:34",
+            "bike": "2:01:40",
+            "t2": "00:29",
+            "run": "1:04:19"
           },
           "dub": {
             "name": "Julie Derron",
@@ -4368,7 +5408,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "3",
             "time": "3:37:25",
-            "points": 26
+            "points": 26,
+            "swim": "26:46",
+            "t1": "3:06",
+            "bike": "2:01:26",
+            "t2": "00:50",
+            "run": "1:05:19"
           },
           "qat": {
             "name": "Julie Derron",
@@ -4378,7 +5423,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "1",
             "time": "3:18:04",
-            "points": 55
+            "points": 55,
+            "swim": "26:19",
+            "t1": "2:04",
+            "bike": "1:46:43",
+            "t2": "00:35",
+            "run": "1:02:24"
           }
         }
       },
@@ -4411,7 +5461,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "1",
             "time": "3:38:03",
-            "points": 35
+            "points": 35,
+            "swim": "26:23",
+            "t1": "1:42",
+            "bike": "1:59:23",
+            "t2": "00:57",
+            "run": "1:09:40"
           },
           "van": {
             "name": "Georgia Taylor-Brown",
@@ -4421,7 +5476,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "3",
             "time": "3:36:27",
-            "points": 26
+            "points": 26,
+            "swim": "24:42",
+            "t1": "1:42",
+            "bike": "2:03:18",
+            "t2": "00:40",
+            "run": "1:06:08"
           },
           "dub": {
             "name": "Georgia Taylor-Brown",
@@ -4431,7 +5491,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "1",
             "time": "3:35:19",
-            "points": 35
+            "points": 35,
+            "swim": "25:52",
+            "t1": "3:07",
+            "bike": "2:00:21",
+            "t2": "1:24",
+            "run": "1:04:37"
           },
           "qat": {
             "name": "Georgia Taylor-Brown",
@@ -4441,7 +5506,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "6",
             "time": "3:22:46",
-            "points": 30
+            "points": 30,
+            "swim": "26:21",
+            "t1": "2:03",
+            "bike": "1:47:19",
+            "t2": "00:52",
+            "run": "1:06:13"
           }
         }
       },
@@ -4474,7 +5544,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "3",
             "time": "3:33:11",
-            "points": 26
+            "points": 26,
+            "swim": "26:09",
+            "t1": "1:29",
+            "bike": "1:58:03",
+            "t2": "00:43",
+            "run": "1:06:50"
           },
           "spa": {
             "name": "Imogen Simmonds",
@@ -4484,7 +5559,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "7",
             "time": "3:43:28",
-            "points": 16
+            "points": 16,
+            "swim": "26:29",
+            "t1": "1:52",
+            "bike": "2:00:53",
+            "t2": "00:50",
+            "run": "1:13:26"
           },
           "van": {
             "name": "Imogen Simmonds",
@@ -4494,7 +5574,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "5",
             "time": "3:38:10",
-            "points": 20
+            "points": 20,
+            "swim": "24:07",
+            "t1": "1:46",
+            "bike": "2:02:28",
+            "t2": "00:49",
+            "run": "1:09:03"
           },
           "qat": {
             "name": "Imogen Simmonds",
@@ -4504,7 +5589,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "3",
             "time": "3:20:26",
-            "points": 41
+            "points": 41,
+            "swim": "26:16",
+            "t1": "2:32",
+            "bike": "1:46:10",
+            "t2": "00:59",
+            "run": "1:04:32"
           }
         }
       },
@@ -4537,7 +5627,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "4",
             "time": "3:35:25",
-            "points": 23
+            "points": 23,
+            "swim": "26:18",
+            "t1": "1:38",
+            "bike": "1:59:53",
+            "t2": "00:49",
+            "run": "1:06:50"
           },
           "spa": {
             "name": "Nicole Van der Kaay",
@@ -4547,7 +5642,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "16",
             "time": "3:56:24",
-            "points": 5
+            "points": 5,
+            "swim": "26:27",
+            "t1": "1:29",
+            "bike": "2:05:36",
+            "t2": "00:50",
+            "run": "1:22:05"
           },
           "van": {
             "name": "Nicole Van der Kaay",
@@ -4557,7 +5657,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "10",
             "time": "3:42:04",
-            "points": 11
+            "points": 11,
+            "swim": "24:39",
+            "t1": "1:32",
+            "bike": "2:06:33",
+            "t2": "00:42",
+            "run": "1:08:41"
           },
           "dub": {
             "name": "Nicole Van der Kaay",
@@ -4567,7 +5672,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "2",
             "time": "3:35:29",
-            "points": 29
+            "points": 29,
+            "swim": "26:51",
+            "t1": "3:05",
+            "bike": "1:59:14",
+            "t2": "1:12",
+            "run": "1:05:08"
           },
           "qat": {
             "name": "Nicole Van der Kaay",
@@ -4577,7 +5687,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "7",
             "time": "3:23:19",
-            "points": 27
+            "points": 27,
+            "swim": "26:14",
+            "t1": "1:57",
+            "bike": "1:47:58",
+            "t2": "00:52",
+            "run": "1:06:20"
           }
         }
       },
@@ -4610,7 +5725,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "6",
             "time": "3:36:41",
-            "points": 18
+            "points": 18,
+            "swim": "26:41",
+            "t1": "1:16",
+            "bike": "1:59:47",
+            "t2": "00:59",
+            "run": "1:08:01"
           },
           "spa": {
             "name": "Sara Pérez Sala",
@@ -4620,7 +5740,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "15",
             "time": "3:53:44",
-            "points": 6
+            "points": 6,
+            "swim": "26:12",
+            "t1": "1:45",
+            "bike": "2:03:34",
+            "t2": "00:55",
+            "run": "1:21:19"
           },
           "van": {
             "name": "Sara Pérez Sala",
@@ -4630,7 +5755,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "11",
             "time": "3:42:34",
-            "points": 10
+            "points": 10,
+            "swim": "24:04",
+            "t1": "1:37",
+            "bike": "2:05:15",
+            "t2": "00:48",
+            "run": "1:10:52"
           },
           "dub": {
             "name": "Sara Pérez Sala",
@@ -4640,7 +5770,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "5",
             "time": "3:38:50",
-            "points": 20
+            "points": 20,
+            "swim": "25:46",
+            "t1": "3:11",
+            "bike": "2:00:15",
+            "t2": "1:21",
+            "run": "1:08:19"
           },
           "qat": {
             "name": "Sara Pérez Sala",
@@ -4650,7 +5785,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "4",
             "time": "3:21:14",
-            "points": 37
+            "points": 37,
+            "swim": "26:12",
+            "t1": "2:14",
+            "bike": "1:46:46",
+            "t2": "1:09",
+            "run": "1:04:55"
           }
         }
       },
@@ -4683,7 +5823,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "2",
             "time": "3:35:06",
-            "points": 29
+            "points": 29,
+            "swim": "24:01",
+            "t1": "1:35",
+            "bike": "2:02:14",
+            "t2": "00:33",
+            "run": "1:06:45"
           },
           "dub": {
             "name": "Kate Waugh",
@@ -4693,7 +5838,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "9",
             "time": "3:44:33",
-            "points": 12
+            "points": 12,
+            "swim": "25:49",
+            "t1": "3:13",
+            "bike": "2:04:04",
+            "t2": "1:21",
+            "run": "1:10:09"
           },
           "qat": {
             "name": "Kate Waugh",
@@ -4703,7 +5853,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "5",
             "time": "3:22:17",
-            "points": 33
+            "points": 33,
+            "swim": "26:13",
+            "t1": "2:07",
+            "bike": "1:46:45",
+            "t2": "00:45",
+            "run": "1:06:30"
           }
         }
       },
@@ -4736,7 +5891,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "5",
             "time": "3:36:13",
-            "points": 20
+            "points": 20,
+            "swim": "26:57",
+            "t1": "1:20",
+            "bike": "1:59:18",
+            "t2": "00:49",
+            "run": "1:07:50"
           },
           "spa": {
             "name": "Bianca Bogen",
@@ -4746,7 +5906,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "17",
             "time": "3:56:59",
-            "points": 4
+            "points": 4,
+            "swim": "26:27",
+            "t1": "1:52",
+            "bike": "2:10:30",
+            "t2": "00:44",
+            "run": "1:17:28"
           },
           "van": {
             "name": "Bianca Bogen",
@@ -4756,7 +5921,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "6",
             "time": "3:38:54",
-            "points": 18
+            "points": 18,
+            "swim": "24:40",
+            "t1": "1:38",
+            "bike": "2:03:18",
+            "t2": "00:42",
+            "run": "1:08:38"
           },
           "dub": {
             "name": "Bianca Bogen",
@@ -4766,7 +5936,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "7",
             "time": "3:41:54",
-            "points": 16
+            "points": 16,
+            "swim": "25:52",
+            "t1": "3:12",
+            "bike": "2:02:23",
+            "t2": "1:20",
+            "run": "1:09:10"
           },
           "qat": {
             "name": "Bianca Bogen",
@@ -4776,7 +5951,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "10",
             "time": "3:26:04",
-            "points": 18
+            "points": 18,
+            "swim": "26:23",
+            "t1": "2:09",
+            "bike": "1:47:48",
+            "t2": "00:51",
+            "run": "1:08:56"
           }
         }
       },
@@ -4809,7 +5989,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "4",
             "time": "3:38:13",
-            "points": 23
+            "points": 23,
+            "swim": "26:44",
+            "t1": "3:17",
+            "bike": "1:58:50",
+            "t2": "1:17",
+            "run": "1:08:07"
           },
           "qat": {
             "name": "Caroline Pohle",
@@ -4819,7 +6004,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "2",
             "time": "3:20:01",
-            "points": 46
+            "points": 46,
+            "swim": "26:17",
+            "t1": "2:07",
+            "bike": "1:45:02",
+            "t2": "00:48",
+            "run": "1:05:48"
           }
         }
       },
@@ -4852,7 +6042,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "10",
             "time": "3:40:51",
-            "points": 11
+            "points": 11,
+            "swim": "27:01",
+            "t1": "1:10",
+            "bike": "2:03:51",
+            "t2": "00:41",
+            "run": "1:08:10"
           },
           "spa": {
             "name": "Alanis Siffert",
@@ -4862,7 +6057,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "5",
             "time": "3:42:28",
-            "points": 20
+            "points": 20,
+            "swim": "28:37",
+            "t1": "1:38",
+            "bike": "1:56:40",
+            "t2": "00:30",
+            "run": "1:15:05"
           },
           "van": {
             "name": "Alanis Siffert",
@@ -4872,7 +6072,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "7",
             "time": "3:39:16",
-            "points": 16
+            "points": 16,
+            "swim": "25:23",
+            "t1": "1:43",
+            "bike": "2:02:34",
+            "t2": "00:30",
+            "run": "1:09:08"
           },
           "qat": {
             "name": "Alanis Siffert",
@@ -4882,7 +6087,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "12",
             "time": "3:26:58",
-            "points": 14
+            "points": 14,
+            "swim": "26:22",
+            "t1": "2:14",
+            "bike": "1:47:56",
+            "t2": "00:43",
+            "run": "1:09:45"
           }
         }
       },
@@ -4915,7 +6125,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "8",
             "time": "3:43:54",
-            "points": 14
+            "points": 14,
+            "swim": "27:25",
+            "t1": "1:46",
+            "bike": "2:03:26",
+            "t2": "00:43",
+            "run": "1:10:35"
           },
           "van": {
             "name": "Audrey Merle",
@@ -4925,7 +6140,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "12",
             "time": "3:44:06",
-            "points": 9
+            "points": 9,
+            "swim": "25:43",
+            "t1": "1:37",
+            "bike": "2:05:48",
+            "t2": "00:42",
+            "run": "1:10:17"
           },
           "dub": {
             "name": "Audrey Merle",
@@ -4935,7 +6155,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "6",
             "time": "3:41:36",
-            "points": 18
+            "points": 18,
+            "swim": "27:08",
+            "t1": "3:18",
+            "bike": "2:01:57",
+            "t2": "1:06",
+            "run": "1:08:08"
           },
           "qat": {
             "name": "Audrey Merle",
@@ -4945,7 +6170,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "11",
             "time": "3:26:23",
-            "points": 16
+            "points": 16,
+            "swim": "26:22",
+            "t1": "2:20",
+            "bike": "1:48:08",
+            "t2": "00:54",
+            "run": "1:08:42"
           }
         }
       },
@@ -4978,7 +6208,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "6",
             "time": "3:42:50",
-            "points": 18
+            "points": 18,
+            "swim": "27:54",
+            "t1": "1:55",
+            "bike": "2:00:30",
+            "t2": "1:02",
+            "run": "1:11:32"
           },
           "van": {
             "name": "Lizzie Rayner",
@@ -4988,7 +6223,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "17",
             "time": "3:48:32",
-            "points": 4
+            "points": 4,
+            "swim": "26:26",
+            "t1": "2:05",
+            "bike": "2:09:01",
+            "t2": "00:56",
+            "run": "1:10:07"
           },
           "dub": {
             "name": "Lizzie Rayner",
@@ -4998,7 +6238,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "10",
             "time": "3:44:54",
-            "points": 11
+            "points": 11,
+            "swim": "26:49",
+            "t1": "3:33",
+            "bike": "2:01:33",
+            "t2": "1:27",
+            "run": "1:11:35"
           },
           "qat": {
             "name": "Lizzie Rayner",
@@ -5008,7 +6253,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "9",
             "time": "3:25:05",
-            "points": 21
+            "points": 21,
+            "swim": "28:33",
+            "t1": "2:15",
+            "bike": "1:47:49",
+            "t2": "00:56",
+            "run": "1:05:33"
           }
         }
       },
@@ -5041,7 +6291,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "2",
             "time": "3:28:53",
-            "points": 29
+            "points": 29,
+            "swim": "26:04",
+            "t1": "1:14",
+            "bike": "1:56:47",
+            "t2": "00:32",
+            "run": "1:04:19"
           },
           "qat": {
             "name": "Jessica Fullagar",
@@ -5051,7 +6306,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "8",
             "time": "3:23:49",
-            "points": 24
+            "points": 24,
+            "swim": "26:10",
+            "t1": "2:01",
+            "bike": "1:48:02",
+            "t2": "00:43",
+            "run": "1:06:54"
           }
         }
       },
@@ -5084,7 +6344,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "11",
             "time": "3:43:24",
-            "points": 10
+            "points": 10,
+            "swim": "37:19",
+            "t1": "1:36",
+            "bike": "1:59:37",
+            "t2": "1:03",
+            "run": "1:03:52"
           },
           "spa": {
             "name": "Daniela Kleiser",
@@ -5094,7 +6359,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "10",
             "time": "3:44:44",
-            "points": 11
+            "points": 11,
+            "swim": "33:52",
+            "t1": "1:43",
+            "bike": "2:00:38",
+            "t2": "1:08",
+            "run": "1:07:25"
           },
           "dub": {
             "name": "Daniela Kleiser",
@@ -5104,7 +6374,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "8",
             "time": "3:43:02",
-            "points": 14
+            "points": 14,
+            "swim": "33:22",
+            "t1": "3:57",
+            "bike": "2:03:15",
+            "t2": "1:28",
+            "run": "1:01:02"
           },
           "qat": {
             "name": "Daniela Kleiser",
@@ -5114,7 +6389,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "13",
             "time": "3:30:37",
-            "points": 12
+            "points": 12,
+            "swim": "34:48",
+            "t1": "2:29",
+            "bike": "1:51:41",
+            "t2": "1:09",
+            "run": "1:00:32"
           }
         }
       },
@@ -5147,7 +6427,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "3",
             "time": "3:41:29",
-            "points": 26
+            "points": 26,
+            "swim": "26:14",
+            "t1": "1:51",
+            "bike": "2:04:18",
+            "t2": "00:35",
+            "run": "1:08:34"
           },
           "van": {
             "name": "Taylor Spivey",
@@ -5157,7 +6442,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "8",
             "time": "3:40:16",
-            "points": 14
+            "points": 14,
+            "swim": "23:59",
+            "t1": "1:46",
+            "bike": "2:07:08",
+            "t2": "00:30",
+            "run": "1:06:56"
           }
         }
       },
@@ -5190,7 +6480,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "1",
             "time": "3:27:53",
-            "points": 35
+            "points": 35,
+            "swim": "26:39",
+            "t1": "1:37",
+            "bike": "1:54:26",
+            "t2": "00:38",
+            "run": "1:04:35"
           }
         }
       },
@@ -5223,7 +6518,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "14",
             "time": "3:48:09",
-            "points": 7
+            "points": 7,
+            "swim": "28:16",
+            "t1": "1:25",
+            "bike": "2:01:49",
+            "t2": "00:46",
+            "run": "1:15:55"
           },
           "spa": {
             "name": "Hanne De Vet",
@@ -5233,7 +6533,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "13",
             "time": "3:53:08",
-            "points": 8
+            "points": 8,
+            "swim": "26:32",
+            "t1": "1:41",
+            "bike": "2:02:47",
+            "t2": "1:04",
+            "run": "1:21:07"
           },
           "dub": {
             "name": "Hanne De Vet",
@@ -5243,7 +6548,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "11",
             "time": "3:45:37",
-            "points": 10
+            "points": 10,
+            "swim": "27:19",
+            "t1": "3:16",
+            "bike": "2:01:15",
+            "t2": "1:02",
+            "run": "1:12:46"
           },
           "qat": {
             "name": "Hanne De Vet",
@@ -5253,7 +6563,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "15",
             "time": "3:34:35",
-            "points": 9
+            "points": 9,
+            "swim": "26:59",
+            "t1": "2:24",
+            "bike": "1:53:15",
+            "t2": "00:44",
+            "run": "1:11:15"
           }
         }
       },
@@ -5286,7 +6601,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "8",
             "time": "3:39:35",
-            "points": 14
+            "points": 14,
+            "swim": "27:48",
+            "t1": "1:26",
+            "bike": "2:00:34",
+            "t2": "00:52",
+            "run": "1:08:57"
           },
           "spa": {
             "name": "Lotte Wilms",
@@ -5296,7 +6616,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "12",
             "time": "3:51:59",
-            "points": 9
+            "points": 9,
+            "swim": "26:35",
+            "t1": "2:25",
+            "bike": "2:06:21",
+            "t2": "1:04",
+            "run": "1:15:36"
           },
           "van": {
             "name": "Lotte Wilms",
@@ -5306,7 +6631,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "15",
             "time": "3:46:04",
-            "points": 6
+            "points": 6,
+            "swim": "25:58",
+            "t1": "1:58",
+            "bike": "2:07:37",
+            "t2": "00:51",
+            "run": "1:09:43"
           },
           "qat": {
             "name": "Lotte Wilms",
@@ -5316,7 +6646,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "19",
             "time": "3:39:00",
-            "points": 5
+            "points": 5,
+            "swim": "26:24",
+            "t1": "2:35",
+            "bike": "1:55:49",
+            "t2": "1:01",
+            "run": "1:13:13"
           }
         }
       },
@@ -5349,7 +6684,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "4",
             "time": "3:36:55",
-            "points": 23
+            "points": 23,
+            "swim": "25:35",
+            "t1": "1:38",
+            "bike": "2:01:13",
+            "t2": "00:51",
+            "run": "1:07:40"
           }
         }
       },
@@ -5382,7 +6722,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "4",
             "time": "3:42:09",
-            "points": 23
+            "points": 23,
+            "swim": "26:26",
+            "t1": "1:50",
+            "bike": "2:02:17",
+            "t2": "00:51",
+            "run": "1:10:46"
           }
         }
       },
@@ -5415,7 +6760,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "9",
             "time": "3:40:39",
-            "points": 12
+            "points": 12,
+            "swim": "26:18",
+            "t1": "1:24",
+            "bike": "2:03:16",
+            "t2": "00:40",
+            "run": "1:09:03"
           },
           "spa": {
             "name": "Natalie Van Coevorden",
@@ -5425,7 +6775,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:20",
+            "t1": "1:45",
+            "bike": "",
+            "t2": "",
+            "run": ""
           },
           "qat": {
             "name": "Natalie Van Coevorden",
@@ -5435,7 +6790,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "14",
             "time": "3:31:48",
-            "points": 10
+            "points": 10,
+            "swim": "26:18",
+            "t1": "2:18",
+            "bike": "1:53:09",
+            "t2": "00:50",
+            "run": "1:09:15"
           }
         }
       },
@@ -5468,7 +6828,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "14",
             "time": "3:53:13",
-            "points": 7
+            "points": 7,
+            "swim": "30:48",
+            "t1": "1:44",
+            "bike": "2:00:52",
+            "t2": "00:41",
+            "run": "1:19:10"
           },
           "dub": {
             "name": "Kaidi Kivioja",
@@ -5478,7 +6843,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "15",
             "time": "3:49:05",
-            "points": 6
+            "points": 6,
+            "swim": "30:02",
+            "t1": "3:21",
+            "bike": "2:03:25",
+            "t2": "1:20",
+            "run": "1:10:59"
           },
           "qat": {
             "name": "Kaidi Kivioja",
@@ -5488,7 +6858,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "16",
             "time": "3:35:49",
-            "points": 8
+            "points": 8,
+            "swim": "30:00",
+            "t1": "2:32",
+            "bike": "1:49:54",
+            "t2": "00:49",
+            "run": "1:12:36"
           }
         }
       },
@@ -5521,7 +6896,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "7",
             "time": "3:37:40",
-            "points": 16
+            "points": 16,
+            "swim": "28:28",
+            "t1": "1:21",
+            "bike": "1:59:29",
+            "t2": "00:45",
+            "run": "1:07:39"
           },
           "van": {
             "name": "Ellie Salthouse",
@@ -5531,7 +6911,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "19",
             "time": "3:52:19",
-            "points": 2
+            "points": 2,
+            "swim": "25:55",
+            "t1": "1:45",
+            "bike": "2:11:54",
+            "t2": "00:50",
+            "run": "1:11:57"
           }
         }
       },
@@ -5564,7 +6949,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "13",
             "time": "3:47:19",
-            "points": 8
+            "points": 8,
+            "swim": "37:22",
+            "t1": "1:42",
+            "bike": "1:59:27",
+            "t2": "00:39",
+            "run": "1:08:11"
           },
           "dub": {
             "name": "Merle Brunnee",
@@ -5574,7 +6964,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "17",
             "time": "3:52:57",
-            "points": 4
+            "points": 4,
+            "swim": "34:48",
+            "t1": "4:17",
+            "bike": "2:03:15",
+            "t2": "1:11",
+            "run": "1:09:29"
           },
           "qat": {
             "name": "Merle Brunnee",
@@ -5584,7 +6979,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "20",
             "time": "3:40:08",
-            "points": 4
+            "points": 4,
+            "swim": "34:50",
+            "t1": "2:37",
+            "bike": "1:51:28",
+            "t2": "00:59",
+            "run": "1:10:16"
           }
         }
       },
@@ -5617,7 +7017,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "12",
             "time": "3:46:31",
-            "points": 9
+            "points": 9,
+            "swim": "29:13",
+            "t1": "3:26",
+            "bike": "2:03:46",
+            "t2": "1:10",
+            "run": "1:08:58"
           },
           "qat": {
             "name": "Francesca Crestani",
@@ -5627,7 +7032,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "18",
             "time": "3:38:19",
-            "points": 6
+            "points": 6,
+            "swim": "28:57",
+            "t1": "2:17",
+            "bike": "1:54:51",
+            "t2": "00:45",
+            "run": "1:11:31"
           }
         }
       },
@@ -5660,7 +7070,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "9",
             "time": "3:40:30",
-            "points": 12
+            "points": 12,
+            "swim": "24:44",
+            "t1": "1:43",
+            "bike": "2:03:05",
+            "t2": "00:54",
+            "run": "1:10:07"
           }
         }
       },
@@ -5693,7 +7108,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "9",
             "time": "3:44:09",
-            "points": 12
+            "points": 12,
+            "swim": "29:14",
+            "t1": "1:40",
+            "bike": "2:04:26",
+            "t2": "00:37",
+            "run": "1:08:14"
           }
         }
       },
@@ -5726,7 +7146,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "11",
             "time": "3:46:49",
-            "points": 10
+            "points": 10,
+            "swim": "26:18",
+            "t1": "1:52",
+            "bike": "2:02:45",
+            "t2": "00:50",
+            "run": "1:15:06"
           }
         }
       },
@@ -5759,7 +7184,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "19",
             "time": "3:57:09",
-            "points": 2
+            "points": 2,
+            "swim": "35:59",
+            "t1": "1:35",
+            "bike": "2:05:45",
+            "t2": "00:57",
+            "run": "1:12:55"
           },
           "dub": {
             "name": "Lisa-Maria Dornauer",
@@ -5769,7 +7199,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "31:07",
+            "t1": "3:29",
+            "bike": "2:06:24",
+            "t2": "1:29",
+            "run": ""
           },
           "qat": {
             "name": "Lisa-Maria Dornauer",
@@ -5779,7 +7214,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "17",
             "time": "3:37:52",
-            "points": 7
+            "points": 7,
+            "swim": "30:08",
+            "t1": "2:24",
+            "bike": "1:53:24",
+            "t2": "00:59",
+            "run": "1:11:00"
           }
         }
       },
@@ -5812,7 +7252,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "12",
             "time": "3:44:25",
-            "points": 9
+            "points": 9,
+            "swim": "27:52",
+            "t1": "1:27",
+            "bike": "2:01:10",
+            "t2": "00:49",
+            "run": "1:13:09"
           }
         }
       },
@@ -5845,7 +7290,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "13",
             "time": "3:47:09",
-            "points": 8
+            "points": 8,
+            "swim": "29:18",
+            "t1": "3:35",
+            "bike": "2:02:07",
+            "t2": "1:20",
+            "run": "1:10:51"
           }
         }
       },
@@ -5878,7 +7328,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "13",
             "time": "3:44:51",
-            "points": 8
+            "points": 8,
+            "swim": "24:04",
+            "t1": "1:35",
+            "bike": "2:04:41",
+            "t2": "00:40",
+            "run": "1:13:53"
           }
         }
       },
@@ -5911,7 +7366,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "14",
             "time": "3:48:34",
-            "points": 7
+            "points": 7,
+            "swim": "31:03",
+            "t1": "3:26",
+            "bike": "2:05:22",
+            "t2": "1:17",
+            "run": "1:07:28"
           }
         }
       },
@@ -5944,7 +7404,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "14",
             "time": "3:45:33",
-            "points": 7
+            "points": 7,
+            "swim": "25:29",
+            "t1": "1:43",
+            "bike": "2:06:08",
+            "t2": "00:39",
+            "run": "1:11:36"
           }
         }
       },
@@ -5977,7 +7442,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "15",
             "time": "3:49:41",
-            "points": 6
+            "points": 6,
+            "swim": "26:10",
+            "t1": "1:24",
+            "bike": "2:02:36",
+            "t2": "00:51",
+            "run": "1:18:42"
           }
         }
       },
@@ -6010,7 +7480,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "16",
             "time": "3:49:34",
-            "points": 5
+            "points": 5,
+            "swim": "29:55",
+            "t1": "3:26",
+            "bike": "2:02:58",
+            "t2": "1:13",
+            "run": "1:12:04"
           }
         }
       },
@@ -6043,7 +7518,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "16",
             "time": "3:46:15",
-            "points": 5
+            "points": 5,
+            "swim": "26:01",
+            "t1": "2:01",
+            "bike": "2:10:25",
+            "t2": "1:04",
+            "run": "1:06:46"
           }
         }
       },
@@ -6076,7 +7556,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "16",
             "time": "3:49:47",
-            "points": 5
+            "points": 5,
+            "swim": "26:12",
+            "t1": "1:24",
+            "bike": "2:08:34",
+            "t2": "00:50",
+            "run": "1:12:49"
           }
         }
       },
@@ -6109,7 +7594,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "17",
             "time": "3:50:57",
-            "points": 4
+            "points": 4,
+            "swim": "27:15",
+            "t1": "1:31",
+            "bike": "2:04:05",
+            "t2": "1:01",
+            "run": "1:17:09"
           }
         }
       },
@@ -6142,7 +7632,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "18",
             "time": "3:54:48",
-            "points": 3
+            "points": 3,
+            "swim": "28:16",
+            "t1": "3:30",
+            "bike": "2:11:43",
+            "t2": "1:02",
+            "run": "1:10:19"
           }
         }
       },
@@ -6175,7 +7670,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "18",
             "time": "3:50:28",
-            "points": 3
+            "points": 3,
+            "swim": "29:48",
+            "t1": "1:50",
+            "bike": "2:06:55",
+            "t2": "00:56",
+            "run": "1:11:01"
           }
         }
       },
@@ -6208,7 +7708,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "18",
             "time": "3:57:59",
-            "points": 3
+            "points": 3,
+            "swim": "27:24",
+            "t1": "1:46",
+            "bike": "2:10:11",
+            "t2": "00:54",
+            "run": "1:17:46"
           }
         }
       },
@@ -6241,7 +7746,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "18",
             "time": "3:52:44",
-            "points": 3
+            "points": 3,
+            "swim": "36:35",
+            "t1": "1:30",
+            "bike": "2:05:11",
+            "t2": "00:39",
+            "run": "1:08:50"
           }
         }
       },
@@ -6274,7 +7784,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "28:08",
+            "t1": "3:39",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -6307,7 +7822,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:24",
+            "t1": "1:46",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -6340,7 +7860,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "32:49",
+            "t1": "",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -6373,7 +7898,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "28:32",
+            "t1": "1:34",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -6540,7 +8070,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "2",
             "time": "3:39:23",
-            "points": 29
+            "points": 29,
+            "swim": "26:37",
+            "t1": "1:46",
+            "bike": "1:58:42",
+            "t2": "00:34",
+            "run": "1:11:45"
           },
           "van": {
             "name": "Julie Derron",
@@ -6550,7 +8085,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "1",
             "time": "3:33:26",
-            "points": 35
+            "points": 35,
+            "swim": "25:27",
+            "t1": "1:34",
+            "bike": "2:01:40",
+            "t2": "00:29",
+            "run": "1:04:19"
           },
           "dub": {
             "name": "Julie Derron",
@@ -6560,7 +8100,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "3",
             "time": "3:37:25",
-            "points": 26
+            "points": 26,
+            "swim": "26:46",
+            "t1": "3:06",
+            "bike": "2:01:26",
+            "t2": "00:50",
+            "run": "1:05:19"
           },
           "qat": {
             "name": "Julie Derron",
@@ -6570,7 +8115,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "1",
             "time": "3:18:04",
-            "points": 55
+            "points": 55,
+            "swim": "26:19",
+            "t1": "2:04",
+            "bike": "1:46:43",
+            "t2": "00:35",
+            "run": "1:02:24"
           }
         }
       },
@@ -6603,7 +8153,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "1",
             "time": "3:38:03",
-            "points": 35
+            "points": 35,
+            "swim": "26:23",
+            "t1": "1:42",
+            "bike": "1:59:23",
+            "t2": "00:57",
+            "run": "1:09:40"
           },
           "van": {
             "name": "Georgia Taylor-Brown",
@@ -6613,7 +8168,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "3",
             "time": "3:36:27",
-            "points": 26
+            "points": 26,
+            "swim": "24:42",
+            "t1": "1:42",
+            "bike": "2:03:18",
+            "t2": "00:40",
+            "run": "1:06:08"
           },
           "dub": {
             "name": "Georgia Taylor-Brown",
@@ -6623,7 +8183,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "1",
             "time": "3:35:19",
-            "points": 35
+            "points": 35,
+            "swim": "25:52",
+            "t1": "3:07",
+            "bike": "2:00:21",
+            "t2": "1:24",
+            "run": "1:04:37"
           },
           "qat": {
             "name": "Georgia Taylor-Brown",
@@ -6633,7 +8198,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "6",
             "time": "3:22:46",
-            "points": 30
+            "points": 30,
+            "swim": "26:21",
+            "t1": "2:03",
+            "bike": "1:47:19",
+            "t2": "00:52",
+            "run": "1:06:13"
           }
         }
       },
@@ -6666,7 +8236,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "3",
             "time": "3:33:11",
-            "points": 26
+            "points": 26,
+            "swim": "26:09",
+            "t1": "1:29",
+            "bike": "1:58:03",
+            "t2": "00:43",
+            "run": "1:06:50"
           },
           "spa": {
             "name": "Imogen Simmonds",
@@ -6676,7 +8251,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "7",
             "time": "3:43:28",
-            "points": 16
+            "points": 16,
+            "swim": "26:29",
+            "t1": "1:52",
+            "bike": "2:00:53",
+            "t2": "00:50",
+            "run": "1:13:26"
           },
           "van": {
             "name": "Imogen Simmonds",
@@ -6686,7 +8266,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "5",
             "time": "3:38:10",
-            "points": 20
+            "points": 20,
+            "swim": "24:07",
+            "t1": "1:46",
+            "bike": "2:02:28",
+            "t2": "00:49",
+            "run": "1:09:03"
           },
           "qat": {
             "name": "Imogen Simmonds",
@@ -6696,7 +8281,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "3",
             "time": "3:20:26",
-            "points": 41
+            "points": 41,
+            "swim": "26:16",
+            "t1": "2:32",
+            "bike": "1:46:10",
+            "t2": "00:59",
+            "run": "1:04:32"
           }
         }
       },
@@ -6729,7 +8319,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "4",
             "time": "3:35:25",
-            "points": 23
+            "points": 23,
+            "swim": "26:18",
+            "t1": "1:38",
+            "bike": "1:59:53",
+            "t2": "00:49",
+            "run": "1:06:50"
           },
           "spa": {
             "name": "Nicole Van der Kaay",
@@ -6739,7 +8334,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "16",
             "time": "3:56:24",
-            "points": 5
+            "points": 5,
+            "swim": "26:27",
+            "t1": "1:29",
+            "bike": "2:05:36",
+            "t2": "00:50",
+            "run": "1:22:05"
           },
           "van": {
             "name": "Nicole Van der Kaay",
@@ -6749,7 +8349,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "10",
             "time": "3:42:04",
-            "points": 11
+            "points": 11,
+            "swim": "24:39",
+            "t1": "1:32",
+            "bike": "2:06:33",
+            "t2": "00:42",
+            "run": "1:08:41"
           },
           "dub": {
             "name": "Nicole Van der Kaay",
@@ -6759,7 +8364,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "2",
             "time": "3:35:29",
-            "points": 29
+            "points": 29,
+            "swim": "26:51",
+            "t1": "3:05",
+            "bike": "1:59:14",
+            "t2": "1:12",
+            "run": "1:05:08"
           },
           "qat": {
             "name": "Nicole Van der Kaay",
@@ -6769,7 +8379,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "7",
             "time": "3:23:19",
-            "points": 27
+            "points": 27,
+            "swim": "26:14",
+            "t1": "1:57",
+            "bike": "1:47:58",
+            "t2": "00:52",
+            "run": "1:06:20"
           }
         }
       },
@@ -6802,7 +8417,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "6",
             "time": "3:36:41",
-            "points": 18
+            "points": 18,
+            "swim": "26:41",
+            "t1": "1:16",
+            "bike": "1:59:47",
+            "t2": "00:59",
+            "run": "1:08:01"
           },
           "spa": {
             "name": "Sara Pérez Sala",
@@ -6812,7 +8432,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "15",
             "time": "3:53:44",
-            "points": 6
+            "points": 6,
+            "swim": "26:12",
+            "t1": "1:45",
+            "bike": "2:03:34",
+            "t2": "00:55",
+            "run": "1:21:19"
           },
           "van": {
             "name": "Sara Pérez Sala",
@@ -6822,7 +8447,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "11",
             "time": "3:42:34",
-            "points": 10
+            "points": 10,
+            "swim": "24:04",
+            "t1": "1:37",
+            "bike": "2:05:15",
+            "t2": "00:48",
+            "run": "1:10:52"
           },
           "dub": {
             "name": "Sara Pérez Sala",
@@ -6832,7 +8462,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "5",
             "time": "3:38:50",
-            "points": 20
+            "points": 20,
+            "swim": "25:46",
+            "t1": "3:11",
+            "bike": "2:00:15",
+            "t2": "1:21",
+            "run": "1:08:19"
           },
           "qat": {
             "name": "Sara Pérez Sala",
@@ -6842,7 +8477,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "4",
             "time": "3:21:14",
-            "points": 37
+            "points": 37,
+            "swim": "26:12",
+            "t1": "2:14",
+            "bike": "1:46:46",
+            "t2": "1:09",
+            "run": "1:04:55"
           }
         }
       },
@@ -6875,7 +8515,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "2",
             "time": "3:35:06",
-            "points": 29
+            "points": 29,
+            "swim": "24:01",
+            "t1": "1:35",
+            "bike": "2:02:14",
+            "t2": "00:33",
+            "run": "1:06:45"
           },
           "dub": {
             "name": "Kate Waugh",
@@ -6885,7 +8530,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "9",
             "time": "3:44:33",
-            "points": 12
+            "points": 12,
+            "swim": "25:49",
+            "t1": "3:13",
+            "bike": "2:04:04",
+            "t2": "1:21",
+            "run": "1:10:09"
           },
           "qat": {
             "name": "Kate Waugh",
@@ -6895,7 +8545,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "5",
             "time": "3:22:17",
-            "points": 33
+            "points": 33,
+            "swim": "26:13",
+            "t1": "2:07",
+            "bike": "1:46:45",
+            "t2": "00:45",
+            "run": "1:06:30"
           }
         }
       },
@@ -6928,7 +8583,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "5",
             "time": "3:36:13",
-            "points": 20
+            "points": 20,
+            "swim": "26:57",
+            "t1": "1:20",
+            "bike": "1:59:18",
+            "t2": "00:49",
+            "run": "1:07:50"
           },
           "spa": {
             "name": "Bianca Bogen",
@@ -6938,7 +8598,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "17",
             "time": "3:56:59",
-            "points": 4
+            "points": 4,
+            "swim": "26:27",
+            "t1": "1:52",
+            "bike": "2:10:30",
+            "t2": "00:44",
+            "run": "1:17:28"
           },
           "van": {
             "name": "Bianca Bogen",
@@ -6948,7 +8613,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "6",
             "time": "3:38:54",
-            "points": 18
+            "points": 18,
+            "swim": "24:40",
+            "t1": "1:38",
+            "bike": "2:03:18",
+            "t2": "00:42",
+            "run": "1:08:38"
           },
           "dub": {
             "name": "Bianca Bogen",
@@ -6958,7 +8628,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "7",
             "time": "3:41:54",
-            "points": 16
+            "points": 16,
+            "swim": "25:52",
+            "t1": "3:12",
+            "bike": "2:02:23",
+            "t2": "1:20",
+            "run": "1:09:10"
           },
           "qat": {
             "name": "Bianca Bogen",
@@ -6968,7 +8643,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "10",
             "time": "3:26:04",
-            "points": 18
+            "points": 18,
+            "swim": "26:23",
+            "t1": "2:09",
+            "bike": "1:47:48",
+            "t2": "00:51",
+            "run": "1:08:56"
           }
         }
       },
@@ -7001,7 +8681,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "4",
             "time": "3:38:13",
-            "points": 23
+            "points": 23,
+            "swim": "26:44",
+            "t1": "3:17",
+            "bike": "1:58:50",
+            "t2": "1:17",
+            "run": "1:08:07"
           },
           "qat": {
             "name": "Caroline Pohle",
@@ -7011,7 +8696,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "2",
             "time": "3:20:01",
-            "points": 46
+            "points": 46,
+            "swim": "26:17",
+            "t1": "2:07",
+            "bike": "1:45:02",
+            "t2": "00:48",
+            "run": "1:05:48"
           }
         }
       },
@@ -7044,7 +8734,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "10",
             "time": "3:40:51",
-            "points": 11
+            "points": 11,
+            "swim": "27:01",
+            "t1": "1:10",
+            "bike": "2:03:51",
+            "t2": "00:41",
+            "run": "1:08:10"
           },
           "spa": {
             "name": "Alanis Siffert",
@@ -7054,7 +8749,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "5",
             "time": "3:42:28",
-            "points": 20
+            "points": 20,
+            "swim": "28:37",
+            "t1": "1:38",
+            "bike": "1:56:40",
+            "t2": "00:30",
+            "run": "1:15:05"
           },
           "van": {
             "name": "Alanis Siffert",
@@ -7064,7 +8764,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "7",
             "time": "3:39:16",
-            "points": 16
+            "points": 16,
+            "swim": "25:23",
+            "t1": "1:43",
+            "bike": "2:02:34",
+            "t2": "00:30",
+            "run": "1:09:08"
           },
           "qat": {
             "name": "Alanis Siffert",
@@ -7074,7 +8779,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "12",
             "time": "3:26:58",
-            "points": 14
+            "points": 14,
+            "swim": "26:22",
+            "t1": "2:14",
+            "bike": "1:47:56",
+            "t2": "00:43",
+            "run": "1:09:45"
           }
         }
       },
@@ -7107,7 +8817,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "8",
             "time": "3:43:54",
-            "points": 14
+            "points": 14,
+            "swim": "27:25",
+            "t1": "1:46",
+            "bike": "2:03:26",
+            "t2": "00:43",
+            "run": "1:10:35"
           },
           "van": {
             "name": "Audrey Merle",
@@ -7117,7 +8832,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "12",
             "time": "3:44:06",
-            "points": 9
+            "points": 9,
+            "swim": "25:43",
+            "t1": "1:37",
+            "bike": "2:05:48",
+            "t2": "00:42",
+            "run": "1:10:17"
           },
           "dub": {
             "name": "Audrey Merle",
@@ -7127,7 +8847,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "6",
             "time": "3:41:36",
-            "points": 18
+            "points": 18,
+            "swim": "27:08",
+            "t1": "3:18",
+            "bike": "2:01:57",
+            "t2": "1:06",
+            "run": "1:08:08"
           },
           "qat": {
             "name": "Audrey Merle",
@@ -7137,7 +8862,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "11",
             "time": "3:26:23",
-            "points": 16
+            "points": 16,
+            "swim": "26:22",
+            "t1": "2:20",
+            "bike": "1:48:08",
+            "t2": "00:54",
+            "run": "1:08:42"
           }
         }
       },
@@ -7170,7 +8900,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "6",
             "time": "3:42:50",
-            "points": 18
+            "points": 18,
+            "swim": "27:54",
+            "t1": "1:55",
+            "bike": "2:00:30",
+            "t2": "1:02",
+            "run": "1:11:32"
           },
           "van": {
             "name": "Lizzie Rayner",
@@ -7180,7 +8915,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "17",
             "time": "3:48:32",
-            "points": 4
+            "points": 4,
+            "swim": "26:26",
+            "t1": "2:05",
+            "bike": "2:09:01",
+            "t2": "00:56",
+            "run": "1:10:07"
           },
           "dub": {
             "name": "Lizzie Rayner",
@@ -7190,7 +8930,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "10",
             "time": "3:44:54",
-            "points": 11
+            "points": 11,
+            "swim": "26:49",
+            "t1": "3:33",
+            "bike": "2:01:33",
+            "t2": "1:27",
+            "run": "1:11:35"
           },
           "qat": {
             "name": "Lizzie Rayner",
@@ -7200,7 +8945,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "9",
             "time": "3:25:05",
-            "points": 21
+            "points": 21,
+            "swim": "28:33",
+            "t1": "2:15",
+            "bike": "1:47:49",
+            "t2": "00:56",
+            "run": "1:05:33"
           }
         }
       },
@@ -7233,7 +8983,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "2",
             "time": "3:28:53",
-            "points": 29
+            "points": 29,
+            "swim": "26:04",
+            "t1": "1:14",
+            "bike": "1:56:47",
+            "t2": "00:32",
+            "run": "1:04:19"
           },
           "qat": {
             "name": "Jessica Fullagar",
@@ -7243,7 +8998,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "8",
             "time": "3:23:49",
-            "points": 24
+            "points": 24,
+            "swim": "26:10",
+            "t1": "2:01",
+            "bike": "1:48:02",
+            "t2": "00:43",
+            "run": "1:06:54"
           }
         }
       },
@@ -7276,7 +9036,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "11",
             "time": "3:43:24",
-            "points": 10
+            "points": 10,
+            "swim": "37:19",
+            "t1": "1:36",
+            "bike": "1:59:37",
+            "t2": "1:03",
+            "run": "1:03:52"
           },
           "spa": {
             "name": "Daniela Kleiser",
@@ -7286,7 +9051,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "10",
             "time": "3:44:44",
-            "points": 11
+            "points": 11,
+            "swim": "33:52",
+            "t1": "1:43",
+            "bike": "2:00:38",
+            "t2": "1:08",
+            "run": "1:07:25"
           },
           "dub": {
             "name": "Daniela Kleiser",
@@ -7296,7 +9066,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "8",
             "time": "3:43:02",
-            "points": 14
+            "points": 14,
+            "swim": "33:22",
+            "t1": "3:57",
+            "bike": "2:03:15",
+            "t2": "1:28",
+            "run": "1:01:02"
           },
           "qat": {
             "name": "Daniela Kleiser",
@@ -7306,7 +9081,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "13",
             "time": "3:30:37",
-            "points": 12
+            "points": 12,
+            "swim": "34:48",
+            "t1": "2:29",
+            "bike": "1:51:41",
+            "t2": "1:09",
+            "run": "1:00:32"
           }
         }
       },
@@ -7339,7 +9119,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "3",
             "time": "3:41:29",
-            "points": 26
+            "points": 26,
+            "swim": "26:14",
+            "t1": "1:51",
+            "bike": "2:04:18",
+            "t2": "00:35",
+            "run": "1:08:34"
           },
           "van": {
             "name": "Taylor Spivey",
@@ -7349,7 +9134,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "8",
             "time": "3:40:16",
-            "points": 14
+            "points": 14,
+            "swim": "23:59",
+            "t1": "1:46",
+            "bike": "2:07:08",
+            "t2": "00:30",
+            "run": "1:06:56"
           }
         }
       },
@@ -7382,7 +9172,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "1",
             "time": "3:27:53",
-            "points": 35
+            "points": 35,
+            "swim": "26:39",
+            "t1": "1:37",
+            "bike": "1:54:26",
+            "t2": "00:38",
+            "run": "1:04:35"
           }
         }
       },
@@ -7415,7 +9210,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "14",
             "time": "3:48:09",
-            "points": 7
+            "points": 7,
+            "swim": "28:16",
+            "t1": "1:25",
+            "bike": "2:01:49",
+            "t2": "00:46",
+            "run": "1:15:55"
           },
           "spa": {
             "name": "Hanne De Vet",
@@ -7425,7 +9225,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "13",
             "time": "3:53:08",
-            "points": 8
+            "points": 8,
+            "swim": "26:32",
+            "t1": "1:41",
+            "bike": "2:02:47",
+            "t2": "1:04",
+            "run": "1:21:07"
           },
           "dub": {
             "name": "Hanne De Vet",
@@ -7435,7 +9240,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "11",
             "time": "3:45:37",
-            "points": 10
+            "points": 10,
+            "swim": "27:19",
+            "t1": "3:16",
+            "bike": "2:01:15",
+            "t2": "1:02",
+            "run": "1:12:46"
           },
           "qat": {
             "name": "Hanne De Vet",
@@ -7445,7 +9255,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "15",
             "time": "3:34:35",
-            "points": 9
+            "points": 9,
+            "swim": "26:59",
+            "t1": "2:24",
+            "bike": "1:53:15",
+            "t2": "00:44",
+            "run": "1:11:15"
           }
         }
       },
@@ -7478,7 +9293,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "8",
             "time": "3:39:35",
-            "points": 14
+            "points": 14,
+            "swim": "27:48",
+            "t1": "1:26",
+            "bike": "2:00:34",
+            "t2": "00:52",
+            "run": "1:08:57"
           },
           "spa": {
             "name": "Lotte Wilms",
@@ -7488,7 +9308,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "12",
             "time": "3:51:59",
-            "points": 9
+            "points": 9,
+            "swim": "26:35",
+            "t1": "2:25",
+            "bike": "2:06:21",
+            "t2": "1:04",
+            "run": "1:15:36"
           },
           "van": {
             "name": "Lotte Wilms",
@@ -7498,7 +9323,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "15",
             "time": "3:46:04",
-            "points": 6
+            "points": 6,
+            "swim": "25:58",
+            "t1": "1:58",
+            "bike": "2:07:37",
+            "t2": "00:51",
+            "run": "1:09:43"
           },
           "qat": {
             "name": "Lotte Wilms",
@@ -7508,7 +9338,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "19",
             "time": "3:39:00",
-            "points": 5
+            "points": 5,
+            "swim": "26:24",
+            "t1": "2:35",
+            "bike": "1:55:49",
+            "t2": "1:01",
+            "run": "1:13:13"
           }
         }
       },
@@ -7541,7 +9376,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "4",
             "time": "3:36:55",
-            "points": 23
+            "points": 23,
+            "swim": "25:35",
+            "t1": "1:38",
+            "bike": "2:01:13",
+            "t2": "00:51",
+            "run": "1:07:40"
           }
         }
       },
@@ -7574,7 +9414,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "4",
             "time": "3:42:09",
-            "points": 23
+            "points": 23,
+            "swim": "26:26",
+            "t1": "1:50",
+            "bike": "2:02:17",
+            "t2": "00:51",
+            "run": "1:10:46"
           }
         }
       },
@@ -7607,7 +9452,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "9",
             "time": "3:40:39",
-            "points": 12
+            "points": 12,
+            "swim": "26:18",
+            "t1": "1:24",
+            "bike": "2:03:16",
+            "t2": "00:40",
+            "run": "1:09:03"
           },
           "spa": {
             "name": "Natalie Van Coevorden",
@@ -7617,7 +9467,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:20",
+            "t1": "1:45",
+            "bike": "",
+            "t2": "",
+            "run": ""
           },
           "qat": {
             "name": "Natalie Van Coevorden",
@@ -7627,7 +9482,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "14",
             "time": "3:31:48",
-            "points": 10
+            "points": 10,
+            "swim": "26:18",
+            "t1": "2:18",
+            "bike": "1:53:09",
+            "t2": "00:50",
+            "run": "1:09:15"
           }
         }
       },
@@ -7660,7 +9520,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "14",
             "time": "3:53:13",
-            "points": 7
+            "points": 7,
+            "swim": "30:48",
+            "t1": "1:44",
+            "bike": "2:00:52",
+            "t2": "00:41",
+            "run": "1:19:10"
           },
           "dub": {
             "name": "Kaidi Kivioja",
@@ -7670,7 +9535,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "15",
             "time": "3:49:05",
-            "points": 6
+            "points": 6,
+            "swim": "30:02",
+            "t1": "3:21",
+            "bike": "2:03:25",
+            "t2": "1:20",
+            "run": "1:10:59"
           },
           "qat": {
             "name": "Kaidi Kivioja",
@@ -7680,7 +9550,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "16",
             "time": "3:35:49",
-            "points": 8
+            "points": 8,
+            "swim": "30:00",
+            "t1": "2:32",
+            "bike": "1:49:54",
+            "t2": "00:49",
+            "run": "1:12:36"
           }
         }
       },
@@ -7713,7 +9588,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "7",
             "time": "3:37:40",
-            "points": 16
+            "points": 16,
+            "swim": "28:28",
+            "t1": "1:21",
+            "bike": "1:59:29",
+            "t2": "00:45",
+            "run": "1:07:39"
           },
           "van": {
             "name": "Ellie Salthouse",
@@ -7723,7 +9603,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "19",
             "time": "3:52:19",
-            "points": 2
+            "points": 2,
+            "swim": "25:55",
+            "t1": "1:45",
+            "bike": "2:11:54",
+            "t2": "00:50",
+            "run": "1:11:57"
           }
         }
       },
@@ -7756,7 +9641,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "13",
             "time": "3:47:19",
-            "points": 8
+            "points": 8,
+            "swim": "37:22",
+            "t1": "1:42",
+            "bike": "1:59:27",
+            "t2": "00:39",
+            "run": "1:08:11"
           },
           "dub": {
             "name": "Merle Brunnee",
@@ -7766,7 +9656,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "17",
             "time": "3:52:57",
-            "points": 4
+            "points": 4,
+            "swim": "34:48",
+            "t1": "4:17",
+            "bike": "2:03:15",
+            "t2": "1:11",
+            "run": "1:09:29"
           },
           "qat": {
             "name": "Merle Brunnee",
@@ -7776,7 +9671,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "20",
             "time": "3:40:08",
-            "points": 4
+            "points": 4,
+            "swim": "34:50",
+            "t1": "2:37",
+            "bike": "1:51:28",
+            "t2": "00:59",
+            "run": "1:10:16"
           }
         }
       },
@@ -7809,7 +9709,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "12",
             "time": "3:46:31",
-            "points": 9
+            "points": 9,
+            "swim": "29:13",
+            "t1": "3:26",
+            "bike": "2:03:46",
+            "t2": "1:10",
+            "run": "1:08:58"
           },
           "qat": {
             "name": "Francesca Crestani",
@@ -7819,7 +9724,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "18",
             "time": "3:38:19",
-            "points": 6
+            "points": 6,
+            "swim": "28:57",
+            "t1": "2:17",
+            "bike": "1:54:51",
+            "t2": "00:45",
+            "run": "1:11:31"
           }
         }
       },
@@ -7852,7 +9762,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "9",
             "time": "3:40:30",
-            "points": 12
+            "points": 12,
+            "swim": "24:44",
+            "t1": "1:43",
+            "bike": "2:03:05",
+            "t2": "00:54",
+            "run": "1:10:07"
           }
         }
       },
@@ -7885,7 +9800,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "9",
             "time": "3:44:09",
-            "points": 12
+            "points": 12,
+            "swim": "29:14",
+            "t1": "1:40",
+            "bike": "2:04:26",
+            "t2": "00:37",
+            "run": "1:08:14"
           }
         }
       },
@@ -7918,7 +9838,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "11",
             "time": "3:46:49",
-            "points": 10
+            "points": 10,
+            "swim": "26:18",
+            "t1": "1:52",
+            "bike": "2:02:45",
+            "t2": "00:50",
+            "run": "1:15:06"
           }
         }
       },
@@ -7951,7 +9876,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "19",
             "time": "3:57:09",
-            "points": 2
+            "points": 2,
+            "swim": "35:59",
+            "t1": "1:35",
+            "bike": "2:05:45",
+            "t2": "00:57",
+            "run": "1:12:55"
           },
           "dub": {
             "name": "Lisa-Maria Dornauer",
@@ -7961,7 +9891,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "31:07",
+            "t1": "3:29",
+            "bike": "2:06:24",
+            "t2": "1:29",
+            "run": ""
           },
           "qat": {
             "name": "Lisa-Maria Dornauer",
@@ -7971,7 +9906,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
             "position": "17",
             "time": "3:37:52",
-            "points": 7
+            "points": 7,
+            "swim": "30:08",
+            "t1": "2:24",
+            "bike": "1:53:24",
+            "t2": "00:59",
+            "run": "1:11:00"
           }
         }
       },
@@ -8004,7 +9944,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "12",
             "time": "3:44:25",
-            "points": 9
+            "points": 9,
+            "swim": "27:52",
+            "t1": "1:27",
+            "bike": "2:01:10",
+            "t2": "00:49",
+            "run": "1:13:09"
           }
         }
       },
@@ -8037,7 +9982,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "13",
             "time": "3:47:09",
-            "points": 8
+            "points": 8,
+            "swim": "29:18",
+            "t1": "3:35",
+            "bike": "2:02:07",
+            "t2": "1:20",
+            "run": "1:10:51"
           }
         }
       },
@@ -8070,7 +10020,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "13",
             "time": "3:44:51",
-            "points": 8
+            "points": 8,
+            "swim": "24:04",
+            "t1": "1:35",
+            "bike": "2:04:41",
+            "t2": "00:40",
+            "run": "1:13:53"
           }
         }
       },
@@ -8103,7 +10058,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "14",
             "time": "3:48:34",
-            "points": 7
+            "points": 7,
+            "swim": "31:03",
+            "t1": "3:26",
+            "bike": "2:05:22",
+            "t2": "1:17",
+            "run": "1:07:28"
           }
         }
       },
@@ -8136,7 +10096,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "14",
             "time": "3:45:33",
-            "points": 7
+            "points": 7,
+            "swim": "25:29",
+            "t1": "1:43",
+            "bike": "2:06:08",
+            "t2": "00:39",
+            "run": "1:11:36"
           }
         }
       },
@@ -8169,7 +10134,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "15",
             "time": "3:49:41",
-            "points": 6
+            "points": 6,
+            "swim": "26:10",
+            "t1": "1:24",
+            "bike": "2:02:36",
+            "t2": "00:51",
+            "run": "1:18:42"
           }
         }
       },
@@ -8202,7 +10172,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "16",
             "time": "3:49:34",
-            "points": 5
+            "points": 5,
+            "swim": "29:55",
+            "t1": "3:26",
+            "bike": "2:02:58",
+            "t2": "1:13",
+            "run": "1:12:04"
           }
         }
       },
@@ -8235,7 +10210,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "16",
             "time": "3:46:15",
-            "points": 5
+            "points": 5,
+            "swim": "26:01",
+            "t1": "2:01",
+            "bike": "2:10:25",
+            "t2": "1:04",
+            "run": "1:06:46"
           }
         }
       },
@@ -8268,7 +10248,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "16",
             "time": "3:49:47",
-            "points": 5
+            "points": 5,
+            "swim": "26:12",
+            "t1": "1:24",
+            "bike": "2:08:34",
+            "t2": "00:50",
+            "run": "1:12:49"
           }
         }
       },
@@ -8301,7 +10286,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "17",
             "time": "3:50:57",
-            "points": 4
+            "points": 4,
+            "swim": "27:15",
+            "t1": "1:31",
+            "bike": "2:04:05",
+            "t2": "1:01",
+            "run": "1:17:09"
           }
         }
       },
@@ -8334,7 +10324,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "18",
             "time": "3:54:48",
-            "points": 3
+            "points": 3,
+            "swim": "28:16",
+            "t1": "3:30",
+            "bike": "2:11:43",
+            "t2": "1:02",
+            "run": "1:10:19"
           }
         }
       },
@@ -8367,7 +10362,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "18",
             "time": "3:50:28",
-            "points": 3
+            "points": 3,
+            "swim": "29:48",
+            "t1": "1:50",
+            "bike": "2:06:55",
+            "t2": "00:56",
+            "run": "1:11:01"
           }
         }
       },
@@ -8400,7 +10400,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "18",
             "time": "3:57:59",
-            "points": 3
+            "points": 3,
+            "swim": "27:24",
+            "t1": "1:46",
+            "bike": "2:10:11",
+            "t2": "00:54",
+            "run": "1:17:46"
           }
         }
       },
@@ -8433,7 +10438,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "18",
             "time": "3:52:44",
-            "points": 3
+            "points": 3,
+            "swim": "36:35",
+            "t1": "1:30",
+            "bike": "2:05:11",
+            "t2": "00:39",
+            "run": "1:08:50"
           }
         }
       },
@@ -8466,7 +10476,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "28:08",
+            "t1": "3:39",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -8499,7 +10514,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "26:24",
+            "t1": "1:46",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -8532,7 +10552,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "32:49",
+            "t1": "",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },
@@ -8565,7 +10590,12 @@
             "eventUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
             "position": "DNF",
             "time": "--:--",
-            "points": null
+            "points": null,
+            "swim": "28:32",
+            "t1": "1:34",
+            "bike": "",
+            "t2": "",
+            "run": ""
           }
         }
       },

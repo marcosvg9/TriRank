@@ -21,10 +21,8 @@ for(const [y,series] of [['2026',DATA.series],['2027',DATA.next]])for(const [id,
 }
 put('snapshot',snapshot);notices.splice(30);put('alerts',notices);
 function delta(a){
- const base=snapshot[year.value+state.series+state.gender].base;
- if(!base)return '';
- const n=base[identity(a)]-a.position;
- return '<small class="movement" title="Desde la publicación anterior vista en este dispositivo">'+(isNaN(n)?'Nuevo':n>0?'▲ '+n:n<0?'▼ '+(-n):'＝')+'</small>';
+ const n=move(year.value,S(),state.gender,a);
+ return n==null?'':'<small class="movement" title="Desde el último corte guardado">'+(n>0?'▲ '+n:n<0?'▼ '+(-n):'＝')+'</small>';
 }
 function star(a){return '<button class="star" aria-label="Favorito: '+attr(a.name)+'" aria-pressed="'+favorites.has(identity(a))+'" data-star="'+athletes().indexOf(a)+'">'+(favorites.has(identity(a))?'★':'☆')+'</button>'}
 function openPanel(title,body){
@@ -33,7 +31,7 @@ function openPanel(title,body){
  E('modal').scrollTop=0;
 }
 function agenda(items){
- return items.map(({r,s})=>'<div class="fixture"><b>'+esc(fd(r.date))+'</b><span>'+flag(NOC2[r.country])+' '+esc(r.name)+'<small>'+esc(s.meta.short)+' · '+(r.gender==='women'?'Mujeres':r.gender==='men'?'Hombres':'Ambas categorías')+(r.winnerPoints?' · '+pts(r.winnerPoints):'')+'</small></span><a target="_blank" rel="noopener" href="'+attr(r.source||s.meta.sourceUrl)+'">'+(r.status==='completed'?'Resultados':r.date.slice(0,10)<new Date().toISOString().slice(0,10)?'Consultar':'Ficha')+' ↗</a></div>').join('');
+ return items.map(({r,s})=>'<div class="fixture"><b>'+esc(fd(r.date))+'</b><span>'+flag(NOC2[r.country])+' '+esc(r.name)+'<small>'+esc(s.meta.short)+' · '+(r.gender==='women'?'Mujeres':r.gender==='men'?'Hombres':'Ambas categorías')+(r.winnerPoints?' · '+pts(r.winnerPoints):'')+'</small></span><a href="'+raceLink(year.value,s,r,state.gender)+'">Ficha →</a></div>').join('');
 }
 function showAgenda(){
  const empty=!athletes().length;
@@ -56,18 +54,6 @@ function decorate(){
  if(next&&state.series==='olympic')E('date').textContent+=' · Acumulado LA28';
  E('alerts').textContent='Avisos'+(notices.length?' ('+notices.length+')':'');
 }
-year.onchange=()=>{put('year',year.value);refresh(true);els.shell.scrollLeft=els.shell.scrollTop=0};
-E('calendar').onclick=()=>{
- const items=[];
- for(const s of Object.values(season()))for(const r of s.races){
-  if(!r.date.startsWith(year.value)||items.some(x=>x.r.id===r.id&&x.r.gender===r.gender&&x.r.date===r.date&&x.r.name===r.name))continue;
-  items.push({s,r});
- }
- items.sort((a,b)=>a.r.date.localeCompare(b.r.date));
- openPanel('Calendario · '+year.value,'<label>Circuito <select id="circuit"><option value="">Todos</option>'+Object.entries(season()).map(([k,s])=>'<option value="'+k+'">'+esc(s.meta.short)+'</option>').join('')+'</select></label><div id="events"></div>');
- const draw=()=>{const id=E('circuit').value;E('events').innerHTML=agenda(id?season()[id].races.filter(r=>r.date.startsWith(year.value)).map(r=>({r,s:season()[id]})):items)};
- E('circuit').onchange=draw;draw();
-};
 E('sim').onclick=()=>{
  const id=state.series,pro=id==='ironman',q=id==='t100'&&year.value==='2027';
  const list=races().filter(r=>r.date.startsWith(year.value)&&(!q||r.type!=='final'));
@@ -109,7 +95,7 @@ E('stars').onclick=()=>{
  }).join(''));
 };
 E('alerts').onclick=()=>{
- openPanel('Avisos','<p>Al volver a abrir TriRank con conexión, se comparan las clasificaciones con tu última visita. ▲ y ▼ indican puestos ganados y perdidos desde la última versión distinta que viste. No se envían avisos en segundo plano.</p>'+(notices.length?notices.map(n=>'<p>'+esc(n)+'</p>').join(''):'<p>No hay cambios nuevos.</p>')+'<button id="clearAlerts">Marcar como leídos</button> <button id="reload">Recargar web</button>');
+ openPanel('Avisos','<p>Al volver a abrir TriRank con conexión, se comparan las clasificaciones con tu última visita. ▲ y ▼ indican puestos ganados y perdidos desde el corte anterior guardado en TriRank. No se envían avisos en segundo plano.</p>'+(notices.length?notices.map(n=>'<p>'+esc(n)+'</p>').join(''):'<p>No hay cambios nuevos.</p>')+'<button id="clearAlerts">Marcar como leídos</button> <button id="reload">Recargar web</button>');
  E('clearAlerts').onclick=()=>{notices.length=0;put('alerts',[]);decorate();E('modal').close()};
  E('reload').onclick=()=>location.reload();
 };
@@ -121,13 +107,5 @@ els.body.onclick=e=>{
   put('stars',[...favorites]);renderRows();return;
  }
  const a=athletes()[b.dataset.index];if(!a)return;
- let html='<p>'+flag(a.country2||NOC2[a.country])+' '+esc(a.country)+' · Coincidencias por nombre y país</p>';
- for(const [y,group] of [['2027',DATA.next],['2026',DATA.series]])for(const s of Object.values(group)){
-  const x=s[state.gender].find(x=>identity(x)===identity(a));if(!x)continue;
-  html+='<h3>'+y+' · '+esc(s.meta.short)+' · #'+x.position+' · '+pts(x.total)+'</h3>';
-  for(const r of s.races.filter(r=>!r.gender||r.gender==='both'||r.gender===state.gender)){
-   const v=resultFor(x,r);if(v)html+='<p>'+esc(r.city||r.name)+' · '+esc(v.position)+' · '+pts(v.points)+' · '+(v.counted?'Computa':'No computa')+'</p>';
-  }
- }
- openPanel(a.name,html);
+ location.hash=personLink(year.value,S(),state.gender,a);
 };

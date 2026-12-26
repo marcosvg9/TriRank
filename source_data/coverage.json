@@ -1,0 +1,296 @@
+{
+  "broadcasts": {
+    "ironman-mus": "2027-02-06T06:00:00+04:00",
+    "ironman-nzl": "2027-03-06T07:15:00+13:00",
+    "ironman-gee": "2027-03-21T07:00:00+11:00",
+    "ironman-oce": "2027-04-03T06:15:00-07:00",
+    "ironman-val": "2027-04-18T06:45:00+02:00",
+    "ironman-tex": "2027-04-24T06:00:00-05:00",
+    "ironman-lan": "2027-05-15T06:30:00+01:00",
+    "ironman-pen": "2027-05-23T06:15:00-04:00",
+    "ironman-tou": "2027-06-06T06:30:00+02:00",
+    "ironman-mtt": "2027-06-20T06:30:00-04:00",
+    "ironman-fra": "2027-06-27T06:00:00+02:00",
+    "ironman-jon": "2027-07-11T08:30:00+02:00",
+    "ironman-lpl": "2027-07-25T06:00:00-04:00",
+    "ironman-lei": "2027-08-08T07:30:00+02:00",
+    "ironman-chw": "2027-08-28T06:00:00-04:00",
+    "ironman-chm": "2027-08-29T06:00:00-04:00",
+    "ironman-kon": "2027-10-09T04:30:00-10:00"
+  },
+  "relay": {
+    "updated": "2026-11-14",
+    "rows": [
+      {
+        "rank": 1,
+        "noc": "FRA",
+        "points": 2275.86,
+        "totalEvents": 3
+      },
+      {
+        "rank": 2,
+        "noc": "ESP",
+        "points": 2110.9,
+        "totalEvents": 3
+      },
+      {
+        "rank": 3,
+        "noc": "USA",
+        "points": 1874.33,
+        "totalEvents": 3
+      },
+      {
+        "rank": 4,
+        "noc": "GER",
+        "points": 1873.93,
+        "totalEvents": 3
+      },
+      {
+        "rank": 5,
+        "noc": "GBR",
+        "points": 1871.19,
+        "totalEvents": 3
+      },
+      {
+        "rank": 6,
+        "noc": "HUN",
+        "points": 1864.71,
+        "totalEvents": 3
+      },
+      {
+        "rank": 7,
+        "noc": "ITA",
+        "points": 1702.5,
+        "totalEvents": 3
+      },
+      {
+        "rank": 8,
+        "noc": "POR",
+        "points": 1690.68,
+        "totalEvents": 3
+      },
+      {
+        "rank": 9,
+        "noc": "AUS",
+        "points": 1686.36,
+        "totalEvents": 3
+      },
+      {
+        "rank": 10,
+        "noc": "BRA",
+        "points": 1510.45,
+        "totalEvents": 3
+      },
+      {
+        "rank": 11,
+        "noc": "RUS",
+        "points": 1491.39,
+        "totalEvents": 3
+      },
+      {
+        "rank": 12,
+        "noc": "SUI",
+        "points": 1448.91,
+        "totalEvents": 3
+      },
+      {
+        "rank": 13,
+        "noc": "CAN",
+        "points": 1426.74,
+        "totalEvents": 3
+      },
+      {
+        "rank": 14,
+        "noc": "NZL",
+        "points": 1322.09,
+        "totalEvents": 3
+      },
+      {
+        "rank": 15,
+        "noc": "BEL",
+        "points": 1207.02,
+        "totalEvents": 3
+      },
+      {
+        "rank": 16,
+        "noc": "MEX",
+        "points": 1143.29,
+        "totalEvents": 3
+      },
+      {
+        "rank": 17,
+        "noc": "NED",
+        "points": 1101.25,
+        "totalEvents": 3
+      },
+      {
+        "rank": 18,
+        "noc": "POL",
+        "points": 1079.56,
+        "totalEvents": 3
+      },
+      {
+        "rank": 19,
+        "noc": "JPN",
+        "points": 1062.47,
+        "totalEvents": 3
+      },
+      {
+        "rank": 20,
+        "noc": "LUX",
+        "points": 1053.9,
+        "totalEvents": 3
+      },
+      {
+        "rank": 21,
+        "noc": "CHN",
+        "points": 972.81,
+        "totalEvents": 2
+      },
+      {
+        "rank": 22,
+        "noc": "CZE",
+        "points": 923.52,
+        "totalEvents": 3
+      },
+      {
+        "rank": 23,
+        "noc": "HKG",
+        "points": 891.8,
+        "totalEvents": 3
+      },
+      {
+        "rank": 24,
+        "noc": "RSA",
+        "points": 889.95,
+        "totalEvents": 3
+      },
+      {
+        "rank": 25,
+        "noc": "KOR",
+        "points": 660.63,
+        "totalEvents": 2
+      },
+      {
+        "rank": 26,
+        "noc": "ISR",
+        "points": 570.13,
+        "totalEvents": 2
+      },
+      {
+        "rank": 27,
+        "noc": "CHI",
+        "points": 500.54,
+        "totalEvents": 1
+      },
+      {
+        "rank": 28,
+        "noc": "MAR",
+        "points": 471.75,
+        "totalEvents": 1
+      },
+      {
+        "rank": 29,
+        "noc": "MRI",
+        "points": 436.37,
+        "totalEvents": 1
+      },
+      {
+        "rank": 30,
+        "noc": "INA",
+        "points": 398.99,
+        "totalEvents": 1
+      },
+      {
+        "rank": 31,
+        "noc": "ARG",
+        "points": 396.15,
+        "totalEvents": 1
+      },
+      {
+        "rank": 32,
+        "noc": "TPE",
+        "points": 369.07,
+        "totalEvents": 1
+      },
+      {
+        "rank": 33,
+        "noc": "PER",
+        "points": 366.44,
+        "totalEvents": 1
+      },
+      {
+        "rank": 34,
+        "noc": "KAZ",
+        "points": 341.39,
+        "totalEvents": 1
+      },
+      {
+        "rank": 35,
+        "noc": "CRC",
+        "points": 338.96,
+        "totalEvents": 1
+      },
+      {
+        "rank": 36,
+        "noc": "UZB",
+        "points": 315.78,
+        "totalEvents": 1
+      },
+      {
+        "rank": 37,
+        "noc": "COL",
+        "points": 313.54,
+        "totalEvents": 1
+      },
+      {
+        "rank": 38,
+        "noc": "PHI",
+        "points": 292.1,
+        "totalEvents": 1
+      },
+      {
+        "rank": 39,
+        "noc": "DEN",
+        "points": 275.72,
+        "totalEvents": 1
+      },
+      {
+        "rank": 40,
+        "noc": "SGP",
+        "points": 270.19,
+        "totalEvents": 1
+      },
+      {
+        "rank": 41,
+        "noc": "IRL",
+        "points": 248.44,
+        "totalEvents": 1
+      },
+      {
+        "rank": 42,
+        "noc": "EST",
+        "points": 235.92,
+        "totalEvents": 1
+      },
+      {
+        "rank": 43,
+        "noc": "BLR",
+        "points": 218.22,
+        "totalEvents": 1
+      },
+      {
+        "rank": 44,
+        "noc": "SWE",
+        "points": 186.72,
+        "totalEvents": 1
+      },
+      {
+        "rank": 45,
+        "noc": "UKR",
+        "points": 172.71,
+        "totalEvents": 1
+      }
+    ]
+  }
+}

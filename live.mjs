@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {calendar} from './season27.mjs';
-import {ironStandings,ironResults,markIronCounted,slug,tables,rows,columns,clean,numeric,key} from './import_series_results.mjs';
+import {splits,ironStandings,ironResults,markIronCounted,slug,tables,rows,columns,clean,numeric,key} from './import_series_results.mjs';
 const [, ,mode,id,date]=process.argv;
 if(mode!=='live'||!calendar[id]||!/^2027-\d\d-\d\d$/.test(date))throw Error('Temporada no válida');
 const file='source_data/live_2027.json';
@@ -42,7 +42,7 @@ async function t100(){
       const c=columns(row).map(m=>clean(m[3]));
       const profile=row.match(/href="(\/athlete\/[^"]+)"/)?.[1];
       if(!profile)continue;
-      results.set(r.id+key(c[1]),{profile:root+profile,country2:row.match(/flag-icon-([a-z]{2})\b/)?.[1].toUpperCase(),raceId:r.id,event:r.name,eventUrl:url,position:c[0],time:c[7]});
+      results.set(r.id+key(c[1]),{profile:root+profile,country2:row.match(/flag-icon-([a-z]{2})\b/)?.[1].toUpperCase(),raceId:r.id,event:r.name,eventUrl:url,position:c[0],time:c[7],...splits(c)});
     }
   }
   for(const row of body){

@@ -127,6 +127,10 @@ const t100Races = {
 };
 const t100Order = {men:['sin','sfo','riv','dub','qat'],women:['gc','spa','van','dub','qat']};
 
+export function splits(c){
+  const fields=['swim','t1','bike','t2','run'];
+  return Object.fromEntries(fields.map((k,i)=>[k,c[i+2]?.match(/^(?:\d{1,2}:)?\d{1,2}:\d{2}/)?.[0]||'']));
+}
 function t100Results(html, raceId) {
   const byName = new Map();
   const eventUrl = `${pto}/race/${t100Races[raceId]}/2026/results`;
@@ -137,7 +141,7 @@ function t100Results(html, raceId) {
       if (!profile) continue;
       byName.set(key(c[1]),{name:c[1],profile:pto+profile,
         country2:row.match(/flag-icon-([a-z]{2})\b/)?.[1].toUpperCase() || '',
-        raceId, eventUrl, position:c[0],time:c[7],points:numeric(c[8])});
+        raceId, eventUrl, position:c[0],time:c[7],points:numeric(c[8]),...splits(c)});
     }
   }
   if (!byName.size) throw new Error(`Faltan los resultados T100 de ${raceId}`);
