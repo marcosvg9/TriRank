@@ -20296,53 +20296,6 @@
       "country2": "KR"
     },
     {
-      "country": "KAZ",
-      "name": "Alexandr Ten",
-      "position": 198,
-      "profile": "https://triathlon.org/athletes/profile/136780/alexandr-ten",
-      "href": "/athletes/profile/136780/alexandr-ten",
-      "total": 167.86,
-      "yob": 2004,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-08-02",
-          "event": "2026 World Triathlon Cup Rio de Janeiro",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-rio-de-janeiro/results/678457",
-          "period": "First",
-          "points": 167.86,
-          "position": "15",
-          "time": "00:51:57"
-        },
-        {
-          "counted": false,
-          "date": "2026-11-01",
-          "event": "2026 World Triathlon Cup San Pedro de la Paz",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-san-pedro-de-la-paz/results/678926",
-          "position": "DNF",
-          "time": "DNF",
-          "points": 0,
-          "zeroReason": "dnf"
-        },
-        {
-          "counted": false,
-          "date": "2026-08-09",
-          "event": "2026 World Triathlon Cup Asuncion",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-asuncion/results/679359",
-          "position": "46",
-          "time": "01:51:34",
-          "points": 0,
-          "zeroReason": "no_ranking_points"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 167.86,
-      "country2": "KZ"
-    },
-    {
       "country": "ARG",
       "name": "Tiago Muñoz",
       "position": 198,
@@ -20408,6 +20361,53 @@
       "previousEvents": 4,
       "previousPoints": 167.86,
       "country2": "AR"
+    },
+    {
+      "country": "KAZ",
+      "name": "Alexandr Ten",
+      "position": 198,
+      "profile": "https://triathlon.org/athletes/profile/136780/alexandr-ten",
+      "href": "/athletes/profile/136780/alexandr-ten",
+      "total": 167.86,
+      "yob": 2004,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-08-02",
+          "event": "2026 World Triathlon Cup Rio de Janeiro",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-rio-de-janeiro/results/678457",
+          "period": "First",
+          "points": 167.86,
+          "position": "15",
+          "time": "00:51:57"
+        },
+        {
+          "counted": false,
+          "date": "2026-11-01",
+          "event": "2026 World Triathlon Cup San Pedro de la Paz",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-san-pedro-de-la-paz/results/678926",
+          "position": "DNF",
+          "time": "DNF",
+          "points": 0,
+          "zeroReason": "dnf"
+        },
+        {
+          "counted": false,
+          "date": "2026-08-09",
+          "event": "2026 World Triathlon Cup Asuncion",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-asuncion/results/679359",
+          "position": "46",
+          "time": "01:51:34",
+          "points": 0,
+          "zeroReason": "no_ranking_points"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 167.86,
+      "country2": "KZ"
     },
     {
       "country": "ESP",
@@ -24291,6 +24291,40 @@
       "country2": "EC"
     },
     {
+      "country": "CHI",
+      "name": "Sebastian Zurob",
+      "position": 272,
+      "profile": "https://triathlon.org/athletes/profile/175433/sebastian-zurob",
+      "href": "/athletes/profile/175433/sebastian-zurob",
+      "total": 38.16,
+      "yob": 2007,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "eventId": 195163,
+          "country": "CHI",
+          "city": null,
+          "endDate": "2026-11-08",
+          "categories": [
+            "World Cup"
+          ],
+          "date": "2026-11-08",
+          "event": "2026 World Triathlon Cup Iquique",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-iquique/results/679931",
+          "period": "First",
+          "points": 38.16,
+          "position": "34",
+          "time": "00:52:20"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 38.16,
+      "country2": "CL"
+    },
+    {
       "country": "CHN",
       "name": "Yunkang Luo",
       "position": 272,
@@ -24367,40 +24401,6 @@
       "previousEvents": 1,
       "previousPoints": 38.16,
       "country2": "PL"
-    },
-    {
-      "country": "CHI",
-      "name": "Sebastian Zurob",
-      "position": 272,
-      "profile": "https://triathlon.org/athletes/profile/175433/sebastian-zurob",
-      "href": "/athletes/profile/175433/sebastian-zurob",
-      "total": 38.16,
-      "yob": 2007,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "eventId": 195163,
-          "country": "CHI",
-          "city": null,
-          "endDate": "2026-11-08",
-          "categories": [
-            "World Cup"
-          ],
-          "date": "2026-11-08",
-          "event": "2026 World Triathlon Cup Iquique",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-iquique/results/679931",
-          "period": "First",
-          "points": 38.16,
-          "position": "34",
-          "time": "00:52:20"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 38.16,
-      "country2": "CL"
     },
     {
       "country": "AUT",
@@ -24698,33 +24698,6 @@
       "country2": "MX"
     },
     {
-      "country": "HUN",
-      "name": "Lehel Hóbor",
-      "position": 282,
-      "profile": "https://triathlon.org/athletes/profile/165485/lehel-hobor",
-      "href": "/athletes/profile/165485/lehel-hobor",
-      "total": 25.84,
-      "yob": 2006,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-27",
-          "event": "2026 World Triathlon Cup Tiszaujvaros",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680044",
-          "period": "First",
-          "points": 25.84,
-          "position": "39",
-          "time": "00:52:49"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 25.84,
-      "country2": "HU"
-    },
-    {
       "country": "RUS",
       "name": "Aleksandr Grigorev",
       "position": 282,
@@ -24759,6 +24732,33 @@
       "country2": "RU"
     },
     {
+      "country": "HUN",
+      "name": "Lehel Hóbor",
+      "position": 282,
+      "profile": "https://triathlon.org/athletes/profile/165485/lehel-hobor",
+      "href": "/athletes/profile/165485/lehel-hobor",
+      "total": 25.84,
+      "yob": 2006,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-27",
+          "event": "2026 World Triathlon Cup Tiszaujvaros",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680044",
+          "period": "First",
+          "points": 25.84,
+          "position": "39",
+          "time": "00:52:49"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 25.84,
+      "country2": "HU"
+    },
+    {
       "country": "CAN",
       "name": "Hayden Woodrow",
       "position": 285,
@@ -24784,43 +24784,6 @@
       "previousEvents": 1,
       "previousPoints": 24.19,
       "country2": "CA"
-    },
-    {
-      "country": "SVK",
-      "name": "Peter Rojtas",
-      "position": 286,
-      "profile": "https://triathlon.org/athletes/profile/132341/peter-rojtas",
-      "href": "/athletes/profile/132341/peter-rojtas",
-      "total": 23.91,
-      "yob": 2002,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-14",
-          "event": "2026 World Triathlon Cup Huatulco",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-huatulco/results/676658",
-          "period": "First",
-          "points": 23.91,
-          "position": "40",
-          "time": "00:55:59"
-        },
-        {
-          "counted": false,
-          "date": "2026-09-13",
-          "event": "2026 World Triathlon Championship Series Karlovy Vary",
-          "eventUrl": "https://triathlon.org/events/2026-wtcs-karlovy-vary/results/678359",
-          "position": "DNF",
-          "time": "DNF",
-          "points": 0,
-          "zeroReason": "dnf"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 23.91,
-      "country2": "SK"
     },
     {
       "country": "NZL",
@@ -24936,6 +24899,43 @@
       "previousEvents": 1,
       "previousPoints": 23.91,
       "country2": "UA"
+    },
+    {
+      "country": "SVK",
+      "name": "Peter Rojtas",
+      "position": 286,
+      "profile": "https://triathlon.org/athletes/profile/132341/peter-rojtas",
+      "href": "/athletes/profile/132341/peter-rojtas",
+      "total": 23.91,
+      "yob": 2002,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-14",
+          "event": "2026 World Triathlon Cup Huatulco",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-huatulco/results/676658",
+          "period": "First",
+          "points": 23.91,
+          "position": "40",
+          "time": "00:55:59"
+        },
+        {
+          "counted": false,
+          "date": "2026-09-13",
+          "event": "2026 World Triathlon Championship Series Karlovy Vary",
+          "eventUrl": "https://triathlon.org/events/2026-wtcs-karlovy-vary/results/678359",
+          "position": "DNF",
+          "time": "DNF",
+          "points": 0,
+          "zeroReason": "dnf"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 23.91,
+      "country2": "SK"
     },
     {
       "country": "SUI",
@@ -25107,6 +25107,33 @@
       "country2": "CO"
     },
     {
+      "country": "MEX",
+      "name": "Uzziel Valderrabano Chavez",
+      "position": 296,
+      "profile": "https://triathlon.org/athletes/profile/135253/uzziel-valderrabano-chavez",
+      "href": "/athletes/profile/135253/uzziel-valderrabano-chavez",
+      "total": 17.5,
+      "yob": 2002,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-14",
+          "event": "2026 World Triathlon Cup Huatulco",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-huatulco/results/676658",
+          "period": "First",
+          "points": 17.5,
+          "position": "44",
+          "time": "00:56:13"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 17.5,
+      "country2": "MX"
+    },
+    {
       "country": "BEL",
       "name": "Joris Basslé",
       "position": 296,
@@ -25154,33 +25181,6 @@
       "country2": "BE"
     },
     {
-      "country": "MEX",
-      "name": "Uzziel Valderrabano Chavez",
-      "position": 296,
-      "profile": "https://triathlon.org/athletes/profile/135253/uzziel-valderrabano-chavez",
-      "href": "/athletes/profile/135253/uzziel-valderrabano-chavez",
-      "total": 17.5,
-      "yob": 2002,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-14",
-          "event": "2026 World Triathlon Cup Huatulco",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-huatulco/results/676658",
-          "period": "First",
-          "points": 17.5,
-          "position": "44",
-          "time": "00:56:13"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 17.5,
-      "country2": "MX"
-    },
-    {
       "country": "COL",
       "name": "Carlos Javier Quinchara Forero",
       "position": 298,
@@ -25206,33 +25206,6 @@
       "previousEvents": 1,
       "previousPoints": 16.38,
       "country2": "CO"
-    },
-    {
-      "country": "MEX",
-      "name": "Yael Vladimir González Melendez",
-      "position": 299,
-      "profile": "https://triathlon.org/athletes/profile/162964/yael-vladimir-gonzalez-melendez",
-      "href": "/athletes/profile/162964/yael-vladimir-gonzalez-melendez",
-      "total": 16.19,
-      "yob": 2003,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-14",
-          "event": "2026 World Triathlon Cup Huatulco",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-huatulco/results/676658",
-          "period": "First",
-          "points": 16.19,
-          "position": "45",
-          "time": "00:57:35"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 16.19,
-      "country2": "MX"
     },
     {
       "country": "CAN",
@@ -25262,6 +25235,33 @@
       "country2": "CA"
     },
     {
+      "country": "MEX",
+      "name": "Yael Vladimir González Melendez",
+      "position": 299,
+      "profile": "https://triathlon.org/athletes/profile/162964/yael-vladimir-gonzalez-melendez",
+      "href": "/athletes/profile/162964/yael-vladimir-gonzalez-melendez",
+      "total": 16.19,
+      "yob": 2003,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-14",
+          "event": "2026 World Triathlon Cup Huatulco",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-huatulco/results/676658",
+          "period": "First",
+          "points": 16.19,
+          "position": "45",
+          "time": "00:57:35"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 16.19,
+      "country2": "MX"
+    },
+    {
       "country": "CUB",
       "name": "Marcos Alejandro Fernández González",
       "position": 301,
@@ -25287,40 +25287,6 @@
       "previousEvents": 1,
       "previousPoints": 15.15,
       "country2": "CU"
-    },
-    {
-      "country": "RUS",
-      "name": "Mikhail Antipov",
-      "position": 302,
-      "profile": "https://triathlon.org/athletes/profile/73393/mikhail-antipov",
-      "href": "/athletes/profile/73393/mikhail-antipov",
-      "total": 14.97,
-      "yob": 1999,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "eventId": 195457,
-          "country": "CHN",
-          "city": "Yanqi Lake",
-          "endDate": "2026-10-17",
-          "categories": [
-            "World Cup"
-          ],
-          "date": "2026-10-17",
-          "event": "2026 World Triathlon Cup Beijing",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-beijing/results/679405",
-          "period": "First",
-          "points": 14.97,
-          "position": "46",
-          "time": "01:55:07"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 14.97,
-      "country2": "RU"
     },
     {
       "country": "KOR",
@@ -25402,6 +25368,40 @@
       "previousEvents": 1,
       "previousPoints": 14.97,
       "country2": "SE"
+    },
+    {
+      "country": "RUS",
+      "name": "Mikhail Antipov",
+      "position": 302,
+      "profile": "https://triathlon.org/athletes/profile/73393/mikhail-antipov",
+      "href": "/athletes/profile/73393/mikhail-antipov",
+      "total": 14.97,
+      "yob": 1999,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "eventId": 195457,
+          "country": "CHN",
+          "city": "Yanqi Lake",
+          "endDate": "2026-10-17",
+          "categories": [
+            "World Cup"
+          ],
+          "date": "2026-10-17",
+          "event": "2026 World Triathlon Cup Beijing",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-beijing/results/679405",
+          "period": "First",
+          "points": 14.97,
+          "position": "46",
+          "time": "01:55:07"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 14.97,
+      "country2": "RU"
     },
     {
       "country": "COL",
@@ -25583,6 +25583,67 @@
       "country2": "AR"
     },
     {
+      "country": "BRA",
+      "name": "João Teixeira Alvares",
+      "position": 310,
+      "profile": "https://triathlon.org/athletes/profile/102855/joao-teixeira-alvares",
+      "href": "/athletes/profile/102855/joao-teixeira-alvares",
+      "total": 12.81,
+      "yob": 1998,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-08-02",
+          "event": "2026 World Triathlon Cup Rio de Janeiro",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-rio-de-janeiro/results/678457",
+          "period": "First",
+          "points": 12.81,
+          "position": "48",
+          "time": "00:53:21"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 12.81,
+      "country2": "BR"
+    },
+    {
+      "country": "GBR",
+      "name": "Sam Hart",
+      "position": 310,
+      "profile": "https://triathlon.org/athletes/profile/116387/sam-hart",
+      "href": "/athletes/profile/116387/sam-hart",
+      "total": 12.81,
+      "yob": 2000,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "eventId": 195165,
+          "country": "HKG",
+          "city": "Lung Wo Road",
+          "endDate": "2026-11-08",
+          "categories": [
+            "World Cup"
+          ],
+          "date": "2026-11-07",
+          "event": "2026 World Triathlon Cup Hong Kong",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-hong-kong/results/678998",
+          "period": "First",
+          "points": 12.81,
+          "position": "48",
+          "time": "00:52:37"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 12.81,
+      "country2": "GB"
+    },
+    {
       "country": "RUS",
       "name": "Roman Mineev",
       "position": 310,
@@ -25625,67 +25686,6 @@
       "previousEvents": 1,
       "previousPoints": 12.81,
       "country2": "RU"
-    },
-    {
-      "country": "GBR",
-      "name": "Sam Hart",
-      "position": 310,
-      "profile": "https://triathlon.org/athletes/profile/116387/sam-hart",
-      "href": "/athletes/profile/116387/sam-hart",
-      "total": 12.81,
-      "yob": 2000,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "eventId": 195165,
-          "country": "HKG",
-          "city": "Lung Wo Road",
-          "endDate": "2026-11-08",
-          "categories": [
-            "World Cup"
-          ],
-          "date": "2026-11-07",
-          "event": "2026 World Triathlon Cup Hong Kong",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-hong-kong/results/678998",
-          "period": "First",
-          "points": 12.81,
-          "position": "48",
-          "time": "00:52:37"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 12.81,
-      "country2": "GB"
-    },
-    {
-      "country": "BRA",
-      "name": "João Teixeira Alvares",
-      "position": 310,
-      "profile": "https://triathlon.org/athletes/profile/102855/joao-teixeira-alvares",
-      "href": "/athletes/profile/102855/joao-teixeira-alvares",
-      "total": 12.81,
-      "yob": 1998,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-08-02",
-          "event": "2026 World Triathlon Cup Rio de Janeiro",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-rio-de-janeiro/results/678457",
-          "period": "First",
-          "points": 12.81,
-          "position": "48",
-          "time": "00:53:21"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 12.81,
-      "country2": "BR"
     },
     {
       "country": "CRO",
@@ -44480,33 +44480,6 @@
       "country2": "AL"
     },
     {
-      "country": "NED",
-      "name": "Silke De Wolde",
-      "position": 189,
-      "profile": "https://triathlon.org/athletes/profile/114796/silke-de-wolde",
-      "href": "/athletes/profile/114796/silke-de-wolde",
-      "total": 105.15,
-      "yob": 2001,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-07-18",
-          "event": "2026 World Triathlon Cup Edmonton",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-edmonton/results/678234",
-          "period": "First",
-          "points": 105.15,
-          "position": "21",
-          "time": "01:01:19"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 105.15,
-      "country2": "NL"
-    },
-    {
       "country": "HUN",
       "name": "Nora Romina Nádas",
       "position": 189,
@@ -44532,6 +44505,33 @@
       "previousEvents": 1,
       "previousPoints": 105.15,
       "country2": "HU"
+    },
+    {
+      "country": "NED",
+      "name": "Silke De Wolde",
+      "position": 189,
+      "profile": "https://triathlon.org/athletes/profile/114796/silke-de-wolde",
+      "href": "/athletes/profile/114796/silke-de-wolde",
+      "total": 105.15,
+      "yob": 2001,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-07-18",
+          "event": "2026 World Triathlon Cup Edmonton",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-edmonton/results/678234",
+          "period": "First",
+          "points": 105.15,
+          "position": "21",
+          "time": "01:01:19"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 105.15,
+      "country2": "NL"
     },
     {
       "country": "CRC",
@@ -45320,40 +45320,6 @@
       "country2": "DE"
     },
     {
-      "country": "VEN",
-      "name": "Yaniuska Mared Jimenez Arriechi",
-      "position": 208,
-      "profile": "https://triathlon.org/athletes/profile/166829/yaniuska-mared-jimenez-arriechi",
-      "href": "/athletes/profile/166829/yaniuska-mared-jimenez-arriechi",
-      "total": 76.98,
-      "yob": 2006,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "eventId": 195164,
-          "country": "CHI",
-          "city": null,
-          "endDate": "2026-11-01",
-          "categories": [
-            "World Cup"
-          ],
-          "date": "2026-11-01",
-          "event": "2026 World Triathlon Cup San Pedro de la Paz",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-san-pedro-de-la-paz/results/678927",
-          "period": "First",
-          "points": 76.98,
-          "position": "25",
-          "time": "02:07:36"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 76.98,
-      "country2": "VE"
-    },
-    {
       "country": "SVK",
       "name": "Romana Gajdošová",
       "position": 208,
@@ -45426,6 +45392,40 @@
       "previousEvents": 1,
       "previousPoints": 76.98,
       "country2": "SK"
+    },
+    {
+      "country": "VEN",
+      "name": "Yaniuska Mared Jimenez Arriechi",
+      "position": 208,
+      "profile": "https://triathlon.org/athletes/profile/166829/yaniuska-mared-jimenez-arriechi",
+      "href": "/athletes/profile/166829/yaniuska-mared-jimenez-arriechi",
+      "total": 76.98,
+      "yob": 2006,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "eventId": 195164,
+          "country": "CHI",
+          "city": null,
+          "endDate": "2026-11-01",
+          "categories": [
+            "World Cup"
+          ],
+          "date": "2026-11-01",
+          "event": "2026 World Triathlon Cup San Pedro de la Paz",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-san-pedro-de-la-paz/results/678927",
+          "period": "First",
+          "points": 76.98,
+          "position": "25",
+          "time": "02:07:36"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 76.98,
+      "country2": "VE"
     },
     {
       "country": "SUI",
@@ -45771,6 +45771,65 @@
       "country2": "AR"
     },
     {
+      "position": 217,
+      "name": "Diana Yerzhanova",
+      "profile": "https://triathlon.org/athletes/profile/161289/diana-yerzhanova",
+      "href": "/athletes/profile/161289/diana-yerzhanova",
+      "country": "KAZ",
+      "yob": 2007,
+      "total": 60.93,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "eventId": 195381,
+          "country": "UAE",
+          "city": "Al Mamzar Park",
+          "categories": [
+            "World Cup"
+          ],
+          "date": "2026-12-06",
+          "event": "2026 World Triathlon Women's Cup Dubai",
+          "eventUrl": "https://www.triathlon.org/events/2026-world-triathlon-womens-cup-dubai/results?program=679329",
+          "period": "First",
+          "points": 60.93,
+          "position": "28",
+          "time": "01:00:48"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 60.93
+    },
+    {
+      "country": "HUN",
+      "name": "Lili Dobi",
+      "position": 217,
+      "profile": "https://triathlon.org/athletes/profile/136256/lili-dobi",
+      "href": "/athletes/profile/136256/lili-dobi",
+      "total": 60.93,
+      "yob": 2004,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-27",
+          "event": "2026 World Triathlon Cup Tiszaujvaros",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680043",
+          "period": "First",
+          "points": 60.93,
+          "position": "28",
+          "time": "00:57:37"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 60.93,
+      "country2": "HU"
+    },
+    {
       "country": "USA",
       "name": "Jimena Renata De La Peña Schott",
       "position": 217,
@@ -45805,92 +45864,6 @@
       "country2": "US"
     },
     {
-      "country": "HUN",
-      "name": "Lili Dobi",
-      "position": 217,
-      "profile": "https://triathlon.org/athletes/profile/136256/lili-dobi",
-      "href": "/athletes/profile/136256/lili-dobi",
-      "total": 60.93,
-      "yob": 2004,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-27",
-          "event": "2026 World Triathlon Cup Tiszaujvaros",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680043",
-          "period": "First",
-          "points": 60.93,
-          "position": "28",
-          "time": "00:57:37"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 60.93,
-      "country2": "HU"
-    },
-    {
-      "position": 217,
-      "name": "Diana Yerzhanova",
-      "profile": "https://triathlon.org/athletes/profile/161289/diana-yerzhanova",
-      "href": "/athletes/profile/161289/diana-yerzhanova",
-      "country": "KAZ",
-      "yob": 2007,
-      "total": 60.93,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "eventId": 195381,
-          "country": "UAE",
-          "city": "Al Mamzar Park",
-          "categories": [
-            "World Cup"
-          ],
-          "date": "2026-12-06",
-          "event": "2026 World Triathlon Women's Cup Dubai",
-          "eventUrl": "https://www.triathlon.org/events/2026-world-triathlon-womens-cup-dubai/results?program=679329",
-          "period": "First",
-          "points": 60.93,
-          "position": "28",
-          "time": "01:00:48"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 60.93
-    },
-    {
-      "country": "HUN",
-      "name": "Dóra Pusztai",
-      "position": 220,
-      "profile": "https://triathlon.org/athletes/profile/162109/dora-pusztai",
-      "href": "/athletes/profile/162109/dora-pusztai",
-      "total": 56.36,
-      "yob": 2006,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-27",
-          "event": "2026 World Triathlon Cup Tiszaujvaros",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680043",
-          "period": "First",
-          "points": 56.36,
-          "position": "29",
-          "time": "00:57:38"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 56.36,
-      "country2": "HU"
-    },
-    {
       "country": "USA",
       "name": "Gabby Martin",
       "position": 220,
@@ -45923,6 +45896,33 @@
       "previousEvents": 1,
       "previousPoints": 56.36,
       "country2": "US"
+    },
+    {
+      "country": "HUN",
+      "name": "Dóra Pusztai",
+      "position": 220,
+      "profile": "https://triathlon.org/athletes/profile/162109/dora-pusztai",
+      "href": "/athletes/profile/162109/dora-pusztai",
+      "total": 56.36,
+      "yob": 2006,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-27",
+          "event": "2026 World Triathlon Cup Tiszaujvaros",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680043",
+          "period": "First",
+          "points": 56.36,
+          "position": "29",
+          "time": "00:57:38"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 56.36,
+      "country2": "HU"
     },
     {
       "country": "JPN",
@@ -46013,38 +46013,6 @@
       "country2": "US"
     },
     {
-      "position": 224,
-      "name": "Yen Ling Kathlyn Yeo",
-      "profile": "https://triathlon.org/athletes/profile/171429/yen-ling-kathlyn-yeo",
-      "href": "/athletes/profile/171429/yen-ling-kathlyn-yeo",
-      "country": "SGP",
-      "yob": 2000,
-      "total": 52.13,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "eventId": 195381,
-          "country": "UAE",
-          "city": "Al Mamzar Park",
-          "categories": [
-            "World Cup"
-          ],
-          "date": "2026-12-06",
-          "event": "2026 World Triathlon Women's Cup Dubai",
-          "eventUrl": "https://www.triathlon.org/events/2026-world-triathlon-womens-cup-dubai/results?program=679329",
-          "period": "First",
-          "points": 52.13,
-          "position": "30",
-          "time": "01:01:26"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 52.13
-    },
-    {
       "country": "RUS",
       "name": "Sofia Tikhonova",
       "position": 224,
@@ -46090,6 +46058,38 @@
       "previousEvents": 1,
       "previousPoints": 52.13,
       "country2": "RU"
+    },
+    {
+      "position": 224,
+      "name": "Yen Ling Kathlyn Yeo",
+      "profile": "https://triathlon.org/athletes/profile/171429/yen-ling-kathlyn-yeo",
+      "href": "/athletes/profile/171429/yen-ling-kathlyn-yeo",
+      "country": "SGP",
+      "yob": 2000,
+      "total": 52.13,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "eventId": 195381,
+          "country": "UAE",
+          "city": "Al Mamzar Park",
+          "categories": [
+            "World Cup"
+          ],
+          "date": "2026-12-06",
+          "event": "2026 World Triathlon Women's Cup Dubai",
+          "eventUrl": "https://www.triathlon.org/events/2026-world-triathlon-womens-cup-dubai/results?program=679329",
+          "period": "First",
+          "points": 52.13,
+          "position": "30",
+          "time": "01:01:26"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 52.13
     },
     {
       "country": "HON",
@@ -46402,43 +46402,6 @@
       "country2": "HU"
     },
     {
-      "country": "NED",
-      "name": "Sonja De Koning",
-      "position": 234,
-      "profile": "https://triathlon.org/athletes/profile/158318/sonja-de-koning",
-      "href": "/athletes/profile/158318/sonja-de-koning",
-      "total": 32.65,
-      "yob": 2005,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-06-27",
-          "event": "2026 World Triathlon Cup Tiszaujvaros",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680043",
-          "period": "First",
-          "points": 32.65,
-          "position": "36",
-          "time": "00:57:45"
-        },
-        {
-          "counted": false,
-          "date": "2026-11-22",
-          "event": "2026 World Triathlon Cup Tauranga",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tauranga/results/679272",
-          "position": "39",
-          "time": "01:04:33",
-          "points": 0,
-          "zeroReason": "no_ranking_points"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 32.65,
-      "country2": "NL"
-    },
-    {
       "country": "COL",
       "name": "Valentina Alvarez Valencia",
       "position": 234,
@@ -46474,6 +46437,43 @@
       "previousEvents": 1,
       "previousPoints": 32.65,
       "country2": "CO"
+    },
+    {
+      "country": "NED",
+      "name": "Sonja De Koning",
+      "position": 234,
+      "profile": "https://triathlon.org/athletes/profile/158318/sonja-de-koning",
+      "href": "/athletes/profile/158318/sonja-de-koning",
+      "total": 32.65,
+      "yob": 2005,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-06-27",
+          "event": "2026 World Triathlon Cup Tiszaujvaros",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tiszaujvaros/results/680043",
+          "period": "First",
+          "points": 32.65,
+          "position": "36",
+          "time": "00:57:45"
+        },
+        {
+          "counted": false,
+          "date": "2026-11-22",
+          "event": "2026 World Triathlon Cup Tauranga",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-tauranga/results/679272",
+          "position": "39",
+          "time": "01:04:33",
+          "points": 0,
+          "zeroReason": "no_ranking_points"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 32.65,
+      "country2": "NL"
     },
     {
       "country": "KOR",
@@ -46696,33 +46696,6 @@
       "country2": "PT"
     },
     {
-      "country": "BRA",
-      "name": "Maria Clara Abreu Borges Cunha",
-      "position": 242,
-      "profile": "https://triathlon.org/athletes/profile/166489/maria-clara-abreu-borges-cunha",
-      "href": "/athletes/profile/166489/maria-clara-abreu-borges-cunha",
-      "total": 23.91,
-      "yob": 2007,
-      "totalEvents": 1,
-      "results": [
-        {
-          "counted": true,
-          "date": "2026-08-02",
-          "event": "2026 World Triathlon Cup Rio de Janeiro",
-          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-rio-de-janeiro/results/678458",
-          "period": "First",
-          "points": 23.91,
-          "position": "40",
-          "time": "01:02:19"
-        }
-      ],
-      "currentEvents": 0,
-      "currentPoints": 0,
-      "previousEvents": 1,
-      "previousPoints": 23.91,
-      "country2": "BR"
-    },
-    {
       "country": "GER",
       "name": "Anabel Knoll",
       "position": 242,
@@ -46755,10 +46728,37 @@
       "previousEvents": 1,
       "previousPoints": 23.91,
       "country2": "DE"
+    },
+    {
+      "country": "BRA",
+      "name": "Maria Clara Abreu Borges Cunha",
+      "position": 242,
+      "profile": "https://triathlon.org/athletes/profile/166489/maria-clara-abreu-borges-cunha",
+      "href": "/athletes/profile/166489/maria-clara-abreu-borges-cunha",
+      "total": 23.91,
+      "yob": 2007,
+      "totalEvents": 1,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-08-02",
+          "event": "2026 World Triathlon Cup Rio de Janeiro",
+          "eventUrl": "https://triathlon.org/events/2026-world-triathlon-cup-rio-de-janeiro/results/678458",
+          "period": "First",
+          "points": 23.91,
+          "position": "40",
+          "time": "01:02:19"
+        }
+      ],
+      "currentEvents": 0,
+      "currentPoints": 0,
+      "previousEvents": 1,
+      "previousPoints": 23.91,
+      "country2": "BR"
     }
   ],
   "meta": {
     "standingsUpdated": "2026-12-07",
-    "dataChecked": "2026-12-25"
+    "dataChecked": "2026-12-26"
   }
 }
