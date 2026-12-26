@@ -292,5 +292,2581 @@
         "totalEvents": 1
       }
     ]
+  },
+  "world": {
+    "men": {
+      "updated": "2026-12-23",
+      "rows": [
+        {
+          "rank": 1,
+          "id": "80795",
+          "name": "Matthew Hauser",
+          "yob": 1998,
+          "noc": "AUS"
+        },
+        {
+          "rank": 2,
+          "id": "86042",
+          "name": "Vasco Vilaca",
+          "yob": 1999,
+          "noc": "POR"
+        },
+        {
+          "rank": 3,
+          "id": "105480",
+          "name": "Miguel Hidalgo",
+          "yob": 2000,
+          "noc": "BRA"
+        },
+        {
+          "rank": 4,
+          "id": "49390",
+          "name": "Dorian Coninx",
+          "yob": 1994,
+          "noc": "FRA"
+        },
+        {
+          "rank": 5,
+          "id": "98121",
+          "name": "Ricardo Batista",
+          "yob": 2000,
+          "noc": "POR"
+        },
+        {
+          "rank": 6,
+          "id": "132889",
+          "name": "David Cantero Del Campo",
+          "yob": 2003,
+          "noc": "ESP"
+        },
+        {
+          "rank": 7,
+          "id": "55495",
+          "name": "Luke Willian",
+          "yob": 1996,
+          "noc": "AUS"
+        },
+        {
+          "rank": 8,
+          "id": "94446",
+          "name": "Csongor Lehmann",
+          "yob": 1999,
+          "noc": "HUN"
+        },
+        {
+          "rank": 9,
+          "id": "125064",
+          "name": "Henry Graf",
+          "yob": 2002,
+          "noc": "GER"
+        },
+        {
+          "rank": 10,
+          "id": "96742",
+          "name": "Alex Yee",
+          "yob": 1998,
+          "noc": "GBR"
+        },
+        {
+          "rank": 11,
+          "id": "94563",
+          "name": "Tjebbe Kaindl",
+          "yob": 1999,
+          "noc": "AUT"
+        },
+        {
+          "rank": 12,
+          "id": "74419",
+          "name": "Alberto Gonzalez Garcia",
+          "yob": 1998,
+          "noc": "ESP"
+        },
+        {
+          "rank": 13,
+          "id": "70032",
+          "name": "Max Studer",
+          "yob": 1996,
+          "noc": "SUI"
+        },
+        {
+          "rank": 14,
+          "id": "49411",
+          "name": "Tyler Mislawchuk",
+          "yob": 1994,
+          "noc": "CAN"
+        },
+        {
+          "rank": 15,
+          "id": "92430",
+          "name": "Callum McClusky",
+          "yob": 1998,
+          "noc": "AUS"
+        },
+        {
+          "rank": 16,
+          "id": "63651",
+          "name": "Tom Richard",
+          "yob": 1993,
+          "noc": "FRA"
+        },
+        {
+          "rank": 17,
+          "id": "164894",
+          "name": "John Reed",
+          "yob": 2001,
+          "noc": "USA"
+        },
+        {
+          "rank": 18,
+          "id": "79706",
+          "name": "Charles Paquet",
+          "yob": 1997,
+          "noc": "CAN"
+        },
+        {
+          "rank": 19,
+          "id": "156380",
+          "name": "João Nuno Batista",
+          "yob": 2005,
+          "noc": "POR"
+        },
+        {
+          "rank": 20,
+          "id": "63429",
+          "name": "Roberto Sanchez Mantecon",
+          "yob": 1996,
+          "noc": "ESP"
+        },
+        {
+          "rank": 21,
+          "id": "135049",
+          "name": "Mitch Kolkman",
+          "yob": 2002,
+          "noc": "NED"
+        },
+        {
+          "rank": 22,
+          "id": "56153",
+          "name": "Márk Dévay",
+          "yob": 1996,
+          "noc": "HUN"
+        },
+        {
+          "rank": 23,
+          "id": "106885",
+          "name": "Tim Hellwig",
+          "yob": 1999,
+          "noc": "GER"
+        },
+        {
+          "rank": 24,
+          "id": "169633",
+          "name": "Nils Serre Gehri",
+          "yob": 2005,
+          "noc": "FRA"
+        },
+        {
+          "rank": 25,
+          "id": "33705",
+          "name": "Nicola Azzano",
+          "yob": 1997,
+          "noc": "ITA"
+        },
+        {
+          "rank": 26,
+          "id": "168603",
+          "name": "Oliver Conway",
+          "yob": 2005,
+          "noc": "GBR"
+        },
+        {
+          "rank": 27,
+          "id": "56027",
+          "name": "Diego Moya",
+          "yob": 1998,
+          "noc": "CHI"
+        },
+        {
+          "rank": 28,
+          "id": "104034",
+          "name": "Hayden Wilde",
+          "yob": 1997,
+          "noc": "NZL"
+        },
+        {
+          "rank": 29,
+          "id": "128063",
+          "name": "Yanis Seguin",
+          "yob": 2000,
+          "noc": "FRA"
+        },
+        {
+          "rank": 30,
+          "id": "162136",
+          "name": "Izan Edo Aguilar",
+          "yob": 2005,
+          "noc": "ESP"
+        },
+        {
+          "rank": 31,
+          "id": "172101",
+          "name": "Braxton Legg",
+          "yob": 2005,
+          "noc": "USA"
+        },
+        {
+          "rank": 32,
+          "id": "93402",
+          "name": "Martin Sobey",
+          "yob": 1996,
+          "noc": "CAN"
+        },
+        {
+          "rank": 33,
+          "id": "63428",
+          "name": "Antonio Serrat Seoane",
+          "yob": 1995,
+          "noc": "ESP"
+        },
+        {
+          "rank": 34,
+          "id": "123461",
+          "name": "Ian Pennekamp",
+          "yob": 2001,
+          "noc": "NED"
+        },
+        {
+          "rank": 35,
+          "id": "123392",
+          "name": "Morgan Pearson",
+          "yob": 1993,
+          "noc": "USA"
+        },
+        {
+          "rank": 36,
+          "id": "80601",
+          "name": "Nathan Grayel",
+          "yob": 1995,
+          "noc": "FRA"
+        },
+        {
+          "rank": 37,
+          "id": "136365",
+          "name": "Xirui Zhang",
+          "yob": 2005,
+          "noc": "CHN"
+        },
+        {
+          "rank": 38,
+          "id": "155563",
+          "name": "Jawad Abdelmoula",
+          "yob": 1994,
+          "noc": "MAR"
+        },
+        {
+          "rank": 39,
+          "id": "104983",
+          "name": "Max Stapley",
+          "yob": 1999,
+          "noc": "GBR"
+        },
+        {
+          "rank": 40,
+          "id": "165479",
+          "name": "Brayden Mercer",
+          "yob": 2004,
+          "noc": "AUS"
+        },
+        {
+          "rank": 41,
+          "id": "96040",
+          "name": "Vetle Bergsvik Thorn",
+          "yob": 1999,
+          "noc": "NOR"
+        },
+        {
+          "rank": 42,
+          "id": "144208",
+          "name": "Mathis Beaulieu",
+          "yob": 2004,
+          "noc": "CAN"
+        },
+        {
+          "rank": 43,
+          "id": "76425",
+          "name": "Seth Rider",
+          "yob": 1997,
+          "noc": "USA"
+        },
+        {
+          "rank": 44,
+          "id": "160628",
+          "name": "Michael Gar",
+          "yob": 2004,
+          "noc": "GBR"
+        },
+        {
+          "rank": 45,
+          "id": "116917",
+          "name": "Denis Kolobrodov",
+          "yob": 2001,
+          "noc": "RUS"
+        },
+        {
+          "rank": 46,
+          "id": "171947",
+          "name": "Sullivan Middaugh",
+          "yob": 2004,
+          "noc": "USA"
+        },
+        {
+          "rank": 47,
+          "id": "162549",
+          "name": "Reese Vannerson",
+          "yob": 2005,
+          "noc": "USA"
+        },
+        {
+          "rank": 48,
+          "id": "54025",
+          "name": "Jérémy Quindos",
+          "yob": 1991,
+          "noc": "UZB"
+        },
+        {
+          "rank": 49,
+          "id": "103632",
+          "name": "Dylan McCullough",
+          "yob": 2001,
+          "noc": "NZL"
+        },
+        {
+          "rank": 50,
+          "id": "92397",
+          "name": "Brandon Copeland",
+          "yob": 1996,
+          "noc": "AUS"
+        },
+        {
+          "rank": 51,
+          "id": "132948",
+          "name": "Andree Buc",
+          "yob": 2004,
+          "noc": "CHI"
+        },
+        {
+          "rank": 52,
+          "id": "131932",
+          "name": "Keller Norland",
+          "yob": 2003,
+          "noc": "USA"
+        },
+        {
+          "rank": 53,
+          "id": "98547",
+          "name": "Takumi Hojo",
+          "yob": 1996,
+          "noc": "JPN"
+        },
+        {
+          "rank": 54,
+          "id": "125294",
+          "name": "Connor Bentley",
+          "yob": 2001,
+          "noc": "GBR"
+        },
+        {
+          "rank": 55,
+          "id": "107730",
+          "name": "Alessio Crociani",
+          "yob": 2001,
+          "noc": "ITA"
+        },
+        {
+          "rank": 56,
+          "id": "149968",
+          "name": "Benedikt Bettin",
+          "yob": 2001,
+          "noc": "GER"
+        },
+        {
+          "rank": 57,
+          "id": "158977",
+          "name": "Jules Rethoret",
+          "yob": 2003,
+          "noc": "FRA"
+        },
+        {
+          "rank": 58,
+          "id": "165623",
+          "name": "Solomon Okrafo-Smart",
+          "yob": 2004,
+          "noc": "GBR"
+        },
+        {
+          "rank": 59,
+          "id": "98130",
+          "name": "Miguel Tiago Silva",
+          "yob": 1998,
+          "noc": "POR"
+        },
+        {
+          "rank": 60,
+          "id": "144053",
+          "name": "Toby Powers",
+          "yob": 2003,
+          "noc": "AUS"
+        },
+        {
+          "rank": 61,
+          "id": "110784",
+          "name": "Aoba Yasumatsu",
+          "yob": 1997,
+          "noc": "JPN"
+        },
+        {
+          "rank": 62,
+          "id": "41870",
+          "name": "Shachar Sagiv",
+          "yob": 1994,
+          "noc": "ISR"
+        },
+        {
+          "rank": 63,
+          "id": "159183",
+          "name": "Pelayo González Turrez",
+          "yob": 2004,
+          "noc": "ESP"
+        },
+        {
+          "rank": 64,
+          "id": "96667",
+          "name": "Chase McQueen",
+          "yob": 1998,
+          "noc": "USA"
+        },
+        {
+          "rank": 65,
+          "id": "98125",
+          "name": "Louis Vitiello",
+          "yob": 1998,
+          "noc": "FRA"
+        },
+        {
+          "rank": 66,
+          "id": "111852",
+          "name": "Luke Schofield",
+          "yob": 1999,
+          "noc": "AUS"
+        },
+        {
+          "rank": 67,
+          "id": "98098",
+          "name": "Simon Westermann",
+          "yob": 1998,
+          "noc": "SUI"
+        },
+        {
+          "rank": 68,
+          "id": "158469",
+          "name": "Márton Kropkó",
+          "yob": 2005,
+          "noc": "HUN"
+        },
+        {
+          "rank": 69,
+          "id": "49084",
+          "name": "Lukas Pertl",
+          "yob": 1995,
+          "noc": "AUT"
+        },
+        {
+          "rank": 70,
+          "id": "93364",
+          "name": "Arnaud Mengal",
+          "yob": 1997,
+          "noc": "BEL"
+        },
+        {
+          "rank": 71,
+          "id": "190835",
+          "name": "Porter Middaugh",
+          "yob": 2005,
+          "noc": "USA"
+        },
+        {
+          "rank": 72,
+          "id": "158445",
+          "name": "Zalán Hóbor",
+          "yob": 2004,
+          "noc": "HUN"
+        },
+        {
+          "rank": 73,
+          "id": "115699",
+          "name": "Baptiste Passemard",
+          "yob": 2001,
+          "noc": "FRA"
+        },
+        {
+          "rank": 74,
+          "id": "103124",
+          "name": "Harry Leleu",
+          "yob": 1996,
+          "noc": "GBR"
+        },
+        {
+          "rank": 75,
+          "id": "103634",
+          "name": "Saxon Morgan",
+          "yob": 2000,
+          "noc": "NZL"
+        },
+        {
+          "rank": 76,
+          "id": "69143",
+          "name": "Manoel Messias",
+          "yob": 1996,
+          "noc": "BRA"
+        },
+        {
+          "rank": 77,
+          "id": "158978",
+          "name": "Pablo Isotton",
+          "yob": 2004,
+          "noc": "FRA"
+        },
+        {
+          "rank": 78,
+          "id": "103258",
+          "name": "Liam Donnelly",
+          "yob": 1999,
+          "noc": "CAN"
+        },
+        {
+          "rank": 79,
+          "id": "167968",
+          "name": "Hugo Milner",
+          "yob": 1998,
+          "noc": "GBR"
+        },
+        {
+          "rank": 80,
+          "id": "123538",
+          "name": "James Corbett",
+          "yob": 2002,
+          "noc": "IRL"
+        },
+        {
+          "rank": 81,
+          "id": "163852",
+          "name": "Kazushi Jozuka",
+          "yob": 2004,
+          "noc": "JPN"
+        },
+        {
+          "rank": 82,
+          "id": "158362",
+          "name": "Euan De Nigro",
+          "yob": 2004,
+          "noc": "ITA"
+        },
+        {
+          "rank": 83,
+          "id": "80663",
+          "name": "Darr Smith",
+          "yob": 1998,
+          "noc": "USA"
+        },
+        {
+          "rank": 84,
+          "id": "95497",
+          "name": "Oscar Coggins",
+          "yob": 1999,
+          "noc": "HKG"
+        },
+        {
+          "rank": 85,
+          "id": "116270",
+          "name": "Gergely Kiss",
+          "yob": 2001,
+          "noc": "HUN"
+        },
+        {
+          "rank": 86,
+          "id": "149810",
+          "name": "Justus Töpper",
+          "yob": 2002,
+          "noc": "GER"
+        },
+        {
+          "rank": 87,
+          "id": "70410",
+          "name": "Lasse Lührs",
+          "yob": 1996,
+          "noc": "GER"
+        },
+        {
+          "rank": 88,
+          "id": "163850",
+          "name": "Takuto Oshima",
+          "yob": 2005,
+          "noc": "JPN"
+        },
+        {
+          "rank": 89,
+          "id": "144247",
+          "name": "Henry McMecking",
+          "yob": 2003,
+          "noc": "NZL"
+        },
+        {
+          "rank": 90,
+          "id": "165500",
+          "name": "Oscar Wootton",
+          "yob": 2006,
+          "noc": "AUS"
+        },
+        {
+          "rank": 91,
+          "id": "178178",
+          "name": "Blake Bullard",
+          "yob": 2006,
+          "noc": "USA"
+        },
+        {
+          "rank": 92,
+          "id": "127901",
+          "name": "Eric Diener",
+          "yob": 2000,
+          "noc": "GER"
+        },
+        {
+          "rank": 93,
+          "id": "135074",
+          "name": "David Lang",
+          "yob": 2005,
+          "noc": "LUX"
+        },
+        {
+          "rank": 94,
+          "id": "74423",
+          "name": "Jack Willis",
+          "yob": 1997,
+          "noc": "GBR"
+        },
+        {
+          "rank": 95,
+          "id": "113561",
+          "name": "Daryn Konysbayev",
+          "yob": 1999,
+          "noc": "KAZ"
+        },
+        {
+          "rank": 96,
+          "id": "171485",
+          "name": "Jan Scheffold",
+          "yob": 2004,
+          "noc": "GER"
+        },
+        {
+          "rank": 97,
+          "id": "186572",
+          "name": "Julian Birkel",
+          "yob": 2002,
+          "noc": "RSA"
+        },
+        {
+          "rank": 98,
+          "id": "161941",
+          "name": "Jaspar Ortfeld",
+          "yob": 2003,
+          "noc": "GER"
+        },
+        {
+          "rank": 99,
+          "id": "165651",
+          "name": "Tristan Douche",
+          "yob": 2006,
+          "noc": "FRA"
+        },
+        {
+          "rank": 100,
+          "id": "135431",
+          "name": "Till Kramp",
+          "yob": 2002,
+          "noc": "GER"
+        },
+        {
+          "rank": 101,
+          "id": "90031",
+          "name": "Ren Sato",
+          "yob": 1995,
+          "noc": "JPN"
+        },
+        {
+          "rank": 102,
+          "id": "127536",
+          "name": "Sebastian Wernersen",
+          "yob": 2002,
+          "noc": "NOR"
+        },
+        {
+          "rank": 103,
+          "id": "85863",
+          "name": "Badr Siwane",
+          "yob": 1994,
+          "noc": "MAR"
+        },
+        {
+          "rank": 104,
+          "id": "168497",
+          "name": "Milan Lariviere",
+          "yob": 2006,
+          "noc": "FRA"
+        },
+        {
+          "rank": 105,
+          "id": "158485",
+          "name": "Andrés Prieto Villar",
+          "yob": 2003,
+          "noc": "ESP"
+        },
+        {
+          "rank": 106,
+          "id": "104128",
+          "name": "Lachlan Jones",
+          "yob": 2000,
+          "noc": "AUS"
+        },
+        {
+          "rank": 107,
+          "id": "54985",
+          "name": "Tayler Reid",
+          "yob": 1996,
+          "noc": "NZL"
+        },
+        {
+          "rank": 108,
+          "id": "116705",
+          "name": "Peter Luftensteiner",
+          "yob": 1999,
+          "noc": "AUT"
+        },
+        {
+          "rank": 109,
+          "id": "166286",
+          "name": "Logan Campbell",
+          "yob": 2004,
+          "noc": "AUS"
+        },
+        {
+          "rank": 110,
+          "id": "162320",
+          "name": "Vinicius Avi Santana",
+          "yob": 2005,
+          "noc": "BRA"
+        },
+        {
+          "rank": 111,
+          "id": "39560",
+          "name": "Juan Jose Andrade Figueroa",
+          "yob": 1993,
+          "noc": "ECU"
+        },
+        {
+          "rank": 112,
+          "id": "175619",
+          "name": "Arlan Zhanabay",
+          "yob": 2005,
+          "noc": "KAZ"
+        },
+        {
+          "rank": 113,
+          "id": "168498",
+          "name": "Martin Hubner",
+          "yob": 2006,
+          "noc": "FRA"
+        },
+        {
+          "rank": 114,
+          "id": "110028",
+          "name": "Mateo Mendoza Burgos",
+          "yob": 2001,
+          "noc": "CHI"
+        },
+        {
+          "rank": 115,
+          "id": "50700",
+          "name": "Bence Bicsák",
+          "yob": 1995,
+          "noc": "HUN"
+        },
+        {
+          "rank": 116,
+          "id": "176644",
+          "name": "Panagiotis Bitados",
+          "yob": 2003,
+          "noc": "GRE"
+        },
+        {
+          "rank": 117,
+          "id": "83434",
+          "name": "Ben Dijkstra",
+          "yob": 1998,
+          "noc": "NED"
+        },
+        {
+          "rank": 118,
+          "id": "160313",
+          "name": "Kuba Gajda",
+          "yob": 2005,
+          "noc": "POL"
+        },
+        {
+          "rank": 119,
+          "id": "103530",
+          "name": "Aram Michell Peñaflor Moysen",
+          "yob": 1999,
+          "noc": "MEX"
+        },
+        {
+          "rank": 120,
+          "id": "123682",
+          "name": "Maciej Bruzdziak",
+          "yob": 1998,
+          "noc": "POL"
+        },
+        {
+          "rank": 121,
+          "id": "63402",
+          "name": "Ayan Beisenbayev",
+          "yob": 1996,
+          "noc": "KAZ"
+        },
+        {
+          "rank": 122,
+          "id": "104247",
+          "name": "Genta Uchida",
+          "yob": 1997,
+          "noc": "JPN"
+        },
+        {
+          "rank": 123,
+          "id": "39264",
+          "name": "Kenji Nener",
+          "yob": 1993,
+          "noc": "JPN"
+        },
+        {
+          "rank": 124,
+          "id": "112754",
+          "name": "Gabriel Terán Carvajal",
+          "yob": 2001,
+          "noc": "ECU"
+        },
+        {
+          "rank": 125,
+          "id": "98124",
+          "name": "Paul Georgenthum",
+          "yob": 2000,
+          "noc": "FRA"
+        },
+        {
+          "rank": 126,
+          "id": "106589",
+          "name": "Jonas Osterholt",
+          "yob": 2000,
+          "noc": "GER"
+        },
+        {
+          "rank": 127,
+          "id": "103482",
+          "name": "Alejandro Rodriguez Diez",
+          "yob": 2001,
+          "noc": "CUB"
+        },
+        {
+          "rank": 128,
+          "id": "94378",
+          "name": "Gültigin Er",
+          "yob": 1997,
+          "noc": "TUR"
+        },
+        {
+          "rank": 129,
+          "id": "144817",
+          "name": "Lucas Cambresy",
+          "yob": 2002,
+          "noc": "LUX"
+        },
+        {
+          "rank": 130,
+          "id": "160772",
+          "name": "Tom Lerno",
+          "yob": 2003,
+          "noc": "FRA"
+        },
+        {
+          "rank": 131,
+          "id": "125287",
+          "name": "Esteban Basanta Fouz",
+          "yob": 2002,
+          "noc": "ESP"
+        },
+        {
+          "rank": 132,
+          "id": "102728",
+          "name": "Hokuto Obara",
+          "yob": 1998,
+          "noc": "JPN"
+        },
+        {
+          "rank": 133,
+          "id": "175528",
+          "name": "Carter Stuhlmacher",
+          "yob": 2004,
+          "noc": "USA"
+        },
+        {
+          "rank": 134,
+          "id": "111851",
+          "name": "Jayden Schofield",
+          "yob": 1999,
+          "noc": "AUS"
+        },
+        {
+          "rank": 135,
+          "id": "158742",
+          "name": "Yegor Krupyakov",
+          "yob": 2004,
+          "noc": "KAZ"
+        },
+        {
+          "rank": 136,
+          "id": "166574",
+          "name": "Ignacio Flores Arana",
+          "yob": 2006,
+          "noc": "CHI"
+        },
+        {
+          "rank": 137,
+          "id": "103889",
+          "name": "Alvaro Campos Solano",
+          "yob": 2000,
+          "noc": "CRC"
+        },
+        {
+          "rank": 138,
+          "id": "110356",
+          "name": "Junjie Fan",
+          "yob": 2001,
+          "noc": "CHN"
+        },
+        {
+          "rank": 139,
+          "id": "92017",
+          "name": "Satoshi Iwamoto",
+          "yob": 1996,
+          "noc": "JPN"
+        },
+        {
+          "rank": 140,
+          "id": "178019",
+          "name": "Joel Lange",
+          "yob": 2001,
+          "noc": "NZL"
+        },
+        {
+          "rank": 141,
+          "id": "73205",
+          "name": "Grigory Antipov",
+          "yob": 1999,
+          "noc": "RUS"
+        },
+        {
+          "rank": 142,
+          "id": "165174",
+          "name": "Eloy Canales Escribano",
+          "yob": 2004,
+          "noc": "ESP"
+        },
+        {
+          "rank": 143,
+          "id": "97101",
+          "name": "Samuele Angelini",
+          "yob": 1999,
+          "noc": "ITA"
+        },
+        {
+          "rank": 144,
+          "id": "61357",
+          "name": "Valentin Wernz",
+          "yob": 1995,
+          "noc": "GER"
+        },
+        {
+          "rank": 145,
+          "id": "111669",
+          "name": "Zach Leachman",
+          "yob": 2001,
+          "noc": "USA"
+        },
+        {
+          "rank": 146,
+          "id": "55886",
+          "name": "Kauê Willy",
+          "yob": 1996,
+          "noc": "BRA"
+        },
+        {
+          "rank": 147,
+          "id": "144052",
+          "name": "Darcy Williams",
+          "yob": 2003,
+          "noc": "AUS"
+        },
+        {
+          "rank": 148,
+          "id": "125008",
+          "name": "Robin Elg",
+          "yob": 2002,
+          "noc": "HKG"
+        },
+        {
+          "rank": 149,
+          "id": "165612",
+          "name": "Jordan Rieck",
+          "yob": 2003,
+          "noc": "AUS"
+        },
+        {
+          "rank": 150,
+          "id": "135249",
+          "name": "Raf De Dobbelaere",
+          "yob": 2003,
+          "noc": "BEL"
+        },
+        {
+          "rank": 151,
+          "id": "168496",
+          "name": "Adam Fouchal",
+          "yob": 2005,
+          "noc": "FRA"
+        },
+        {
+          "rank": 152,
+          "id": "165438",
+          "name": "Jack Crome",
+          "yob": 2004,
+          "noc": "AUS"
+        },
+        {
+          "rank": 153,
+          "id": "160745",
+          "name": "Carol Popa",
+          "yob": 2006,
+          "noc": "ROU"
+        },
+        {
+          "rank": 154,
+          "id": "124975",
+          "name": "Gergő Dobi",
+          "yob": 2002,
+          "noc": "HUN"
+        },
+        {
+          "rank": 155,
+          "id": "106804",
+          "name": "Mitsuho Mochizuki",
+          "yob": 2000,
+          "noc": "JPN"
+        },
+        {
+          "rank": 156,
+          "id": "79730",
+          "name": "Tyler Smith",
+          "yob": 1998,
+          "noc": "BER"
+        },
+        {
+          "rank": 157,
+          "id": "63564",
+          "name": "Maxime Hueber-Moosbrugger",
+          "yob": 1996,
+          "noc": "FRA"
+        },
+        {
+          "rank": 158,
+          "id": "96111",
+          "name": "Joris Basslé",
+          "yob": 1999,
+          "noc": "BEL"
+        },
+        {
+          "rank": 159,
+          "id": "186454",
+          "name": "Theo Marti",
+          "yob": 2005,
+          "noc": "LUX"
+        },
+        {
+          "rank": 160,
+          "id": "163519",
+          "name": "Jarno Pousada Troitiño",
+          "yob": 2005,
+          "noc": "ESP"
+        }
+      ]
+    },
+    "women": {
+      "updated": "2026-12-23",
+      "rows": [
+        {
+          "rank": 1,
+          "id": "117212",
+          "name": "Beth Potter",
+          "yob": 1991,
+          "noc": "GBR"
+        },
+        {
+          "rank": 2,
+          "id": "79065",
+          "name": "Lisa Tertsch",
+          "yob": 1998,
+          "noc": "GER"
+        },
+        {
+          "rank": 3,
+          "id": "63163",
+          "name": "Cassandre Beaugrand",
+          "yob": 1997,
+          "noc": "FRA"
+        },
+        {
+          "rank": 4,
+          "id": "56557",
+          "name": "Jeanne Lehair",
+          "yob": 1996,
+          "noc": "LUX"
+        },
+        {
+          "rank": 5,
+          "id": "41158",
+          "name": "Leonie Periault",
+          "yob": 1994,
+          "noc": "FRA"
+        },
+        {
+          "rank": 6,
+          "id": "81334",
+          "name": "Taylor Spivey",
+          "yob": 1991,
+          "noc": "USA"
+        },
+        {
+          "rank": 7,
+          "id": "135877",
+          "name": "Tilda Månsson",
+          "yob": 2004,
+          "noc": "SWE"
+        },
+        {
+          "rank": 8,
+          "id": "132753",
+          "name": "Diana Isakova",
+          "yob": 1999,
+          "noc": "RUS"
+        },
+        {
+          "rank": 9,
+          "id": "49545",
+          "name": "Georgia Taylor-Brown",
+          "yob": 1994,
+          "noc": "GBR"
+        },
+        {
+          "rank": 10,
+          "id": "113106",
+          "name": "Jolien Vermeylen",
+          "yob": 1994,
+          "noc": "BEL"
+        },
+        {
+          "rank": 11,
+          "id": "125627",
+          "name": "Tanja Neubert",
+          "yob": 2000,
+          "noc": "GER"
+        },
+        {
+          "rank": 12,
+          "id": "125375",
+          "name": "Emma Lombardi",
+          "yob": 2001,
+          "noc": "FRA"
+        },
+        {
+          "rank": 13,
+          "id": "70413",
+          "name": "Laura Lindemann",
+          "yob": 1996,
+          "noc": "GER"
+        },
+        {
+          "rank": 14,
+          "id": "106581",
+          "name": "Bianca Seregni",
+          "yob": 2000,
+          "noc": "ITA"
+        },
+        {
+          "rank": 15,
+          "id": "122267",
+          "name": "Marta Pintanel Raymundo",
+          "yob": 1999,
+          "noc": "ESP"
+        },
+        {
+          "rank": 16,
+          "id": "40887",
+          "name": "Gwen Jorgensen",
+          "yob": 1986,
+          "noc": "USA"
+        },
+        {
+          "rank": 17,
+          "id": "131701",
+          "name": "Xinyu Lin",
+          "yob": 2002,
+          "noc": "CHN"
+        },
+        {
+          "rank": 18,
+          "id": "106358",
+          "name": "Roksana Slupek",
+          "yob": 1999,
+          "noc": "POL"
+        },
+        {
+          "rank": 19,
+          "id": "135389",
+          "name": "Franka Rust",
+          "yob": 2002,
+          "noc": "GER"
+        },
+        {
+          "rank": 20,
+          "id": "96759",
+          "name": "Valentina Riasova",
+          "yob": 1998,
+          "noc": "RUS"
+        },
+        {
+          "rank": 21,
+          "id": "110346",
+          "name": "Anqi Huang",
+          "yob": 2001,
+          "noc": "CHN"
+        },
+        {
+          "rank": 22,
+          "id": "71161",
+          "name": "Sian Rainsley",
+          "yob": 1997,
+          "noc": "GBR"
+        },
+        {
+          "rank": 23,
+          "id": "127941",
+          "name": "Márta Kropkó",
+          "yob": 2003,
+          "noc": "HUN"
+        },
+        {
+          "rank": 24,
+          "id": "82483",
+          "name": "Sara Guerrero Manso",
+          "yob": 1997,
+          "noc": "ESP"
+        },
+        {
+          "rank": 25,
+          "id": "86051",
+          "name": "Kate Waugh",
+          "yob": 1999,
+          "noc": "GBR"
+        },
+        {
+          "rank": 26,
+          "id": "125061",
+          "name": "Djenyfer Arnold",
+          "yob": 1993,
+          "noc": "BRA"
+        },
+        {
+          "rank": 27,
+          "id": "125021",
+          "name": "Zuzana Michalickova",
+          "yob": 2002,
+          "noc": "SVK"
+        },
+        {
+          "rank": 28,
+          "id": "124901",
+          "name": "Angelica Prestia",
+          "yob": 2002,
+          "noc": "ITA"
+        },
+        {
+          "rank": 29,
+          "id": "79066",
+          "name": "Nina Eim",
+          "yob": 1998,
+          "noc": "GER"
+        },
+        {
+          "rank": 30,
+          "id": "83323",
+          "name": "Maria Carolina Velasquez Soto",
+          "yob": 1997,
+          "noc": "COL"
+        },
+        {
+          "rank": 31,
+          "id": "132848",
+          "name": "Gina Sereno",
+          "yob": 1995,
+          "noc": "USA"
+        },
+        {
+          "rank": 32,
+          "id": "158669",
+          "name": "Manami Hayashi",
+          "yob": 2004,
+          "noc": "JPN"
+        },
+        {
+          "rank": 33,
+          "id": "58449",
+          "name": "Verena Steinhauser",
+          "yob": 1994,
+          "noc": "ITA"
+        },
+        {
+          "rank": 34,
+          "id": "106305",
+          "name": "Beatrice Mallozzi",
+          "yob": 2000,
+          "noc": "ITA"
+        },
+        {
+          "rank": 35,
+          "id": "106848",
+          "name": "Mariana Vargem",
+          "yob": 2001,
+          "noc": "POR"
+        },
+        {
+          "rank": 36,
+          "id": "80643",
+          "name": "Taylor Knibb",
+          "yob": 1998,
+          "noc": "USA"
+        },
+        {
+          "rank": 37,
+          "id": "96506",
+          "name": "Carlotta Missaglia",
+          "yob": 1999,
+          "noc": "ITA"
+        },
+        {
+          "rank": 38,
+          "id": "73429",
+          "name": "Sophie Malowiecki",
+          "yob": 1997,
+          "noc": "AUS"
+        },
+        {
+          "rank": 39,
+          "id": "104333",
+          "name": "Jessica Fullagar",
+          "yob": 2000,
+          "noc": "GBR"
+        },
+        {
+          "rank": 40,
+          "id": "93409",
+          "name": "Desirae Ridenour",
+          "yob": 1999,
+          "noc": "CAN"
+        },
+        {
+          "rank": 41,
+          "id": "64750",
+          "name": "Nicole Van Der Kaay",
+          "yob": 1996,
+          "noc": "NZL"
+        },
+        {
+          "rank": 42,
+          "id": "162101",
+          "name": "Tilly Anema",
+          "yob": 2001,
+          "noc": "GBR"
+        },
+        {
+          "rank": 43,
+          "id": "174983",
+          "name": "Fanni Szalai",
+          "yob": 2008,
+          "noc": "HUN"
+        },
+        {
+          "rank": 44,
+          "id": "106041",
+          "name": "Erika Ackerlund",
+          "yob": 1996,
+          "noc": "USA"
+        },
+        {
+          "rank": 45,
+          "id": "66197",
+          "name": "Alissa Konig",
+          "yob": 1996,
+          "noc": "SUI"
+        },
+        {
+          "rank": 46,
+          "id": "170914",
+          "name": "Ana Carballo Gómez",
+          "yob": 2004,
+          "noc": "ESP"
+        },
+        {
+          "rank": 47,
+          "id": "112738",
+          "name": "Maria Tomé",
+          "yob": 2001,
+          "noc": "POR"
+        },
+        {
+          "rank": 48,
+          "id": "186318",
+          "name": "Danielle Orie",
+          "yob": 1999,
+          "noc": "USA"
+        },
+        {
+          "rank": 49,
+          "id": "80605",
+          "name": "Mathilde Gautier",
+          "yob": 1995,
+          "noc": "FRA"
+        },
+        {
+          "rank": 50,
+          "id": "80813",
+          "name": "Rosa Maria Tapia Vidal",
+          "yob": 1997,
+          "noc": "MEX"
+        },
+        {
+          "rank": 51,
+          "id": "132893",
+          "name": "María Casals Mojica",
+          "yob": 2002,
+          "noc": "ESP"
+        },
+        {
+          "rank": 52,
+          "id": "165635",
+          "name": "Aspen Anderson",
+          "yob": 2006,
+          "noc": "AUS"
+        },
+        {
+          "rank": 53,
+          "id": "137276",
+          "name": "Julia Bröcker",
+          "yob": 2003,
+          "noc": "GER"
+        },
+        {
+          "rank": 54,
+          "id": "189514",
+          "name": "Kelly Wetteland",
+          "yob": 2004,
+          "noc": "USA"
+        },
+        {
+          "rank": 55,
+          "id": "89532",
+          "name": "Kirsten Kasper",
+          "yob": 1991,
+          "noc": "USA"
+        },
+        {
+          "rank": 56,
+          "id": "142820",
+          "name": "Naomi Ruff",
+          "yob": 2004,
+          "noc": "USA"
+        },
+        {
+          "rank": 57,
+          "id": "114954",
+          "name": "Eva Daniels",
+          "yob": 2001,
+          "noc": "LUX"
+        },
+        {
+          "rank": 58,
+          "id": "124609",
+          "name": "Ana Maria Valentina Torres Gomez",
+          "yob": 2001,
+          "noc": "MEX"
+        },
+        {
+          "rank": 59,
+          "id": "64903",
+          "name": "Tjasa Vrtacic",
+          "yob": 2000,
+          "noc": "SLO"
+        },
+        {
+          "rank": 60,
+          "id": "124520",
+          "name": "Heidi Juránková",
+          "yob": 2002,
+          "noc": "CZE"
+        },
+        {
+          "rank": 61,
+          "id": "117135",
+          "name": "Selina Klamt",
+          "yob": 2001,
+          "noc": "GER"
+        },
+        {
+          "rank": 62,
+          "id": "82885",
+          "name": "Therese Feuersinger",
+          "yob": 1998,
+          "noc": "AUT"
+        },
+        {
+          "rank": 63,
+          "id": "115148",
+          "name": "Cathia Schär",
+          "yob": 2001,
+          "noc": "SUI"
+        },
+        {
+          "rank": 64,
+          "id": "139912",
+          "name": "Mako Hiraizumi",
+          "yob": 2003,
+          "noc": "JPN"
+        },
+        {
+          "rank": 65,
+          "id": "81066",
+          "name": "Eva Goodisson",
+          "yob": 1998,
+          "noc": "NZL"
+        },
+        {
+          "rank": 66,
+          "id": "103983",
+          "name": "Shanae Williams",
+          "yob": 1998,
+          "noc": "RSA"
+        },
+        {
+          "rank": 67,
+          "id": "168089",
+          "name": "Rosa Elena Martinez Melchior",
+          "yob": 1995,
+          "noc": "VEN"
+        },
+        {
+          "rank": 68,
+          "id": "131511",
+          "name": "Robin Dreijling",
+          "yob": 2002,
+          "noc": "NED"
+        },
+        {
+          "rank": 69,
+          "id": "158274",
+          "name": "Paola Sacchi",
+          "yob": 2003,
+          "noc": "ITA"
+        },
+        {
+          "rank": 70,
+          "id": "144059",
+          "name": "Tara Sosinski",
+          "yob": 2003,
+          "noc": "AUS"
+        },
+        {
+          "rank": 71,
+          "id": "159697",
+          "name": "Annie Fuller",
+          "yob": 1997,
+          "noc": "USA"
+        },
+        {
+          "rank": 72,
+          "id": "80082",
+          "name": "Erica Hawley",
+          "yob": 1998,
+          "noc": "BER"
+        },
+        {
+          "rank": 73,
+          "id": "123501",
+          "name": "Charlotte Derbyshire",
+          "yob": 2001,
+          "noc": "AUS"
+        },
+        {
+          "rank": 74,
+          "id": "165400",
+          "name": "Sidney Clement",
+          "yob": 2005,
+          "noc": "CAN"
+        },
+        {
+          "rank": 75,
+          "id": "115545",
+          "name": "Asia Mercatelli",
+          "yob": 2000,
+          "noc": "ITA"
+        },
+        {
+          "rank": 76,
+          "id": "137116",
+          "name": "Candice Denizot",
+          "yob": 2002,
+          "noc": "FRA"
+        },
+        {
+          "rank": 77,
+          "id": "123536",
+          "name": "Brea Roderick",
+          "yob": 2002,
+          "noc": "NZL"
+        },
+        {
+          "rank": 78,
+          "id": "7525",
+          "name": "Elizabeth Bravo",
+          "yob": 1987,
+          "noc": "ECU"
+        },
+        {
+          "rank": 79,
+          "id": "96687",
+          "name": "Lea Coninx",
+          "yob": 1998,
+          "noc": "FRA"
+        },
+        {
+          "rank": 80,
+          "id": "175021",
+          "name": "Martina Ayu Pratiwi",
+          "yob": 2004,
+          "noc": "INA"
+        },
+        {
+          "rank": 81,
+          "id": "135626",
+          "name": "Marcela Alvarez Solis",
+          "yob": 2003,
+          "noc": "MEX"
+        },
+        {
+          "rank": 82,
+          "id": "161245",
+          "name": "Carina Reicht",
+          "yob": 2001,
+          "noc": "AUT"
+        },
+        {
+          "rank": 83,
+          "id": "166282",
+          "name": "Diana Dunajska",
+          "yob": 2006,
+          "noc": "SVK"
+        },
+        {
+          "rank": 84,
+          "id": "148530",
+          "name": "Margareta Vrablova",
+          "yob": 2005,
+          "noc": "SVK"
+        },
+        {
+          "rank": 85,
+          "id": "168492",
+          "name": "Léa Houart",
+          "yob": 2006,
+          "noc": "FRA"
+        },
+        {
+          "rank": 86,
+          "id": "79637",
+          "name": "Noelia Juan",
+          "yob": 1996,
+          "noc": "ESP"
+        },
+        {
+          "rank": 87,
+          "id": "170078",
+          "name": "Eve Whitaker",
+          "yob": 2005,
+          "noc": "GBR"
+        },
+        {
+          "rank": 88,
+          "id": "83263",
+          "name": "Olivia Mathias",
+          "yob": 1998,
+          "noc": "GBR"
+        },
+        {
+          "rank": 89,
+          "id": "112651",
+          "name": "Giovanna Lacerda",
+          "yob": 2002,
+          "noc": "BRA"
+        },
+        {
+          "rank": 90,
+          "id": "119359",
+          "name": "Katie Rodda",
+          "yob": 2001,
+          "noc": "GBR"
+        },
+        {
+          "rank": 91,
+          "id": "92305",
+          "name": "Ainsley Thorpe",
+          "yob": 1998,
+          "noc": "NZL"
+        },
+        {
+          "rank": 92,
+          "id": "52323",
+          "name": "Sinem Francisca Tous Servera",
+          "yob": 1992,
+          "noc": "TUR"
+        },
+        {
+          "rank": 93,
+          "id": "115147",
+          "name": "Nora Gmür",
+          "yob": 2001,
+          "noc": "SUI"
+        },
+        {
+          "rank": 94,
+          "id": "115034",
+          "name": "Sarika Nakayama",
+          "yob": 2000,
+          "noc": "JPN"
+        },
+        {
+          "rank": 95,
+          "id": "84143",
+          "name": "Alina Khakimova",
+          "yob": 1997,
+          "noc": "UZB"
+        },
+        {
+          "rank": 96,
+          "id": "95441",
+          "name": "Miyu Sakai",
+          "yob": 1999,
+          "noc": "JPN"
+        },
+        {
+          "rank": 97,
+          "id": "189862",
+          "name": "Kanae Takenaka",
+          "yob": 2001,
+          "noc": "JPN"
+        },
+        {
+          "rank": 98,
+          "id": "198507",
+          "name": "Iana Chenskaia",
+          "yob": 2006,
+          "noc": "RUS"
+        },
+        {
+          "rank": 99,
+          "id": "186200",
+          "name": "Joy Gill",
+          "yob": 2003,
+          "noc": "USA"
+        },
+        {
+          "rank": 100,
+          "id": "136171",
+          "name": "Bethany Cook",
+          "yob": 2004,
+          "noc": "GBR"
+        },
+        {
+          "rank": 101,
+          "id": "81882",
+          "name": "Vittoria Lopes",
+          "yob": 1996,
+          "noc": "BRA"
+        },
+        {
+          "rank": 102,
+          "id": "141319",
+          "name": "Dominga Elena Jacome Espinoza",
+          "yob": 2005,
+          "noc": "CHI"
+        },
+        {
+          "rank": 103,
+          "id": "123462",
+          "name": "Barbara De Koning",
+          "yob": 2002,
+          "noc": "NED"
+        },
+        {
+          "rank": 104,
+          "id": "158795",
+          "name": "Ilona Hadhoum",
+          "yob": 2004,
+          "noc": "FRA"
+        },
+        {
+          "rank": 105,
+          "id": "163834",
+          "name": "Himeka Sato",
+          "yob": 2001,
+          "noc": "JPN"
+        },
+        {
+          "rank": 106,
+          "id": "136533",
+          "name": "Gayeon Park",
+          "yob": 2003,
+          "noc": "KOR"
+        },
+        {
+          "rank": 107,
+          "id": "133284",
+          "name": "Aviv Levi",
+          "yob": 2003,
+          "noc": "ISR"
+        },
+        {
+          "rank": 108,
+          "id": "84871",
+          "name": "Anabel Knoll",
+          "yob": 1996,
+          "noc": "GER"
+        },
+        {
+          "rank": 109,
+          "id": "165027",
+          "name": "Ayame Hayashi",
+          "yob": 2006,
+          "noc": "JPN"
+        },
+        {
+          "rank": 110,
+          "id": "103832",
+          "name": "Ellie Hoitink",
+          "yob": 2000,
+          "noc": "AUS"
+        },
+        {
+          "rank": 111,
+          "id": "169874",
+          "name": "Sophie Gießmann",
+          "yob": 2003,
+          "noc": "GER"
+        },
+        {
+          "rank": 112,
+          "id": "160569",
+          "name": "Liis Kapten",
+          "yob": 2006,
+          "noc": "EST"
+        },
+        {
+          "rank": 113,
+          "id": "166741",
+          "name": "María López Faraudo",
+          "yob": 2005,
+          "noc": "MEX"
+        },
+        {
+          "rank": 114,
+          "id": "95456",
+          "name": "Hye Rim Jeong",
+          "yob": 1999,
+          "noc": "KOR"
+        },
+        {
+          "rank": 115,
+          "id": "192975",
+          "name": "Rachel Werking",
+          "yob": 1998,
+          "noc": "USA"
+        },
+        {
+          "rank": 116,
+          "id": "165599",
+          "name": "Raven Alcoseba",
+          "yob": 2002,
+          "noc": "PHI"
+        },
+        {
+          "rank": 117,
+          "id": "143310",
+          "name": "Alejandra Seguí Soria",
+          "yob": 2004,
+          "noc": "ESP"
+        },
+        {
+          "rank": 118,
+          "id": "180958",
+          "name": "Anouk Danna",
+          "yob": 2008,
+          "noc": "SUI"
+        },
+        {
+          "rank": 119,
+          "id": "135711",
+          "name": "Appoline Foltz",
+          "yob": 2003,
+          "noc": "FRA"
+        },
+        {
+          "rank": 120,
+          "id": "163053",
+          "name": "Ambre Grasset",
+          "yob": 2006,
+          "noc": "FRA"
+        },
+        {
+          "rank": 121,
+          "id": "150487",
+          "name": "Josephine Seerig",
+          "yob": 2003,
+          "noc": "GER"
+        },
+        {
+          "rank": 122,
+          "id": "127356",
+          "name": "Annabel Morton",
+          "yob": 2000,
+          "noc": "GBR"
+        },
+        {
+          "rank": 123,
+          "id": "163065",
+          "name": "María Teresa Jiménez-Orta Guerrero",
+          "yob": 2003,
+          "noc": "ESP"
+        },
+        {
+          "rank": 124,
+          "id": "28114",
+          "name": "Yan Yin Hilda Choi",
+          "yob": 1994,
+          "noc": "HKG"
+        },
+        {
+          "rank": 125,
+          "id": "104179",
+          "name": "Bailee Brown",
+          "yob": 2000,
+          "noc": "HKG"
+        },
+        {
+          "rank": 126,
+          "id": "6150",
+          "name": "Barbara Riveros",
+          "yob": 1987,
+          "noc": "CHI"
+        },
+        {
+          "rank": 127,
+          "id": "195687",
+          "name": "Faith Duncan-Tobin",
+          "yob": 2003,
+          "noc": "USA"
+        },
+        {
+          "rank": 128,
+          "id": "176716",
+          "name": "Michelle Magnani",
+          "yob": 1998,
+          "noc": "USA"
+        },
+        {
+          "rank": 129,
+          "id": "166882",
+          "name": "Manon Laporte",
+          "yob": 2005,
+          "noc": "FRA"
+        },
+        {
+          "rank": 130,
+          "id": "123626",
+          "name": "Richelle Hill",
+          "yob": 2002,
+          "noc": "AUS"
+        },
+        {
+          "rank": 131,
+          "id": "190635",
+          "name": "Eleanor Beveridge",
+          "yob": 2000,
+          "noc": "USA"
+        },
+        {
+          "rank": 132,
+          "id": "50760",
+          "name": "Sophie Evans",
+          "yob": 1995,
+          "noc": "GBR"
+        },
+        {
+          "rank": 133,
+          "id": "121420",
+          "name": "Marina Muñoz Hernando",
+          "yob": 1999,
+          "noc": "ESP"
+        },
+        {
+          "rank": 134,
+          "id": "83371",
+          "name": "Hanna Maksimava",
+          "yob": 1993,
+          "noc": "BLR"
+        },
+        {
+          "rank": 135,
+          "id": "69077",
+          "name": "Cecilia Santamaria Surroca",
+          "yob": 1997,
+          "noc": "ESP"
+        },
+        {
+          "rank": 136,
+          "id": "166118",
+          "name": "Amara Rae",
+          "yob": 1997,
+          "noc": "NZL"
+        },
+        {
+          "rank": 137,
+          "id": "170577",
+          "name": "Catalina Torres Espinoza",
+          "yob": 1998,
+          "noc": "CRC"
+        },
+        {
+          "rank": 138,
+          "id": "159181",
+          "name": "Clara Carlquist",
+          "yob": 2003,
+          "noc": "DEN"
+        },
+        {
+          "rank": 139,
+          "id": "89986",
+          "name": "Genesis Carolina Ruiz Volcan",
+          "yob": 1993,
+          "noc": "VEN"
+        },
+        {
+          "rank": 140,
+          "id": "185074",
+          "name": "Lilly-Marie Overberg",
+          "yob": 2005,
+          "noc": "GER"
+        },
+        {
+          "rank": 141,
+          "id": "86333",
+          "name": "Yuki Sugihara",
+          "yob": 1998,
+          "noc": "JPN"
+        },
+        {
+          "rank": 142,
+          "id": "132194",
+          "name": "Cade Wright",
+          "yob": 2003,
+          "noc": "HKG"
+        },
+        {
+          "rank": 143,
+          "id": "137273",
+          "name": "Jule Behrens",
+          "yob": 2003,
+          "noc": "GER"
+        },
+        {
+          "rank": 144,
+          "id": "23545",
+          "name": "Alessia Orla",
+          "yob": 1992,
+          "noc": "ROU"
+        },
+        {
+          "rank": 145,
+          "id": "71763",
+          "name": "Hannah Newman",
+          "yob": 2000,
+          "noc": "RSA"
+        },
+        {
+          "rank": 146,
+          "id": "70988",
+          "name": "Margot Garabedian",
+          "yob": 1996,
+          "noc": "CAM"
+        },
+        {
+          "rank": 147,
+          "id": "116271",
+          "name": "Karolina Helga Horváth",
+          "yob": 2002,
+          "noc": "HUN"
+        },
+        {
+          "rank": 148,
+          "id": "181546",
+          "name": "Carlotta Bülck",
+          "yob": 2007,
+          "noc": "GER"
+        },
+        {
+          "rank": 149,
+          "id": "112658",
+          "name": "Daniela Moya Chamorro",
+          "yob": 2002,
+          "noc": "CHI"
+        },
+        {
+          "rank": 150,
+          "id": "71740",
+          "name": "Ilaria Zane",
+          "yob": 1992,
+          "noc": "ITA"
+        },
+        {
+          "rank": 151,
+          "id": "111867",
+          "name": "Matilda Offord",
+          "yob": 1999,
+          "noc": "AUS"
+        },
+        {
+          "rank": 152,
+          "id": "170870",
+          "name": "Yifan Yang",
+          "yob": 2000,
+          "noc": "CHN"
+        },
+        {
+          "rank": 153,
+          "id": "125318",
+          "name": "Natalia Castro Santos",
+          "yob": 2002,
+          "noc": "ESP"
+        },
+        {
+          "rank": 154,
+          "id": "106503",
+          "name": "Annika Koch",
+          "yob": 1999,
+          "noc": "GER"
+        },
+        {
+          "rank": 155,
+          "id": "116273",
+          "name": "Dominika Peszleg",
+          "yob": 2002,
+          "noc": "HUN"
+        },
+        {
+          "rank": 156,
+          "id": "165427",
+          "name": "Zoe Clarke",
+          "yob": 2002,
+          "noc": "AUS"
+        },
+        {
+          "rank": 157,
+          "id": "168605",
+          "name": "Isabella Hayes",
+          "yob": 2004,
+          "noc": "GBR"
+        },
+        {
+          "rank": 158,
+          "id": "80309",
+          "name": "Kira Hedgeland",
+          "yob": 1998,
+          "noc": "AUS"
+        },
+        {
+          "rank": 159,
+          "id": "25176",
+          "name": "Cecilia Perez",
+          "yob": 1991,
+          "noc": "MEX"
+        },
+        {
+          "rank": 160,
+          "id": "140307",
+          "name": "Katrien Maes",
+          "yob": 1993,
+          "noc": "BEL"
+        }
+      ]
+    }
+  },
+  "games": {
+    "men": {
+      "rows": [
+        {
+          "rank": 1,
+          "id": "98547",
+          "noc": "JPN",
+          "name": "Takumi Hojo"
+        },
+        {
+          "rank": 2,
+          "id": "136365",
+          "noc": "CHN",
+          "name": "Xirui Zhang"
+        },
+        {
+          "rank": 3,
+          "id": "175619",
+          "noc": "KAZ",
+          "name": "Arlan Zhanabay"
+        },
+        {
+          "rank": 4,
+          "id": "54025",
+          "noc": "UZB",
+          "name": "Jérémy Quindos"
+        },
+        {
+          "rank": 5,
+          "id": "110356",
+          "noc": "CHN",
+          "name": "Junjie Fan"
+        },
+        {
+          "rank": 6,
+          "id": "125008",
+          "noc": "HKG",
+          "name": "Robin Elg"
+        },
+        {
+          "rank": 7,
+          "id": "95497",
+          "noc": "HKG",
+          "name": "Oscar Coggins"
+        },
+        {
+          "rank": 8,
+          "id": "110784",
+          "noc": "JPN",
+          "name": "Aoba Yasumatsu"
+        },
+        {
+          "rank": 9,
+          "id": "63402",
+          "noc": "KAZ",
+          "name": "Ayan Beisenbayev"
+        },
+        {
+          "rank": 10,
+          "id": "135110",
+          "noc": "PHI",
+          "name": "Fernando José Casares Tan"
+        },
+        {
+          "rank": 11,
+          "id": "172097",
+          "noc": "INA",
+          "name": "Rashif Amila Yaqin"
+        },
+        {
+          "rank": 12,
+          "id": "118191",
+          "noc": "KOR",
+          "name": "Sangmin Park"
+        },
+        {
+          "rank": 13,
+          "id": "184062",
+          "noc": "SGP",
+          "name": "Yi Jun Tey"
+        },
+        {
+          "rank": 14,
+          "id": "161443",
+          "noc": "LBN",
+          "name": "Adoh Doherty"
+        },
+        {
+          "rank": 15,
+          "id": "136600",
+          "noc": "KOR",
+          "name": "Taegi Kim"
+        },
+        {
+          "rank": 16,
+          "id": "183931",
+          "noc": "INA",
+          "name": "Muhammad Noval Ashidiq"
+        },
+        {
+          "rank": 17,
+          "id": "113035",
+          "noc": "SGP",
+          "name": "Li Rong, Luke Chua"
+        },
+        {
+          "rank": 18,
+          "id": "116791",
+          "noc": "PHI",
+          "name": "Iñaki Lorbes"
+        },
+        {
+          "rank": 19,
+          "id": "103900",
+          "noc": "BRN",
+          "name": "Omar Abdulla Hamza Ali"
+        },
+        {
+          "rank": 20,
+          "id": "106994",
+          "noc": "UZB",
+          "name": "Aleksandr Kurishov"
+        },
+        {
+          "rank": 21,
+          "id": "183405",
+          "noc": "IRI",
+          "name": "Farid Hadipour"
+        },
+        {
+          "rank": 22,
+          "id": "132936",
+          "noc": "PLE",
+          "name": "Abdelrahman Tantish"
+        },
+        {
+          "rank": 23,
+          "id": "104715",
+          "noc": "THA",
+          "name": "Kritsanaphon Phonphai"
+        },
+        {
+          "rank": 24,
+          "id": "136679",
+          "noc": "MAC",
+          "name": "Cheok Hei Lao"
+        },
+        {
+          "rank": 25,
+          "id": "186188",
+          "noc": "MAC",
+          "name": "Chon Ip Chan"
+        },
+        {
+          "rank": 26,
+          "id": "160686",
+          "noc": "UAE",
+          "name": "Yousuf Alhanaee"
+        },
+        {
+          "rank": 27,
+          "id": "160640",
+          "noc": "KGZ",
+          "name": "Temirlan Abdrakhimov"
+        },
+        {
+          "rank": 28,
+          "id": "184090",
+          "noc": "THA",
+          "name": "Pattarapoom Onsuwan"
+        },
+        {
+          "rank": 29,
+          "id": "198063",
+          "noc": "KGZ",
+          "name": "Salamatov Adamkhan"
+        }
+      ],
+      "url": "https://triathlon.org/events/20th-asian-games-and-aichi-nagoya-2026/results?program=677343"
+    },
+    "women": {
+      "rows": [
+        {
+          "rank": 1,
+          "id": "131701",
+          "noc": "CHN",
+          "name": "Xinyu Lin"
+        },
+        {
+          "rank": 2,
+          "id": "110346",
+          "noc": "CHN",
+          "name": "Anqi Huang"
+        },
+        {
+          "rank": 3,
+          "id": "158669",
+          "noc": "JPN",
+          "name": "Manami Hayashi"
+        },
+        {
+          "rank": 4,
+          "id": "175021",
+          "noc": "INA",
+          "name": "Martina Ayu Pratiwi"
+        },
+        {
+          "rank": 5,
+          "id": "139912",
+          "noc": "JPN",
+          "name": "Mako Hiraizumi"
+        },
+        {
+          "rank": 6,
+          "id": "95456",
+          "noc": "KOR",
+          "name": "Hye Rim Jeong"
+        },
+        {
+          "rank": 7,
+          "id": "70988",
+          "noc": "CAM",
+          "name": "Margot Garabedian"
+        },
+        {
+          "rank": 8,
+          "id": "104179",
+          "noc": "HKG",
+          "name": "Bailee Brown"
+        },
+        {
+          "rank": 9,
+          "id": "165599",
+          "noc": "PHI",
+          "name": "Raven Alcoseba"
+        },
+        {
+          "rank": 10,
+          "id": "132195",
+          "noc": "HKG",
+          "name": "Tallulah Wright"
+        },
+        {
+          "rank": 11,
+          "id": "124748",
+          "noc": "KOR",
+          "name": "Hye Rang Kim"
+        },
+        {
+          "rank": 12,
+          "id": "84143",
+          "noc": "UZB",
+          "name": "Alina Khakimova"
+        },
+        {
+          "rank": 13,
+          "id": "7915",
+          "noc": "MAC",
+          "name": "Long Hoi"
+        },
+        {
+          "rank": 14,
+          "id": "186871",
+          "noc": "INA",
+          "name": "Kayla Nadia Shafa"
+        },
+        {
+          "rank": 15,
+          "id": "171429",
+          "noc": "SGP",
+          "name": "Yen Ling Kathlyn Yeo"
+        },
+        {
+          "rank": 16,
+          "id": "155470",
+          "noc": "JOR",
+          "name": "Lydia Musleh"
+        },
+        {
+          "rank": 17,
+          "id": "161289",
+          "noc": "KAZ",
+          "name": "Diana Yerzhanova"
+        },
+        {
+          "rank": 18,
+          "id": "118919",
+          "noc": "SGP",
+          "name": "Herlene Natasha Yu"
+        },
+        {
+          "rank": 19,
+          "id": "144077",
+          "noc": "MAC",
+          "name": "Wan U Cheng"
+        },
+        {
+          "rank": 20,
+          "id": "10618",
+          "noc": "PHI",
+          "name": "Marion Kim Mangrobang"
+        },
+        {
+          "rank": 21,
+          "id": "202145",
+          "noc": "THA",
+          "name": "Suchaya Leenakul"
+        },
+        {
+          "rank": 22,
+          "id": "172725",
+          "noc": "KGZ",
+          "name": "Angelina Blindul"
+        },
+        {
+          "rank": 23,
+          "id": "188591",
+          "noc": "THA",
+          "name": "Pichayanat Kittivorakij"
+        }
+      ],
+      "url": "https://triathlon.org/events/20th-asian-games-and-aichi-nagoya-2026/results?program=677344"
+    }
   }
 }

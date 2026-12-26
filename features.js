@@ -19,14 +19,28 @@ for(const [y,series] of [['2026',DATA.series],['2027',DATA.next]])for(const [id,
   notices.unshift(y+' · '+s.meta.short+' · '+(g==='men'?'Hombres':'Mujeres')+' · '+shortDate(s.meta.updated)+moves.map(a=>' · '+a.name+' #'+a.position).join(''));
  }
 }
+for(const [key,cut] of Object.entries(DATA.starts)){
+ const [race,g]=key.split(':'),k='start:'+key;
+ const r=Object.values(DATA.next).flatMap(s=>s.races).find(a=>a.id===race);
+ const value=cut.document||cut.rows.map(a=>a.id+':'+a.bib).sort().join(',');
+ snapshot[k]=value;
+ if(r&&value&&Object.keys(previous).length&&previous[k]!==value&&r.date.slice(0,10)>=new Date().toISOString().slice(0,10)){
+  const msg='Inscritos · '+r.name+' · '+(cut.document?'Documento PRO':(g==='men'?'Hombres':'Mujeres')+' · '+cut.rows.length)+' · '+shortDate(cut.date);
+  if(!notices.includes(msg))notices.unshift(msg);
+ }
+}
 put('snapshot',snapshot);notices.splice(30);put('alerts',notices);
 function delta(a){
  const n=move(year.value,S(),state.gender,a);
  return n==null?'':'<small class="movement" title="Desde el último corte guardado">'+(n>0?'▲ '+n:n<0?'▼ '+(-n):'＝')+'</small>';
 }
 function star(a){return '<button class="star" aria-label="Favorito: '+attr(a.name)+'" aria-pressed="'+favorites.has(identity(a))+'" data-star="'+athletes().indexOf(a)+'">'+(favorites.has(identity(a))?'★':'☆')+'</button>'}
+E('modal').addEventListener('click',e=>{
+ const box=e.currentTarget.getBoundingClientRect();
+ if(e.target===e.currentTarget&&(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom))e.currentTarget.close();
+});
 function openPanel(title,body){
- E('detail').innerHTML='<h2>'+esc(title)+'</h2>'+body;
+ E('detail').innerHTML='<h2 id="modalHeading">'+esc(title)+'</h2>'+body;
  if(!E('modal').open)E('modal').showModal();
  E('modal').scrollTop=0;
 }
@@ -95,8 +109,8 @@ E('stars').onclick=()=>{
  }).join(''));
 };
 E('alerts').onclick=()=>{
- openPanel('Avisos','<p>Al volver a abrir TriRank con conexión, se comparan las clasificaciones con tu última visita. ▲ y ▼ indican puestos ganados y perdidos desde el corte anterior guardado en TriRank. No se envían avisos en segundo plano.</p>'+(notices.length?notices.map(n=>'<p>'+esc(n)+'</p>').join(''):'<p>No hay cambios nuevos.</p>')+'<button id="clearAlerts">Marcar como leídos</button> <button id="reload">Recargar web</button>');
- E('clearAlerts').onclick=()=>{notices.length=0;put('alerts',[]);decorate();E('modal').close()};
+ openPanel('Avisos','<p>Al volver a abrir TriRank con conexión, se comparan las clasificaciones y listas de salida con tu última visita. ▲ y ▼ indican puestos ganados y perdidos desde el corte anterior guardado en TriRank. No se envían avisos en segundo plano.</p>'+(notices.length?notices.map(n=>'<p>'+esc(n)+'</p>').join(''):'<p>No hay cambios nuevos.</p>')+'<button id="clearAlerts">Marcar como leídos</button> <button id="reload">Recargar web</button>');
+ E('clearAlerts').onclick=()=>{notices.length=0;put('alerts',[]);E('alerts').textContent='Avisos';E('modal').close()};
  E('reload').onclick=()=>location.reload();
 };
 els.body.onclick=e=>{

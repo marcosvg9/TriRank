@@ -1,0 +1,146 @@
+{
+  "olympic-lan:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-lanzarote-cup/start-lists",
+    "program": 680489,
+    "rows": []
+  },
+  "olympic-lan:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-lanzarote-cup/start-lists",
+    "program": 680490,
+    "rows": []
+  },
+  "olympic-san:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-sanya-cup/start-lists",
+    "program": 680539,
+    "rows": []
+  },
+  "olympic-san:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-sanya-cup/start-lists",
+    "program": 680540,
+    "rows": []
+  },
+  "wtcs-abu:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-abu-dhabi-world-championship/start-lists",
+    "program": 680496,
+    "rows": []
+  },
+  "wtcs-abu:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-abu-dhabi-world-championship/start-lists",
+    "program": 680497,
+    "rows": []
+  },
+  "olympic-tar:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-tarragona-cup/start-lists",
+    "program": 680502,
+    "rows": []
+  },
+  "olympic-tar:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-tarragona-cup/start-lists",
+    "program": 680503,
+    "rows": []
+  },
+  "wtcs-sam:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-samarkand-world-championship/start-lists",
+    "program": 680763,
+    "rows": []
+  },
+  "wtcs-sam:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-samarkand-world-championship/start-lists",
+    "program": 680764,
+    "rows": []
+  },
+  "olympic-mel:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-melilla-cup/start-lists",
+    "program": 680514,
+    "rows": []
+  },
+  "olympic-mel:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-melilla-cup/start-lists",
+    "program": 680515,
+    "rows": []
+  },
+  "olympic-bei:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-beijing-cup/start-lists",
+    "program": 680519,
+    "rows": []
+  },
+  "olympic-bei:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-beijing-cup/start-lists",
+    "program": 680520,
+    "rows": []
+  },
+  "wtcs-yok:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-yokohama-world-championship/start-lists",
+    "program": 681003,
+    "rows": []
+  },
+  "wtcs-yok:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-yokohama-world-championship/start-lists",
+    "program": 681004,
+    "rows": []
+  },
+  "wtcs-rom:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-rome-world-championship/start-lists",
+    "program": 681221,
+    "rows": []
+  },
+  "wtcs-rom:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-rome-world-championship/start-lists",
+    "program": 681222,
+    "rows": []
+  },
+  "olympic-hua:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-huatulco-cup/start-lists",
+    "program": 681401,
+    "rows": []
+  },
+  "olympic-hua:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-huatulco-cup/start-lists",
+    "program": 681402,
+    "rows": []
+  },
+  "wtcs-qui:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-quiberon-world-championship/start-lists",
+    "program": 681488,
+    "rows": []
+  },
+  "wtcs-qui:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t50-quiberon-world-championship/start-lists",
+    "program": 681489,
+    "rows": []
+  },
+  "t100-gco:men": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t100-gold-coast-world-championship/start-lists",
+    "program": 681608,
+    "rows": []
+  },
+  "t100-sin:women": {
+    "date": "2026-12-26",
+    "url": "https://triathlon.org/events/2027-t100-singapore-world-championship/start-lists",
+    "program": 681610,
+    "rows": []
+  }
+}

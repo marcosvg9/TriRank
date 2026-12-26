@@ -29,12 +29,12 @@ add('wtcs','final','09-11/12 GER HAM B - Hamburgo');
 add('wtcs','closing','11-26/27 QAT DOH B - Doha');
 calendar.olympic=calendar.wtcs.map(r=>({...r,winnerPoints:r.type==='final'?1250:1000}));
 add('olympic','worldcup',`
-03-06/07 ESP LAN B - Lanzarote
+03-06 ESP LAN B - Lanzarote
 03-20/21 CHN SAN B - Sanya
 04-03/04 UAE DUB F - Dubái
-04-10/11 ESP TAR B - Tarragona
+04-10 ESP TAR B - Tarragona
 04-10/11 BRN MAN B - Manama
-05-01/02 ESP MEL B - Melilla
+05-02 ESP MEL B - Melilla
 05-08/09 CHN BEI B - Pekín
 06-12/13 MEX HUA B - Huatulco
 07-03/04 HUN TIS B - Tiszaújváros

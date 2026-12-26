@@ -42,7 +42,7 @@ function fixture({s,r,y}){
 function listCard(y,s,g,a,extra=''){
  return '<div class="athRow"><b>'+a.position+'</b>'+person(y,s,g,a)+'<strong>'+esc(extra||pts(a.total))+'</strong></div>';
 }
-const menu=[['inicio','Inicio','M3 11 12 3l9 8v10h-6v-7H9v7H3Z'],['ranking','Clasificación','M4 20v-9h4v9M10 20V4h4v16M16 20v-6h4v6'],['calendario','Calendario','M3 6h18v15H3ZM7 3v5m10-5v5M3 11h18'],['comparar','Comparar','M3 8h17l-5-5m6 13H4l5 5'],['la28','LA28','M5 3h14v6a7 7 0 0 1-14 0ZM12 16v5m-5 0h10M5 6H2q0 7 5 7m12-7h3q0 7-5 7']];
+const menu=[['inicio','Inicio','M3 11 12 3l9 8v10h-6v-7H9v7H3Z'],['ranking','Clasificación','M4 20v-9h4v9M10 20V4h4v16M16 20v-6h4v6'],['calendario','Calendario','M3 6h18v15H3ZM7 3v5m10-5v5M3 11h18'],['espana','España','M5 21V4C10 1 14 7 20 4V15C14 18 10 12 5 15'],['comparar','Comparar','M3 8h17l-5-5m6 13H4l5 5'],['la28','LA28','M5 3h14v6a7 7 0 0 1-14 0ZM12 16v5m-5 0h10M5 6H2q0 7 5 7m12-7h3q0 7-5 7']];
 const icon=path=>'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+path+'"/></svg>';
 document.querySelector('.hero-inner').append(nav);
 const actions=document.createElement('div');actions.className='headerActions';
@@ -53,7 +53,7 @@ function theme(dark){
 }
 theme(get('dark',false));
 E('theme').onclick=()=>{const v=!document.documentElement.classList.contains('dark');theme(v);put('dark',v)};
-year.onchange=()=>{put('year',year.value);location.hash='#'+year.value+'/'+(currentPage==='ranking'?'ranking/'+state.series+'/'+state.gender:['inicio','calendario','la28','comparar'].includes(currentPage)?currentPage:'inicio')};
+year.onchange=()=>{put('year',year.value);location.hash='#'+year.value+'/'+(currentPage==='ranking'?'ranking/'+state.series+'/'+state.gender:['inicio','calendario','la28','comparar','espana'].includes(currentPage)?currentPage:'inicio')};
 E('calendar').onclick=()=>location.hash='#'+year.value+'/calendario';
 els.head.onclick=e=>{const b=e.target.closest('[data-race]');if(b)location.hash=raceLink(year.value,S(),races().find(r=>r.id===b.dataset.race),state.gender)};
 els.series.forEach(b=>b.onclick=()=>location.hash=tableLink(year.value,season()[b.dataset.series],state.gender));
@@ -70,11 +70,12 @@ function route(){
  const ranking=p==='ranking';
  E('rankings').hidden=!ranking;hub.hidden=ranking;hub.innerHTML='';
  document.body.classList.toggle('inRanking',ranking);
- nav.innerHTML=menu.map(([key,name,path])=>link('#'+yr+'/'+key,icon(path)+name,currentPage===key?'on':'')).join('');
+ nav.innerHTML=menu.map(([key,name,path])=>link('#'+yr+'/'+key,icon(path)+(key==='ranking'?'<span class="longNav">Clasificación</span><span class="shortNav">Ranking</span>':name),currentPage===key?'on':'')).join('');
  E('alerts').textContent='Avisos'+(notices.length?' ('+notices.length+')':'');
  document.title='TriRank · '+(menu.find(x=>x[0]===p)?.[1]||'Triatlón')+' '+yr;
  if(ranking){refresh(true);els.shell.scrollLeft=els.shell.scrollTop=0}
  else if(p==='calendario')calendarPage(yr);
+ else if(p==='espana')spainPage(yr);
  else if(p==='carrera'&&races().some(r=>r.id===token))racePage(yr,S(),state.gender,races().find(r=>r.id===token));
  else if(p==='atleta'&&athletes().some(a=>uid(a)===token))profile(yr,S(),state.gender,athletes().find(a=>uid(a)===token));
  else if(p==='comparar')compare(yr,id,g,token);
@@ -117,6 +118,32 @@ function home(y){
  '<div>'+section('Mis favoritos',saved||muted('Marca la estrella junto a un triatleta en la clasificación para seguirlo aquí.'))+section('Cambios de posición',changes||muted('Se mostrarán cuando haya dos cortes oficiales distintos de una clasificación.'))+'</div></div>';
 }
 const choose=(id,title,opts,value)=>'<label>'+esc(title)+'<select id="'+id+'">'+opts.map(([k,t])=>'<option value="'+attr(k)+'" '+(k===value?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>';
+function spainPage(y){
+ const tags={N:'Nacionales FETRI',L:'Ligas de clubes',D:'Media y larga',P:'Circuitos populares',I:'Internacionales'};
+ const {sources,events}=DATA.spain;
+ const items=events.filter(([date])=>date.startsWith(y)).map(([date,tags,city,title,key])=>({date,tags,city,title,url:sources[key]}));
+ for(const {s,r} of schedule(y).filter(x=>x.r.country==='ESP')){
+  items.push({date:r.date,tags:['t100','ironman'].includes(s.meta.id)?'ID':'I',city:r.city,title:raceName(r),url:raceLink(y,s,r),s});
+ }
+ items.sort((a,b)=>a.date.localeCompare(b.date));
+ hub.innerHTML='<div class="pageHead"><h2>España · '+y+'</h2>'+source('https://triatlon.org/competiciones/calendario/','Calendario FETRI')+'</div>'+
+ section('Agenda de competiciones','<div class="filters">'+choose('kind','Competición',[['','Todas'],...Object.entries(tags)])+
+ choose('monthES','Mes',[['','Todos'],...[...new Set(items.map(a=>a.date.slice(5,7)))].map(m=>[m,new Date(y+'-'+m+'-01T12:00Z').toLocaleString('es',{month:'long'})])])+
+ '<label>Sede o prueba<input type="search" id="searchES" placeholder="Ej. Águilas"></label>'+choose('periodES','Fechas',[['','Todo el año'],['next','Próximas'],['past','Anteriores']])+'</div><p class="muted" id="totalES" aria-live="polite"></p><div id="events"></div>',
+ source(sources[y],'Programa nacional'))+
+ muted('Selección de pruebas con fecha publicada. Los títulos nacionales y las carreras profesionales de una misma sede se muestran por separado. Consulta los horarios y posibles cambios en la fuente de cada cita.');
+ const draw=()=>{
+  const results=items.filter(a=>a.tags.includes(E('kind').value)&&a.date.slice(5,7).includes(E('monthES').value)&&
+    norm(a.city+' '+a.title).includes(norm(E('searchES').value))&&(!E('periodES').value||(finishDay(a)>=madrid())===(E('periodES').value==='next')));
+  E('totalES').textContent=results.length+' de '+items.length+' citas · '+y;
+  E('events').innerHTML=results.map(a=>{
+   const [day,month]=fd(a.date).split(' ');
+   const name=a.s?a.s.meta.short:a.tags.includes('P')?'Popular':a.tags.includes('L')?'Liga':a.tags.includes('N')?'FETRI':'Europa';
+   return '<a class="eventRow" href="'+attr(a.url)+'"'+(a.s?'':' target="_blank" rel="noopener"')+'><span class="day">'+day+'<small>'+month+'</small></span><span class="city">'+esc(a.city)+'<small>'+esc(a.title)+'</small></span><span class="tag '+(a.s?.meta.id||({Liga:'wtcs',FETRI:'olympic',Popular:'t100'}[name]||''))+'">'+esc(name)+'</span>'+(a.s?'›':'↗')+'</a>';
+  }).join('')||muted('No hay citas con esos filtros.');
+ };
+ hub.querySelector('.filters').oninput=draw;draw();
+}
 function calendarPage(y){
  hub.innerHTML=section('Calendario · '+y,'<div class="filters">'+choose('circuit','Circuito',[['','Todos'],...Object.entries(season()).map(([k,s])=>[k,s.meta.short])])+choose('cat','Categoría',[['','Ambas'],['men','Hombres'],['women','Mujeres']])+choose('when','Estado',[['','Todas'],['upcoming','Pendientes'],['completed','Con resultados']])+'<label>Sede<input id="city" type="search" placeholder="Buscar"></label></div><div id="events"></div>');
  const draw=()=>{
@@ -168,6 +195,16 @@ function downloadEvent(r,s){
  a.download='TriRank-'+r.id+'-'+raceday(r)+'.ics';
  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
 }
+function startPanel(y,r,g,isIM){
+ const cut=DATA.starts[r.id+':'+g];
+ if(cut?.document)return muted('Documento del organizador · '+shortDate(cut.date))+source(cut.document,'Abrir lista PRO');
+ if(!cut)return muted(r.id==='t100-mar'?'El anuncio del Tour indica hombres y el programa de la sede, mujeres. Pendiente de aclaración.':'Sin lista verificada en TriRank para esta categoría.')+source(isIM?'https://www.ironman.com/community/pro-athletes':r.source,isIM?'IRONMAN · PRO Start Lists':'Organizador');
+ const rows=cut.rows,esp=rows.filter(a=>a.noc==='ESP');
+ const prev=Date.parse(madrid())-Date.parse(cut.date)>2*86400000;
+ return muted((prev?'Última consulta guardada, puede haber cambios · ':'Consulta · ')+shortDate(cut.date)+' · '+genderName(g))+
+ source(cut.url,'World Triathlon · lista de salida')+
+ (rows.length?'<p>'+rows.length+' inscritos · '+esp.length+' de España</p><button id="filterStart">Solo España</button><div id="startGrid"></div>':muted('La lista oficial consultada no contenía inscritos. No se incluye la lista de espera.'));
+}
 function racePage(y,s,g,r){
  const v=s[g].map(a=>({a,x:resultFor(a,r)})).filter(o=>o.x).sort((a,b)=>(Number(a.x.position)||9999)-(Number(b.x.position)||9999));
  const winner=v.find(o=>Number(o.x.position)===1);
@@ -197,9 +234,20 @@ function racePage(y,s,g,r){
  '<div class="blocks">'+section('Prueba','<p>'+flag(NOC2[r.country])+' '+esc(region(r.country))+' · '+esc(fd(r.date))+' '+r.date.slice(0,4)+'</p>'+(distances?muted('Distancia estándar: '+distances):'')+source(url)+historic)+
  section('Puntuación',(r.winnerPoints?'<b>Máximo: '+pts(r.winnerPoints)+'</b>':'')+muted(s.meta.rule))+
  section(v.length?'España':'Retransmisión',v.length?muted('Representantes en este desglose: '+v.filter(o=>o.a.country==='ESP').length+'.')+'<button id="espRace">Solo España</button>':muted(showTime?'Emisión: '+showTime+' · Madrid. No equivale a la salida.':'Horario sin confirmar en TriRank.')+(isIM?source('https://www.ironman.com/proseries/how-to-watch','Dónde verla'):''))
- +'</div>'+section(v.length?'Resultados · '+genderName(g):'Lista de salida',v.length?muted('Atletas presentes en la clasificación de '+s.meta.short+'. La lista completa de la prueba puede incluir otros participantes.')+'<div id="resultsGrid"></div>':muted('Sin inscritos verificados en TriRank. Consulta la publicación del organizador.')+source(isIM?'https://www.ironman.com/community/pro-athletes':r.source||s.meta.sourceUrl,isIM?'IRONMAN · PRO Start Lists':'Organizador'))+
+ +'</div>'+section(v.length?'Resultados · '+genderName(g):'Lista de salida',v.length?muted('Atletas presentes en la clasificación de '+s.meta.short+'. La lista completa de la prueba puede incluir otros participantes.')+'<div id="resultsGrid"></div>':startPanel(y,r,g,isIM))+
  (changes.length?section('Variación entre cortes',muted('Puede incluir otros resultados publicados al mismo tiempo.')+grid(['Nombre','Antes','Después','Cambio'],changes)):'');
  if(!v.length){
+  if(E('filterStart')){
+   const entries=DATA.starts[r.id+':'+g].rows;
+   const byId=new Map(groups[y].olympic[g].map(a=>[uid(a),a]));
+   let esp=false;
+   const draw=()=>{
+    const rows=entries.filter(a=>!esp||a.noc==='ESP');
+    E('startGrid').innerHTML=rows.length?grid(['Dorsal','Triatleta','País'],rows.map(a=>[esc(a.bib||'—'),byId.has(a.id)?link(personLink(y,groups[y].olympic,g,byId.get(a.id)),esc(a.name)):esc(a.name),flag(NOC2[a.noc])+' '+esc(a.noc)])):muted('Ningún inscrito de España.');
+    E('filterStart').textContent=esp?'Ver todos':'Solo España';
+   };
+   E('filterStart').onclick=()=>{esp=!esp;draw()};draw();
+  }
   const action=document.createElement('button');action.textContent='Guardar en calendario';
   action.onclick=()=>downloadEvent(r,s);
   hub.querySelector('.switch').append(action);
@@ -270,36 +318,50 @@ function compare(y,id,g,token){
  };
  E('left').onchange=E('right').onchange=draw;draw();
 }
+const scenario={men:{},women:{},champion:''};
 function olympics(y,g,token){
- const s=groups[y].olympic,ath=s[g],relay=DATA.coverage.relay;
- const codes=[...new Set(ath.map(a=>a.country))].sort(),country=codes.includes(token)?token:'ESP';
+ const s=groups[y].olympic,ath=s[g],coverage=DATA.coverage,{relay,world}=coverage;
+ const opts=scenario[g],other=g==='men'?'women':'men';
+ const calc=h=>allocate(s,coverage,h,{...scenario[h],champion:scenario.champion});
+ const base=calc(g);
+ const codes=[...new Set([...ath.map(a=>a.country),...world[g].rows.map(a=>a.noc)])].sort(),country=codes.includes(token)?token:'ESP';
  const href=(h,c)=>'#'+y+'/la28/olympic/'+h+'/'+c;
- const officials='https://triathlon.org/news/the-olympic-qualification-pathways-to-the-la28-start-line';
  const ref=ath.find(a=>a.position===30),national=ath.filter(a=>a.country===country);
- const count=c=>ath.filter(a=>a.country===c&&a.position<=30).length;
- hub.innerHTML='<div class="pageHead"><h2>Camino a Los Ángeles 2028</h2>'+source(officials,'Criterios')+'</div>'+tabs(genders.map(h=>[href(h,country),genderName(h),h===g]))+
- section('Ranking individual · '+shortDate(s.meta.updated),choose('nation','País',codes.map(c=>[c,c+' · '+region(c)]),country)+
- muted('Solo los comités con tres atletas entre los 30 primeros pueden aspirar a una tercera plaza en esta categoría. El puesto 30 es una referencia, no un corte de clasificación individual.')+
- grid(['Triatleta','Pos. LA28','Puntos','Diferencia con el 30.º'],national.map(a=>[person(y,s,g,a),a.position,pts(a.total),ref?(a.total>ref.total?'+':'')+pts(a.total-ref.total):'—'])))+
- section('Escenario de plazas por país',muted('Ejercicio parcial, no asignación oficial. Incluye al anfitrión (EE. UU.), a Francia por Hamburgo 2026 y ocho equipos por orden de relevos, sin ajustes continentales. Después reparte 21 plazas individuales respetando el máximo de dos o tres por país. No modela elegibilidad, universalidad ni vías New Flag. La selección de personas corresponde a cada comité.')+
- choose('champion','Simular país que obtiene la plaza por el Mundial de relevos 2027',[['','Sin asignar'],...relay.rows.filter(r=>!['FRA','USA'].includes(r.noc)).map(r=>[r.noc,r.noc+' · '+region(r.noc)])])+'<div id="allocation"></div>')+
- section('Relevos mixtos · '+shortDate(relay.updated),muted('Clasificación de relevos más reciente disponible, independiente del selector anual. Seis resultados, máximo tres por periodo.')+
- grid(['Pos.','Equipo','Puntos','Pruebas'],relay.rows.map(r=>[r.rank,flag(NOC2[r.noc])+' '+esc(r.noc),pts(r.points),r.totalEvents])),source('https://triathlon.org/world-rankings/olympic/mixed-relay'));
+ const option=c=>[c,c+' · '+region(c)];
+ const unused=['unused','Sin elegible → individual'];
+ const invitation=i=>choose('invite'+i,'Invitación '+(i+1),[['','Por resolver'],unused,...[...base.index.values()].map(a=>[a.id,a.noc+' · '+a.name])],opts.invites?.[i]);
+ const controls=Object.keys(zones).map((z,i)=>choose('games'+i,'Juegos · '+z,[['',z==='Asia'?'Resultado de Aichi':'Por disputar'],unused,...codes.filter(c=>zone(c)===z&&world[g].rows.some(a=>a.noc===c)).map(option)],opts.games?.[z])).join('');
+ hub.innerHTML='<div class="pageHead"><h2>Camino a Los Ángeles 2028</h2>'+source('https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TRI-LA28-Qualification-System.pdf','Reglamento COI')+'</div>'+tabs(genders.map(h=>[href(h,country),genderName(h),h===g]))+
+ section('Simulador de plazas · '+genderName(g),muted('Proyección al cierre de los datos disponibles, no asignación oficial. Los cupos son del comité nacional, excepto las invitaciones personales. Las vías pendientes pueden alterar el resto del reparto.')+
+ '<div class="filters">'+choose('nation','País',codes.map(option),country)+
+ choose('champion','Cupo del Mundial de relevos 2027',[['','Por disputar'],...codes.filter(c=>!['FRA','USA'].includes(c)&&base.teamEligible(c)).map(option)],scenario.champion)+'</div>'+
+ '<details><summary>Simular invitaciones y Juegos continentales</summary>'+muted('Escenarios hipotéticos para esta categoría. Elige el primer país aún sin plaza. Si ya tiene cupo, la selección queda pendiente. Las opciones no acreditan el derecho a una invitación.')+
+ '<div class="filters">'+invitation(0)+invitation(1)+controls+'</div><button id="restart">Restablecer ambos escenarios</button></details><div id="allocation"></div>')+
+ section('Ranking individual · '+shortDate(s.meta.updated),muted('El puesto 30 solo es una referencia para el tercer cupo. Mundial: Top 160 a '+shortDate(world[g].updated)+', último corte disponible para ambas temporadas. Un guion indica que no consta en el corte elegible.')+
+ grid(['Triatleta','LA28','Mundial','Puntos LA28','Diferencia con el 30.º'],national.map(a=>[person(y,s,g,a),a.position,base.index.get(uid(a))?.rank||'—',pts(a.total),ref?(a.total>ref.total?'+':'')+pts(a.total-ref.total):'—'])),source('https://triathlon.org/api/rankings/'+(g==='men'?13:14),'Ranking mundial'))+
+ '<div id="quotaDetail"></div>'+
+ section('Cómo se asignan las 55 plazas por categoría',source(coverage.games[g].url,'Aichi-Nagoya · resultados')+
+ muted('2 para EE. UU. y 2 por cada Mundial de relevos (Francia en 2026 y otro comité en 2027). Si hay repetición o un país no reúne a dos hombres y dos mujeres elegibles, se pasa al siguiente del Mundial.')+
+ muted('16 por ranking de relevos: primero un equipo del Top 15 por continente sin representación y después por orden global hasta ocho equipos. Las vacantes pasan al ranking individual.')+
+ muted('21 por ranking olímpico, excluyendo a los dos primeros de cada equipo ya clasificado. Máximo dos por país o tres con tres atletas en el Top 30. Con dos hombres y dos mujeres por cualquier vía se puede competir en relevo.')+
+ muted('2 invitaciones de la Comisión Tripartita (solicitudes del 1/10/2027 al 15/01/2028). New Flag: cinco por Juegos continentales y cinco por ranking mundial, siempre para países aún sin plaza. Orden: África, América, Asia, Europa y Oceanía. Para Asia se cruzan las llegadas de Aichi-Nagoya con el Top 160 mundial.')+
+ muted('Si se cancelan los Juegos, se designa un campeonato continental. Las vacantes New Flag pasan al siguiente del mismo continente y vía; en su defecto, al ranking olímpico, como las demás renuncias. No se anticipan renuncias.')+
+ muted('Requisitos al 18/05/2028: Top 160 mundial, nacimiento hasta el 31/12/2010 y misma federación desde el 18/05/2026. Se cruzan identificador, año y país actuales; no se verifican continuidad, sanciones ni decisiones del COI. El relevo y el Top 160 usan el último corte, incluso al consultar 2026.'))+
+ section('Relevos mixtos · '+shortDate(relay.updated),grid(['Pos.','Equipo','Puntos','Pruebas','2 + 2 en el Top 160'],relay.rows.map(r=>[r.rank,flag(NOC2[r.noc])+' '+esc(r.noc),pts(r.points),r.totalEvents,base.teamEligible(r.noc)?'Sí':'No'])),source('https://triathlon.org/world-rankings/olympic/mixed-relay'));
  E('nation').onchange=()=>location.hash=href(g,E('nation').value);
  const simulate=()=>{
- const teams=new Set(['USA','FRA']);if(E('champion').value)teams.add(E('champion').value);
- relay.rows.filter(r=>!teams.has(r.noc)).slice(0,8).forEach(r=>teams.add(r.noc));
- const places=new Map([...teams].map(c=>[c,2]));
- let assigned=0,last;
- for(const a of ath){
- const c=a.country,n=places.get(c)||0;
- if(n>=(count(c)>=3?3:2))continue;
- places.set(c,n+1);last=a;if(++assigned===21)break;
- }
- const list=[...new Set([country,...places.keys()])];
- E('allocation').innerHTML='<p><b>'+esc(country)+' · '+(places.get(country)||0)+' plazas simuladas</b> · '+count(country)+' en el Top 30</p>'+
- (last?muted('Última plaza individual del escenario: puesto '+last.position+' · '+pts(last.total)+'.'):'')+
- grid(['País','Anfitrión o relevos','Individuales','Total'],list.map(c=>{const n=places.get(c)||0,r=teams.has(c)?2:0;return [flag(NOC2[c])+' '+esc(c),r,n-r,n]}));
+  scenario.champion=E('champion').value;
+  opts.invites=[0,1].map(i=>E('invite'+i).value);
+  opts.games=Object.fromEntries(Object.keys(zones).map((z,i)=>[z,E('games'+i).value]));
+  const {counts,routes,pending,cap}=calc(g),opposite=calc(other).counts;
+  const list=[...new Set([country,...Object.keys(counts).sort((a,b)=>counts[b]-counts[a]||a.localeCompare(b))])];
+  const why=c=>routes.filter(r=>r.noc===c).map(r=>r.route+(r.n===2?' ×2':'')).join(' · ');
+  E('allocation').innerHTML='<h3>'+esc(country)+' · '+(counts[country]||0)+' de '+cap(country)+' plazas posibles</h3>'+muted(why(country)||'Sin plaza en el escenario')+
+  '<p><b>'+(55-pending)+' de 55</b> proyectadas · '+pending+' pendientes</p>'+
+  grid(['País','Plazas','Relevo 2+2','Procedencia'],list.map(c=>[flag(NOC2[c])+' '+esc(c),counts[c]||0,counts[c]>=2&&opposite[c]>=2?'Sí':'—',esc(why(c)||'—')]));
+  E('quotaDetail').innerHTML=section('Desglose de las 55 plazas',muted('Los nombres muestran la referencia del cálculo, no la selección nacional. Las dos vías continentales New Flag se muestran como Juegos y Mundial.')+
+  grid(['Vía','País','Plazas','Referencia'],routes.map(r=>[esc(r.route),esc(r.noc||'Pendiente'),r.n,esc(r.detail||'—')])));
  };
- E('champion').onchange=simulate;simulate();
+ E('restart').onclick=()=>{Object.assign(scenario,{champion:'',men:{},women:{}});route()};
+ E('champion').onchange=simulate;hub.querySelectorAll('details select').forEach(el=>el.onchange=simulate);simulate();
 }

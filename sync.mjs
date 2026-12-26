@@ -33,6 +33,7 @@ for(const id of ['olympic','wtcs','t100','ironman']){
     failures.push(id);
   }
 }
+try{run('starts.mjs')}catch{failures.push('inscritos')}
 try{run('extras.mjs')}catch{failures.push('relevos/horarios')}
 run('pages.mjs');
 if(failures.length){

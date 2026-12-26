@@ -3,7 +3,7 @@ import {archive} from './history.mjs';
 import {deflateSync,crc32} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-for(const script of ['build_rankings.mjs','qa_rankings.mjs','qa_history.mjs'])execFileSync(process.execPath,[script],{stdio:'inherit'});
+for(const script of ['build_rankings.mjs','qa_rankings.mjs','qa_history.mjs','qa_hub.mjs'])execFileSync(process.execPath,[script],{stdio:'inherit'});
 archive(JSON.parse(fs.readFileSync('triathlon_2026_data.json')),true);
 fs.mkdirSync('dist',{recursive:true});
 const write=(name,data)=>fs.writeFileSync('dist/'+name,data);
