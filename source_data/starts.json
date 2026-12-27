@@ -1,36 +1,36 @@
 {
   "olympic-lan:men": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t50-lanzarote-cup/start-lists",
     "program": 680489,
     "rows": []
   },
   "olympic-lan:women": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t50-lanzarote-cup/start-lists",
     "program": 680490,
     "rows": []
   },
   "olympic-san:men": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t50-sanya-cup/start-lists",
     "program": 680539,
     "rows": []
   },
   "olympic-san:women": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t50-sanya-cup/start-lists",
     "program": 680540,
     "rows": []
   },
   "wtcs-abu:men": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t50-abu-dhabi-world-championship/start-lists",
     "program": 680496,
     "rows": []
   },
   "wtcs-abu:women": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t50-abu-dhabi-world-championship/start-lists",
     "program": 680497,
     "rows": []
@@ -132,7 +132,7 @@
     "rows": []
   },
   "t100-gco:men": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "url": "https://triathlon.org/events/2027-t100-gold-coast-world-championship/start-lists",
     "program": 681608,
     "rows": []
