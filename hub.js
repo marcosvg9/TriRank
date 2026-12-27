@@ -53,7 +53,13 @@ function theme(dark){
 }
 theme(get('dark',false));
 E('theme').onclick=()=>{const v=!document.documentElement.classList.contains('dark');theme(v);put('dark',v)};
-year.onchange=()=>{put('year',year.value);location.hash='#'+year.value+'/'+(currentPage==='ranking'?'ranking/'+state.series+'/'+state.gender:['inicio','calendario','la28','comparar','espana'].includes(currentPage)?currentPage:'inicio')};
+year.onchange=()=>{
+ put('year',year.value);
+ const page=E('clubSport')?'espana/'+E('clubSport').value+'/'+E('clubGender').value+'/'+E('clubDivision').value:
+  currentPage==='ranking'?'ranking/'+state.series+'/'+state.gender:
+  ['inicio','calendario','la28','comparar','espana'].includes(currentPage)?currentPage:'inicio';
+ location.hash='#'+year.value+'/'+page;
+};
 E('calendar').onclick=()=>location.hash='#'+year.value+'/calendario';
 els.head.onclick=e=>{const b=e.target.closest('[data-race]');if(b)location.hash=raceLink(year.value,S(),races().find(r=>r.id===b.dataset.race),state.gender)};
 els.series.forEach(b=>b.onclick=()=>location.hash=tableLink(year.value,season()[b.dataset.series],state.gender));
@@ -75,6 +81,7 @@ function route(){
  document.title='TriRank · '+(menu.find(x=>x[0]===p)?.[1]||'Triatlón')+' '+yr;
  if(ranking){refresh(true);els.shell.scrollLeft=els.shell.scrollTop=0}
  else if(p==='calendario')calendarPage(yr);
+ else if(p==='espana'&&['triatlon','duatlon'].includes(id))clubPage(yr,id,state.gender,['1','2','3'].includes(token)?token:'1');
  else if(p==='espana')spainPage(yr);
  else if(p==='carrera'&&races().some(r=>r.id===token))racePage(yr,S(),state.gender,races().find(r=>r.id===token));
  else if(p==='atleta'&&athletes().some(a=>uid(a)===token))profile(yr,S(),state.gender,athletes().find(a=>uid(a)===token));
@@ -127,6 +134,7 @@ function spainPage(y){
  }
  items.sort((a,b)=>a.date.localeCompare(b.date));
  hub.innerHTML='<div class="pageHead"><h2>España · '+y+'</h2>'+source('https://triatlon.org/competiciones/calendario/','Calendario FETRI')+'</div>'+
+ clubNav(y,false)+
  section('Agenda de competiciones','<div class="filters">'+choose('kind','Competición',[['','Todas'],...Object.entries(tags)])+
  choose('monthES','Mes',[['','Todos'],...[...new Set(items.map(a=>a.date.slice(5,7)))].map(m=>[m,new Date(y+'-'+m+'-01T12:00Z').toLocaleString('es',{month:'long'})])])+
  '<label>Sede o prueba<input type="search" id="searchES" placeholder="Ej. Águilas"></label>'+choose('periodES','Fechas',[['','Todo el año'],['next','Próximas'],['past','Anteriores']])+'</div><p class="muted" id="totalES" aria-live="polite"></p><div id="events"></div>',

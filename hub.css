@@ -96,6 +96,47 @@ footer{text-align:center;padding:20px}
 .dark .star:not([aria-pressed=true]){color:#b4c6d9}
 .switch{flex-wrap:wrap}
 .filters{margin-bottom:14px}
+.clubBar,.leagueLegend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:15px 0}
+.clubBar{justify-content:space-between}
+.clubBar strong{font-size:17px}
+.clubFind{width:min(100%,290px)}
+.leagueLegend,.preseason{font-size:12px;color:var(--sub)}
+.preseason{align-self:end;padding:13px;border-radius:8px;background:var(--wash);font-weight:bold;text-align:center}
+.leagueInfo{margin-top:14px}
+.leagueNotice{border-left:3px solid #eca41a;padding:10px 12px;background:var(--wash);line-height:1.55}
+.leagueScroll{--rankW:48px;--clubW:clamp(170px,25vw,325px);--netW:72px;max-height:68vh}
+.clubTable{width:100%;table-layout:auto;font-size:13px}
+.clubTable :is(th,td){min-width:94px;padding:6px;white-space:nowrap;font-weight:650}
+.clubTable th{font-size:12px;height:48px}
+.clubTable small{display:block;color:var(--sub);font-size:10px;font-weight:550;margin-top:3px}
+.clubTable th small{color:#b4cfdf}
+.clubTable td{background:var(--paper)}
+.clubTable :is(td,th):nth-child(-n+3){position:sticky;min-width:var(--w);max-width:var(--w);width:var(--w)}
+.clubTable td:nth-child(-n+3){z-index:2}
+.clubTable th:nth-child(-n+3){z-index:6}
+.clubTable :is(td,th):first-child{left:0;--w:var(--rankW)}
+.clubTable :is(td,th):nth-child(2){left:var(--rankW);--w:var(--clubW);text-align:left;white-space:normal;overflow-wrap:anywhere;padding-left:10px}
+.clubTable :is(td,th):nth-child(3){left:calc(var(--rankW) + var(--clubW));--w:var(--netW);border-right:2px solid #7dabb8}
+.clubTable td:nth-child(3){background:var(--wash)!important;color:var(--accent);font-size:16px;font-weight:850}
+.clubTable td.leagueEmpty,.clubTable s{color:var(--sub);font-weight:400}
+.leagueMark{border-radius:5px;font-weight:750;padding:5px 9px}
+.leagueMark.up,.clubTable .up td:first-child{color:#07624c;background:#c9f4e3}
+.leagueMark.down,.clubTable .down td:first-child{color:#962b35;background:#ffe0e4}
+.leagueMark.first,.clubTable .first td:first-child{color:#795400;background:#fff0ac}
+@media(max-width:700px){
+ .leagueScroll{--rankW:36px;--clubW:clamp(112px,36vw,162px);--netW:52px}
+ .clubTable,.clubTable th{font-size:11px}
+ .clubTable :is(td,th){padding:5px;min-width:77px}
+ .clubTable td:nth-child(3){font-size:14px}
+ .clubFind{display:flex;align-items:center;gap:8px;width:100%}
+ #hub .clubFind input{margin-top:0;min-height:36px}
+ #hub:has(.clubBar) .pageHead{margin-bottom:6px}
+ #hub:has(.clubBar) :is(.switch,.tile,.filters){margin-top:9px}
+ .clubBar,.leagueLegend{margin:8px 0}
+ .clubBar{gap:6px}.clubBar strong{font-size:14px}
+ .clubBar .muted{margin-top:1px;font-size:12px}
+ .leagueLegend{gap:6px;font-size:11px}
+}
 .dataGrid td:first-child:has(.person){min-width:145px;overflow-wrap:normal}
 .dataGrid td:first-child .person{overflow-wrap:normal}
 .dataGrid td:first-child:has(.person),.dataGrid td:first-child:has(a){line-height:1.45}

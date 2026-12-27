@@ -19,6 +19,14 @@ for(const [y,series] of [['2026',DATA.series],['2027',DATA.next]])for(const [id,
   notices.unshift(y+' · '+s.meta.short+' · '+(g==='men'?'Hombres':'Mujeres')+' · '+shortDate(s.meta.updated)+moves.map(a=>' · '+a.name+' #'+a.position).join(''));
  }
 }
+for(const [key,league] of Object.entries(DATA.leagues['2027'])){
+ const [sport,g,div]=key.split(':'),k='liga2027:'+key;
+ const signature=JSON.stringify(league.rows.map(a=>[a.code,a.points,a.cuts,a.ranks]));
+ snapshot[k]=signature;
+ if(Object.keys(previous).length&&previous[k]!==signature){
+  notices.unshift('Liga de '+(sport==='triatlon'?'triatlón':'duatlón')+' 2027 · '+div+'ª '+(g==='men'?'masculina':'femenina')+' · J'+league.rounds+' · '+shortDate(league.updated));
+ }
+}
 for(const [key,cut] of Object.entries(DATA.starts)){
  const [race,g]=key.split(':'),k='start:'+key;
  const r=Object.values(DATA.next).flatMap(s=>s.races).find(a=>a.id===race);
@@ -109,7 +117,7 @@ E('stars').onclick=()=>{
  }).join(''));
 };
 E('alerts').onclick=()=>{
- openPanel('Avisos','<p>Al volver a abrir TriRank con conexión, se comparan las clasificaciones y listas de salida con tu última visita. ▲ y ▼ indican puestos ganados y perdidos desde el corte anterior guardado en TriRank. No se envían avisos en segundo plano.</p>'+(notices.length?notices.map(n=>'<p>'+esc(n)+'</p>').join(''):'<p>No hay cambios nuevos.</p>')+'<button id="clearAlerts">Marcar como leídos</button> <button id="reload">Recargar web</button>');
+ openPanel('Avisos','<p>Al volver a abrir TriRank con conexión, se comparan las clasificaciones, ligas de clubes y listas de salida con tu última visita. ▲ y ▼ indican puestos ganados y perdidos desde el corte anterior guardado en TriRank. No se envían avisos en segundo plano.</p>'+(notices.length?notices.map(n=>'<p>'+esc(n)+'</p>').join(''):'<p>No hay cambios nuevos.</p>')+'<button id="clearAlerts">Marcar como leídos</button> <button id="reload">Recargar web</button>');
  E('clearAlerts').onclick=()=>{notices.length=0;put('alerts',[]);E('alerts').textContent='Avisos';E('modal').close()};
  E('reload').onclick=()=>location.reload();
 };

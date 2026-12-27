@@ -168,6 +168,8 @@ DATA.history=archive(DATA);
 DATA.coverage=read('source_data/coverage.json');
 DATA.starts=read('source_data/starts.json');
 DATA.spain=read('source_data/spain.json');
+DATA.leagues={2026:read('source_data/leagues_2026.json'),2027:read('source_data/leagues_2027.json')};
+DATA.clubRosters=read('source_data/club_rosters_2027.json');
 const html = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TriRank · T50 · WTCS · LA28 · IRONMAN · T100</title>
@@ -209,6 +211,8 @@ els.series.forEach(b=>b.onclick=()=>{state.series=b.dataset.series;refresh(true)
 function audit(){const checks=[];for(const [id,s] of Object.entries(DATA.series))for(const g of ['men','women']){const a=s[g];checks.push(a.length===s.meta[g+'Count'],a.length>0,a.every(x=>Number.isFinite(x.total)&&x.name&&x.country),a.every((x,i)=>i===0||x.officialPositionAnomaly||x.position>=a[i-1].position));const bad=a.filter(x=>!x.officialDiscrepancy&&Math.abs(x.results.filter(r=>r.counted).reduce((n,r)=>n+(Number(r.points)||0),0)-x.total)>.011);checks.push(bad.length===0)}const ok=checks.every(Boolean);els.qa.textContent=(ok?'● '+checks.length+' comprobaciones OK':'▲ Revisar auditoría');els.qa.classList.toggle('bad',!ok);window.TRI_RANKINGS.lastAudit={ok,checks};return ok}
 ${fs.readFileSync(new URL('features.js',ROOT),'utf8')}
 ${fs.readFileSync(new URL('allocation.mjs',ROOT),'utf8').replace(/^export /gm,'')}
+${fs.readFileSync(new URL('club-model.mjs',ROOT),'utf8').replace(/^export /gm,'')}
+${fs.readFileSync(new URL('club-view.js',ROOT),'utf8')}
 ${fs.readFileSync(new URL('hub.js',ROOT),'utf8')}
 window.TRI_RANKINGS={data:DATA,state,setSeries:id=>{state.series=id;refresh(true)},setGender:g=>{state.gender=g;refresh(true)}};route();})();
 </script></body></html>`;
