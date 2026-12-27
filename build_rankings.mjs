@@ -168,6 +168,7 @@ DATA.history=archive(DATA);
 DATA.coverage=read('source_data/coverage.json');
 DATA.starts=read('source_data/starts.json');
 DATA.spain=read('source_data/spain.json');
+DATA.spain.guides=read('source_data/race_guides.json');
 DATA.leagues={2026:read('source_data/leagues_2026.json'),2027:read('source_data/leagues_2027.json')};
 DATA.clubRosters=read('source_data/club_rosters_2027.json');
 const html = `<!doctype html>
@@ -213,6 +214,7 @@ ${fs.readFileSync(new URL('features.js',ROOT),'utf8')}
 ${fs.readFileSync(new URL('allocation.mjs',ROOT),'utf8').replace(/^export /gm,'')}
 ${fs.readFileSync(new URL('club-model.mjs',ROOT),'utf8').replace(/^export /gm,'')}
 ${fs.readFileSync(new URL('club-view.js',ROOT),'utf8')}
+${fs.readFileSync(new URL('race-guide.mjs',ROOT),'utf8').replace(/^export /gm,'')}
 ${fs.readFileSync(new URL('hub.js',ROOT),'utf8')}
 window.TRI_RANKINGS={data:DATA,state,setSeries:id=>{state.series=id;refresh(true)},setGender:g=>{state.gender=g;refresh(true)}};route();})();
 </script></body></html>`;

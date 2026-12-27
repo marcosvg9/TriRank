@@ -2,6 +2,14 @@
 
 [Web pública](https://marcosvg9.github.io/TriRank/) · [Actualizaciones](https://github.com/marcosvg9/TriRank/actions)
 
+## Buscador de carreras · 27/12/2026
+
+En [España → Media y larga](https://marcosvg9.github.io/TriRank/#2027/espana/distancia) pulsa una cita para abrir su ficha. Los filtros indican qué información se ha comprobado: 29 fichas, 12 con distancias, 10 con tramos de precio, 3 con desnivel de bici y 3 con aforo. Las pruebas nacionales y profesionales que comparten sede siguen teniendo su propia entrada.
+
+- Las fuentes de cada ficha se enlazan dentro de ella. Entre ellas: [100x100 Half](https://100x100half.com/es/empuriabrava), [Half Madrid](https://halfmadrid.com/index.php/inicio/informacion/), [ICAN](https://www.icantriathlon.com/informacion/), [FCTRI](https://www.triatlo.org/competicions/informacio/?idcompeticio=270610), [IRONMAN](https://www.ironman.com/races/im-vitoria) y [T100](https://t100triathlon.com/marbella/participate/).
+- En `source_data/race_guides.json` la clave es `AAAA-MM-DD:identificador` (primer día y clave del calendario español o ID del circuito). Cada ficha tiene fecha de revisión `checked`, fuente `source` y, si procede, enlaces de tarifas e inscripción. `courses` separa las modalidades: `km` en orden natación, bici y carrera, `bikeUp` en metros y `fees` como pares [última fecha incluida, euros]. Un final nulo significa «hasta cierre», no una garantía de plaza.
+- La revisión de fuentes es editorial. `race-guide.mjs` selecciona automáticamente el tramo por fecha de Madrid, sin consultar inventario. `capacity` es el cupo total; `soldOut` requiere anuncio explícito de agotamiento general. No se restan inscritos al aforo. Para actualizar una ficha, contrasta la edición y la modalidad, edita los campos y la fecha de revisión, y ejecuta `node pages.mjs`. Las pruebas verifican las claves, fuentes, segmentos y cambios de tarifa. La guía queda integrada en el HTML, también sin conexión.
+
 ## Fichas y agenda española · 27/12/2026
 
 Cada nombre en las ligas abre una [ficha de club](https://marcosvg9.github.io/TriRank/#2026/espana/club/EUS045). Se cruzan las tablas por código FETRI y se conservan los cortes de cada equipo, sin sumar disciplinas ni categorías. La única equivalencia manual es Cornellà (CAT047 en la lista provisional masculina y CAT027 en resultados). El gráfico representa el puesto general. Si aún no hay resultados para 2027, se muestra el dorsal provisional y, cuando existe, el histórico de 2026 etiquetado por separado.

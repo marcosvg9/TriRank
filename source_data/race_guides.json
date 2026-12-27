@@ -1,0 +1,322 @@
+{
+  "2027-02-14:2027": {
+    "checked": "2026-12-27",
+    "source": "https://competicion.triatlon.org/es/campeonato-de-espana-de-duatlon-de-media-distancia-almazan-2027",
+    "note": "Apertura anunciada para el 12 de enero de 2027 a las 12:00. Duatlón: dos segmentos de carrera a pie y uno de ciclismo."
+  },
+  "2027-04-10:cat270150": {
+    "checked": "2026-12-27",
+    "source": "https://tritour.cat/es/deltebre/",
+    "register": "https://inscripcion.wefeelevents.com/ca/esdeveniment/tritour-deltebre-2027",
+    "note": "Licencia de un día para no federados: 9 € adicionales.",
+    "courses": [
+      {
+        "name": "Half individual",
+        "fees": [
+          ["2026-12-30", 219],
+          ["2027-04-08", 229]
+        ]
+      }
+    ]
+  },
+  "2027-04-17:t100-gca": {
+    "checked": "2026-12-27",
+    "source": "https://challenge-grancanaria.com/",
+    "prices": "https://challenge-grancanaria.com/carrera/precios/",
+    "register": "https://www.active.com/mogan/running/distance-running/anfi-challenge-mog-n-gran-canaria-2027",
+    "note": "Grupos de edad el sábado 17 de abril. Profesionales el domingo 18.",
+    "courses": [
+      {
+        "name": "T100",
+        "km": [2, 80, 18],
+        "fees": [
+          ["2026-12-30", 239],
+          ["2027-03-15", 259],
+          ["2027-03-30", 270]
+        ]
+      }
+    ]
+  },
+  "2027-04-18:ironman-val": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im703-valencia",
+    "soldOut": true,
+    "note": "Inscripción general agotada según IRONMAN. Consulta si existen otras vías de acceso."
+  },
+  "2027-04-25:ftcv": {
+    "checked": "2026-12-27",
+    "source": "https://infinitri.es/infinitri-113-peniscola-sold-out-2027/",
+    "soldOut": true,
+    "note": "Infinitri confirma que no habrá lista de espera."
+  },
+  "2027-05-02:sev27": {
+    "checked": "2026-12-27",
+    "source": "https://inscripciones.triatlonandalucia.org/es/xiv-half-triatlon-de-sevilla",
+    "register": "https://inscripciones.triatlonandalucia.org/es/xiv-half-triatlon-de-sevilla/registration",
+    "note": "Cierre previsto el 26 de abril de 2027 a las 23:59. Salida a las 08:00 en el CAR de Remo y Piragüismo."
+  },
+  "2027-05-08:im703-mallorca": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im703-mallorca",
+    "soldOut": true,
+    "note": "Inscripción general agotada según IRONMAN. Consulta si existen otras vías de acceso."
+  },
+  "2027-05-08:t100-sal": {
+    "checked": "2026-12-27",
+    "source": "https://challenge-salou.com/",
+    "prices": "https://challenge-salou.com/informacion-de-carrera/precios-2027/",
+    "note": "T100 individual el 9 de mayo. El último tramo se aplica en abril y mayo hasta el cierre.",
+    "courses": [
+      {
+        "name": "T100",
+        "km": [2, 80, 18],
+        "fees": [
+          ["2026-12-31", 269],
+          ["2027-03-31", 279],
+          [null, 299]
+        ]
+      }
+    ]
+  },
+  "2027-05-15:ironman-lan": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im-lanzarote",
+    "note": "Consulta las modalidades de inscripción con el organizador. El calendario de la Pro Series corresponde a la prueba profesional."
+  },
+  "2027-05-16:popular": {
+    "checked": "2026-12-27",
+    "source": "https://100x100half.com/es/empuriabrava",
+    "register": "https://100x100half.com/es/inscripciones/empuriabrava",
+    "note": "Impuestos incluidos. Gastos de gestión aparte.",
+    "courses": [
+      {
+        "name": "Half",
+        "km": [1.9, 90, 21],
+        "bikeUp": 276,
+        "fees": [
+          ["2027-01-17", 195.75],
+          ["2027-04-25", 234.75],
+          [null, 274.75]
+        ]
+      }
+    ]
+  },
+  "2027-05-29:ftcv": {
+    "checked": "2026-12-27",
+    "source": "https://mediterraneanepic.com/mediterranean-epic-triathlon-inscripciones/",
+    "register": "https://www.rockthesport.com/es/evento/scott-mediterranean-epic-triathlon-2027",
+    "note": "Cierre previsto el 19 de mayo a las 23:59. Licencia de un día: 13 € (Half) o 15 € (Full). Los recorridos de 2026 son orientativos para 2027.",
+    "courses": [
+      {
+        "name": "Half",
+        "fees": [
+          ["2027-01-31", 199],
+          ["2027-04-30", 229],
+          ["2027-05-19", 249]
+        ]
+      },
+      {
+        "name": "Full",
+        "fees": [
+          ["2027-01-31", 349],
+          ["2027-04-30", 399],
+          ["2027-05-19", 449]
+        ]
+      }
+    ]
+  },
+  "2027-05-29:pam27": {
+    "checked": "2026-12-27",
+    "source": "https://competicion.triatlon.org/es/campeonato-de-europa-de-triatlon-md-aquabike-md-y-acuatlon-pamplona-2027",
+    "note": "Inscripción FETRI para el Europeo. El portal incluye otras modalidades del mismo fin de semana. Cierre anunciado: 30 de abril de 2027 a las 14:00."
+  },
+  "2027-06-06:popular": {
+    "checked": "2026-12-27",
+    "source": "https://100x100half.com/es/vendrell",
+    "register": "https://100x100half.com/es/inscripciones/vendrell",
+    "note": "Impuestos incluidos. Gastos de gestión aparte.",
+    "courses": [
+      {
+        "name": "Half",
+        "km": [1.9, 80, 21],
+        "bikeUp": 648,
+        "fees": [
+          ["2027-01-31", 195.75],
+          ["2027-05-16", 234.75],
+          [null, 274.75]
+        ]
+      }
+    ]
+  },
+  "2027-06-12:zar27": {
+    "checked": "2026-12-27",
+    "source": "https://inscripciones.triatloi.org/es/evento/tradeinn-zarauzko-triatloia-2027-aurre-izenematea",
+    "note": "La preinscripción para el sorteo de dorsales terminó el 25 de octubre de 2026. Esto no confirma que se hayan agotado las plazas."
+  },
+  "2027-07-03:rio27": {
+    "checked": "2026-12-27",
+    "source": "https://www.triatlonclm.org/competicion/iii-triatlon-md-y-sprint-rio-mundo-riopar",
+    "note": "Hora publicada por la federación: 10:00. El programa incluye también un sprint. Confirma la salida de media distancia antes de viajar."
+  },
+  "2027-07-11:im-vitoria": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im-vitoria",
+    "soldOut": true,
+    "note": "Inscripción general agotada según IRONMAN. Consulta si existen otras vías de acceso."
+  },
+  "2027-07-11:im703-vitoria": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im703-vitoria",
+    "soldOut": true,
+    "note": "Inscripción general agotada según IRONMAN. Consulta si existen otras vías de acceso."
+  },
+  "2027-08-08:med27": {
+    "checked": "2026-12-27",
+    "source": "https://www.triatloncastillayleon.com/evento/triatlon-media-distancia-desafio-canal-de-castilla-y-aquabike-%C2%B7-medina-de-rioseco-valladolid/",
+    "note": "Alquiler de chip para federados de fuera de Castilla y León: 6 €. Consulta la tarifa sin licencia en la federación.",
+    "courses": [
+      {
+        "name": "Media · federados",
+        "fees": [
+          ["2027-03-31", 82],
+          ["2027-07-12", 110],
+          ["2027-08-01", 143]
+        ]
+      }
+    ]
+  },
+  "2027-09-18:t100-mar": {
+    "checked": "2026-12-27",
+    "source": "https://t100triathlon.com/marbella/participate/",
+    "note": "Recorrido de montaña en bicicleta y carrera a pie junto al mar. Consulta el programa para confirmar el horario de tu salida.",
+    "courses": [
+      {
+        "name": "T100",
+        "km": [2, 80, 18]
+      }
+    ]
+  },
+  "2027-09-19:2027": {
+    "checked": "2026-12-27",
+    "source": "https://t100triathlon.com/marbella/participate/",
+    "note": "Para el título nacional de grupos de edad el organizador exige licencia FETRI y pasaporte español. Las distancias indicadas son las de triatlón, no las del aquabike.",
+    "courses": [
+      {
+        "name": "Triatlón · grupos de edad",
+        "km": [2, 80, 18]
+      }
+    ]
+  },
+  "2027-10-03:im-barcelona": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im-barcelona",
+    "soldOut": true,
+    "note": "Inscripción general agotada según IRONMAN. Consulta si existen otras vías de acceso."
+  },
+  "2027-10-03:mad27": {
+    "checked": "2026-12-27",
+    "source": "https://halfmadrid.com/index.php/inicio/informacion/",
+    "register": "https://halfmadrid.com/index.php/inicio/inscripciones/",
+    "note": "Tarifa sin licencia federativa: 175 €. Ciclismo a una vuelta y sin drafting.",
+    "courses": [
+      {
+        "name": "Half · federados",
+        "km": [1.85, 83, 18.6],
+        "fees": [
+          [null, 165]
+        ]
+      }
+    ]
+  },
+  "2027-10-03:popular": {
+    "checked": "2026-12-27",
+    "source": "https://100x100half.com/es/platja-daro",
+    "register": "https://100x100half.com/es/inscripciones/platja-daro",
+    "note": "Impuestos incluidos. Gastos de gestión aparte.",
+    "courses": [
+      {
+        "name": "Half",
+        "km": [1.9, 88, 21],
+        "bikeUp": 1160,
+        "fees": [
+          ["2027-07-18", 195.75],
+          ["2027-09-12", 234.75],
+          [null, 274.75]
+        ]
+      }
+    ]
+  },
+  "2027-10-16:cat270600": {
+    "checked": "2026-12-27",
+    "source": "https://www.triatlo.org/competicions/informacio/?idcompeticio=cat270600",
+    "capacity": 200,
+    "note": "La federación indica que hay que inscribirse antes del 1 de octubre de 2027.",
+    "courses": [
+      {
+        "name": "Llarga",
+        "km": [3.8, 180, 42]
+      }
+    ]
+  },
+  "2027-10-16:cat270610": {
+    "checked": "2026-12-27",
+    "source": "https://www.triatlo.org/competicions/informacio/?idcompeticio=cat270610",
+    "capacity": 200,
+    "note": "La federación indica que hay que inscribirse antes del 1 de octubre de 2027.",
+    "courses": [
+      {
+        "name": "Mitja",
+        "km": [1.9, 90, 20]
+      }
+    ]
+  },
+  "2027-10-16:ftcv": {
+    "checked": "2026-12-27",
+    "source": "https://www.icantriathlon.com/informacion/",
+    "register": "https://www.rockthesport.com/es/evento/ican-triathlon-2027",
+    "capacity": 1500,
+    "note": "Cupo compartido con aquabike. Licencia de un día: 13 € (Half) o 21 € (Full). Alquiler de chip: 3 €, excepto federados TRICV con chip propio.",
+    "courses": [
+      {
+        "name": "Half",
+        "km": [1.9, 81.8, 21.25],
+        "fees": [
+          ["2027-02-25", 199],
+          ["2027-07-29", 229],
+          ["2027-09-16", 249]
+        ]
+      },
+      {
+        "name": "Full",
+        "km": [3.8, 182.8, 42.25],
+        "fees": [
+          ["2027-02-25", 349],
+          ["2027-07-29", 429],
+          ["2027-09-16", 499]
+        ]
+      }
+    ]
+  },
+  "2027-10-16:ld": {
+    "checked": "2026-12-27",
+    "source": "https://competicion.triatlon.org/es/campeonato-de-espana-de-triatlon-larga-distancia-matalascanas-2027",
+    "note": "Cierre previsto el 27 de septiembre de 2027 a las 14:00. Salida anunciada a las 08:00."
+  },
+  "2027-10-16:t100-peg": {
+    "checked": "2026-12-27",
+    "source": "https://challenge-mallorca.com/challenge-middle-distance/",
+    "note": "El organizador anuncia la prueba T100 para el sábado 16 de octubre.",
+    "courses": [
+      {
+        "name": "T100",
+        "km": [2, 80, 18]
+      }
+    ]
+  },
+  "2027-10-31:im703-malaga": {
+    "checked": "2026-12-27",
+    "source": "https://www.ironman.com/races/im703-malaga",
+    "soldOut": true,
+    "note": "Inscripción general agotada según IRONMAN. Consulta si existen otras vías de acceso."
+  }
+}
