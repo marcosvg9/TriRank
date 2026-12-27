@@ -24,7 +24,15 @@ for(const s of [d.series.olympic,d.next.olympic])for(const g of ['men','women'])
   }
  }
 }
-for(const [date,tags,city,title,key] of spain.events){
+const cities=Object.values(spain.regions).flat();
+assert.equal(cities.length,new Set(cities).size);
+const events=new Set();
+for(const [date,tags,city,title,key,distance] of spain.events){
+ assert(cities.includes(city),'Revisar comunidad: '+city);
+ assert.equal(tags.includes('D'),['MD','LD','MD+LD'].includes(distance));
+ const id=[date,city,title].join(':');
+ assert(!events.has(id),'Evento duplicado: '+id);
+ events.add(id);
  assert(Number.isFinite(Date.parse(date.slice(0,10)))&&/^[NLDPI]+$/.test(tags)&&city&&title&&spain.sources[key].startsWith('https://'));
 }
 for(const [key,cut] of Object.entries(starts)){

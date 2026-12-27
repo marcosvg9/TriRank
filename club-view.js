@@ -1,3 +1,59 @@
+
+// El historial se lee de las mismas clasificaciones que alimentan la tabla.
+function clubTrend(history){
+ const positions=history.map(r=>r.pos).filter(Number.isInteger);
+ if(positions.length<2)return '';
+ const high=Math.min(...positions),range=Math.max(...positions)-high;
+ const x=i=>30+460*i/(history.length-1);
+ const y=rank=>range?27+54*(rank-high)/range:52;
+ const points=history.map((r,i)=>r.pos?[x(i),y(r.pos)]:null);
+ const lines=points.map((p,i)=>p&&points[i-1]?'<line x1="'+points[i-1][0]+'" y1="'+points[i-1][1]+'" x2="'+p[0]+'" y2="'+p[1]+'" />':'').join('');
+ const dots=points.map((p,i)=>p?'<g><title>J'+(i+1)+' · '+history[i].pos+'.º · '+history[i].total+' pts</title><circle cx="'+p[0]+'" cy="'+p[1]+'" r="4"/><text x="'+p[0]+'" y="'+(p[1]-10)+'">'+history[i].pos+'.º</text></g>':'').join('');
+ return '<svg class="clubTrend" viewBox="0 0 520 112" aria-hidden="true">'+lines+dots+history.map((r,i)=>'<text class="axis" x="'+x(i)+'" y="106">J'+(i+1)+'</text>').join('')+'</svg>';
+}
+function clubTeamCard(y,team,previous){
+ const {sport,gender,div,row,zone,days}=team;
+ const title=(sport==='triatlon'?'Triatlón':'Duatlón')+' · '+(gender==='men'?'Masculino':'Femenino');
+ const division=link('#'+y+'/espana/'+sport+'/'+gender+'/'+div,div+'ª División →','source');
+ const last=team.history.at(-1),end=team.history.length===days.length;
+ const labels={first:end?'Campeón':'Líder',up:y==='2026'?'Ascenso':'Zona de ascenso',down:y==='2026'?'Descenso':'Zona de descenso'};
+ const summary=last?'<strong>'+(last.pos?last.pos+'.º':'Sin puesto')+'</strong><b>'+(last.total??'—')+' pts</b>'+(zone?'<span class="leagueMark '+zone+'">'+labels[zone]+'</span>':''):
+  '<b>Dorsal provisional '+esc(row.bib)+'</b><span>J1 · '+esc(days[0][1])+' · '+days[0][2]+'</span>';
+ let body='<div class="teamResult">'+summary+'</div>';
+ const past=!last&&previous;
+ const shown=past||team;
+ if(shown.history.length){
+  const {history,official}=shown;
+  const stamp=past?'Histórico 2026 · '+shown.div+'ª División':'Temporada '+y;
+  body+='<div class="teamCaption">'+stamp+' · '+(official?'FETRI':'Cálculo TriRank')+'</div>'+clubTrend(history);
+  const items=history.map((r,i)=>['J'+(i+1)+' · '+r.label+'<small>'+esc(r.city)+' · '+r.date+'</small>',r.points??esc(r.rank||'—'),
+   ...(official?[i?r.drop:'—']:[]),r.total??'—',r.pos?r.pos+'.º':'—']);
+  body+='<div class="clubHistory">'+grid(['Jornada','Pts',...(official?['Desc.']:[]),'Neto','Pos.'],items)+'</div>';
+ }else body+=muted('Sin jornadas puntuadas en esta categoría.');
+ return section(title,body,division);
+}
+function clubProfile(y,code,from){
+ const other=y==='2027'?'2026':'2027';
+ const teams=clubTeams(DATA,y,code),others=clubTeams(DATA,other,code);
+ const any=teams[0]||others[0];
+ if(!any){hub.innerHTML=clubNav(y,true)+muted('No se encontró el club en las ligas registradas.');return}
+ const name=any.row.club;
+ const origin=teams.find(t=>t.key.replaceAll(':','-')===from)||teams[0];
+ const back=origin?[origin.sport,origin.gender,origin.div].join('/'):'triatlon/men/1';
+ const path='/espana/club/'+encodeURIComponent(code);
+ const title='<div class="pageHead">'+link('#'+y+'/espana/'+back,'← Volver a la liga','source')+'<button data-copy>Copiar enlace</button></div>'+
+  '<h2 class="title">'+esc(name)+'</h2>'+muted(code+' · '+teams.length+' de 4 equipos en las ligas registradas de '+y)+
+  tabs(['2026','2027'].map(yr=>['#'+yr+path,yr,yr===y]));
+ document.title=name+' · TriRank '+y;
+ const cards=teams.sort((a,b)=>Number(b===origin)-Number(a===origin)||Number(b.sport===origin.sport)-Number(a.sport===origin.sport))
+  .map(t=>clubTeamCard(y,t,others.find(a=>a.sport===t.sport&&a.gender===t.gender))).join('');
+ const missing=others.filter(t=>!teams.some(a=>a.sport===t.sport&&a.gender===t.gender));
+ const note=missing.length?muted('Solo en '+other+' en los datos disponibles: '+missing.map(t=>(t.sport==='duatlon'?'duatlón':'triatlón')+(t.gender==='men'?' masculino':' femenino')).join(', ')+'.'):'';
+ hub.innerHTML='<div id="clubProfile" data-code="'+attr(code)+'">'+title+note+
+ (cards?'<div class="clubTeams">'+cards+'</div>'+muted('La línea muestra el puesto en la general tras cada jornada. Pts: puntos de la prueba. Desc.: valor descartado en ese corte. En Tercera, TriRank calcula la general a partir de los puestos oficiales.'):'')+
+ source('https://live.triatlon.org/leagues','FETRI Live')+'</div>';
+}
+
 function clubNav(y,active){
  return tabs([['#'+y+'/espana','Agenda',!active],['#'+y+'/espana/triatlon/men/1','Ligas de clubes',active]]);
 }
@@ -66,7 +122,8 @@ function clubPage(y,sport,g,div){
     return '<td>'+(rank&&Number.isInteger(rank)?'<small>'+rank+'.º</small>':'')+(value===null?esc(rank||'—'):points)+'</td>';
    }).join('');
    const discard=n>1?(a.drop?'−'+a.drop:'0'):'—';
-   return '<tr class="'+zone+'"><td title="'+(labels[zone]||'')+'">'+esc(table?a.pos||'—':a.bib)+'</td><td>'+esc(a.club)+'<small>'+esc(a.code)+(zone?' · '+labels[zone]:'')+'</small></td><td>'+(a.total??'—')+'</td>'+cells+(table?.official&&!third?'<td>'+discard+'</td>':'')+'</tr>';
+   const profileUrl='#'+y+'/espana/club/'+encodeURIComponent(clubId(a))+'/'+[sport,g,div].join('-');
+   return '<tr class="'+zone+'"><td title="'+(labels[zone]||'')+'">'+esc(table?a.pos||'—':a.bib)+'</td><td>'+link(profileUrl,esc(a.club),'clubLink')+'<small>'+esc(a.code)+(zone?' · '+labels[zone]:'')+'</small></td><td>'+(a.total??'—')+'</td>'+cells+(table?.official&&!third?'<td>'+discard+'</td>':'')+'</tr>';
   }).join('');
   E('clubBoard').innerHTML=legend+(all.length?'<div class="gridScroll leagueScroll" tabindex="0"><table class="clubTable" aria-label="'+tournament+'"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>':'')+(all.length&&!rows.length?muted('No hay clubes con ese nombre o código.'):'')+note;
  };

@@ -6,6 +6,28 @@ export const leagueDays={
  '2026duatlon':[['Sprint','La Nucía','07/03'],['Mixto','La Nucía','07/03'],['2×2','La Nucía','08/03'],['CRE','Ciudad Real','21/03'],['Relevos','Ciudad Real','22/03'],['Clubes','Albacete','11/04'],['Parejas','Albacete','12/04']],
  '2027duatlon':[['Sprint','La Nucía','30/01'],['Mixto','La Nucía','30/01'],['2×2','La Nucía','31/01'],['CRE','Ciudad Real','27/02'],['Relevos','Ciudad Real','28/02'],['Clubes','Albacete','13/03'],['Parejas','Albacete','14/03']]
 };
+// Solo se unifica el código alternativo de Cornellà en la lista provisional.
+export function clubId(row){
+ return row.code==='CAT047'&&row.club==='CLUB TRIATLO CORNELLA'?'CAT027':row.code;
+}
+export function clubTeams(data,y,code){
+ const teams=[];
+ for(const sport of ['triatlon','duatlon'])for(const gender of ['men','women'])for(const div of ['1','2','3']){
+  const key=[sport,gender,div].join(':'),table=data.leagues[y][key];
+  const rows=table?.rows||(y==='2027'?data.clubRosters[key]:null);
+  const row=rows?.find(r=>clubId(r)===code);
+  if(!row)continue;
+  const days=leagueDays[y+sport].filter(([label])=>div!=='3'||['Clubes','Parejas'].includes(label));
+  const history=Array.from({length:table?.rounds||0},(_,i)=>{
+   const standing=clubStandings(table,i+1).find(r=>r.code===row.code);
+   const [label,city,date]=days[i];
+   return {label,city,date,points:row.points[i],rank:row.ranks?.[i],pos:standing.pos,total:standing.total,drop:standing.drop};
+  });
+  const zone=history.length?clubZone(y,key,{...row,pos:history.at(-1).pos},history.length,rows.length):'';
+  teams.push({key,sport,gender,div,row,days,history,zone,official:table?.official});
+ }
+ return teams;
+}
 export function clubStandings(table,n){
  const rows=table.rows.map(row=>{
   const [pos,total,drop]=table.official?row.cuts[n-1]:[null,row.points.slice(0,n).reduce((sum,p)=>p===null?sum:(sum??0)+p,null),0];

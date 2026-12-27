@@ -55,7 +55,9 @@ theme(get('dark',false));
 E('theme').onclick=()=>{const v=!document.documentElement.classList.contains('dark');theme(v);put('dark',v)};
 year.onchange=()=>{
  put('year',year.value);
- const page=E('clubSport')?'espana/'+E('clubSport').value+'/'+E('clubGender').value+'/'+E('clubDivision').value:
+ const page=E('clubProfile')?'espana/club/'+E('clubProfile').dataset.code:
+  E('clubSport')?'espana/'+E('clubSport').value+'/'+E('clubGender').value+'/'+E('clubDivision').value:
+  E('kind')?.value==='D'?'espana/distancia':
   currentPage==='ranking'?'ranking/'+state.series+'/'+state.gender:
   ['inicio','calendario','la28','comparar','espana'].includes(currentPage)?currentPage:'inicio';
  location.hash='#'+year.value+'/'+page;
@@ -81,8 +83,9 @@ function route(){
  document.title='TriRank · '+(menu.find(x=>x[0]===p)?.[1]||'Triatlón')+' '+yr;
  if(ranking){refresh(true);els.shell.scrollLeft=els.shell.scrollTop=0}
  else if(p==='calendario')calendarPage(yr);
+ else if(p==='espana'&&id==='club')clubProfile(yr,g,token);
  else if(p==='espana'&&['triatlon','duatlon'].includes(id))clubPage(yr,id,state.gender,['1','2','3'].includes(token)?token:'1');
- else if(p==='espana')spainPage(yr);
+ else if(p==='espana')spainPage(yr,id==='distancia');
  else if(p==='carrera'&&races().some(r=>r.id===token))racePage(yr,S(),state.gender,races().find(r=>r.id===token));
  else if(p==='atleta'&&athletes().some(a=>uid(a)===token))profile(yr,S(),state.gender,athletes().find(a=>uid(a)===token));
  else if(p==='comparar')compare(yr,id,g,token);
@@ -125,29 +128,39 @@ function home(y){
  '<div>'+section('Mis favoritos',saved||muted('Marca la estrella junto a un triatleta en la clasificación para seguirlo aquí.'))+section('Cambios de posición',changes||muted('Se mostrarán cuando haya dos cortes oficiales distintos de una clasificación.'))+'</div></div>';
 }
 const choose=(id,title,opts,value)=>'<label>'+esc(title)+'<select id="'+id+'">'+opts.map(([k,t])=>'<option value="'+attr(k)+'" '+(k===value?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label>';
-function spainPage(y){
+function spainPage(y,longDistance=false){
  const tags={N:'Nacionales FETRI',L:'Ligas de clubes',D:'Media y larga',P:'Circuitos populares',I:'Internacionales'};
- const {sources,events}=DATA.spain;
- const items=events.filter(([date])=>date.startsWith(y)).map(([date,tags,city,title,key])=>({date,tags,city,title,url:sources[key]}));
+ const {sources,events,regions}=DATA.spain;
+ const items=events.filter(([date])=>date.startsWith(y)).map(([date,tags,city,title,key,distance=''])=>({date,tags,city,title,url:sources[key],distance}));
  for(const {s,r} of schedule(y).filter(x=>x.r.country==='ESP')){
-  items.push({date:r.date,tags:['t100','ironman'].includes(s.meta.id)?'ID':'I',city:r.city,title:raceName(r),url:raceLink(y,s,r),s});
+  const distance=s.meta.id==='ironman'?(r.type==='half'?'MD':'LD'):s.meta.id==='t100'?'100':'';
+  items.push({date:r.date,tags:distance?'ID':'I',city:r.city,title:raceName(r),url:raceLink(y,s,r),s,distance});
  }
+ for(const a of items)a.area=Object.keys(regions).find(k=>regions[k].includes(a.city))||'';
+ const areas=Object.keys(regions).filter(k=>items.some(a=>a.area===k)).map(k=>[k,k]);
+ const distances={MD:'Media',LD:'Larga','MD+LD':'Media y larga','100':'100 km'};
  items.sort((a,b)=>a.date.localeCompare(b.date));
  hub.innerHTML='<div class="pageHead"><h2>España · '+y+'</h2>'+source('https://triatlon.org/competiciones/calendario/','Calendario FETRI')+'</div>'+
  clubNav(y,false)+
- section('Agenda de competiciones','<div class="filters">'+choose('kind','Competición',[['','Todas'],...Object.entries(tags)])+
+ section('Agenda de competiciones','<div class="filters agendaFilters">'+choose('kind','Competición',[['','Todas'],...Object.entries(tags)],longDistance?'D':'')+
+ choose('distanceES','Distancia',[['','Todas'],['MD','Media'],['LD','Larga'],['100','T100 · 100 km']])+
+ choose('areaES','Comunidad autónoma',[['','Todas'],...areas])+
  choose('monthES','Mes',[['','Todos'],...[...new Set(items.map(a=>a.date.slice(5,7)))].map(m=>[m,new Date(y+'-'+m+'-01T12:00Z').toLocaleString('es',{month:'long'})])])+
  '<label>Sede o prueba<input type="search" id="searchES" placeholder="Ej. Águilas"></label>'+choose('periodES','Fechas',[['','Todo el año'],['next','Próximas'],['past','Anteriores']])+'</div><p class="muted" id="totalES" aria-live="polite"></p><div id="events"></div>',
  source(sources[y],'Programa nacional'))+
- muted('Selección de pruebas con fecha publicada. Los títulos nacionales y las carreras profesionales de una misma sede se muestran por separado. Consulta los horarios y posibles cambios en la fuente de cada cita.');
+ muted('Selección de pruebas con fecha publicada. El filtro «Media y larga» incluye las T100, que también puedes aislar por distancia. Los títulos nacionales y las carreras profesionales de una sede se muestran por separado. Consulta los cambios en la fuente de cada cita.');
+ E('kind').onchange=()=>history.replaceState(null,'','#'+y+'/espana'+(E('kind').value==='D'?'/distancia':''));
  const draw=()=>{
   const results=items.filter(a=>a.tags.includes(E('kind').value)&&a.date.slice(5,7).includes(E('monthES').value)&&
-    norm(a.city+' '+a.title).includes(norm(E('searchES').value))&&(!E('periodES').value||(finishDay(a)>=madrid())===(E('periodES').value==='next')));
+    (!E('distanceES').value||a.distance.split('+').includes(E('distanceES').value))&&(!E('areaES').value||a.area===E('areaES').value)&&
+    norm(a.city+' '+a.title+' '+a.area).includes(norm(E('searchES').value))&&(!E('periodES').value||(finishDay(a)>=madrid())===(E('periodES').value==='next')));
   E('totalES').textContent=results.length+' de '+items.length+' citas · '+y;
   E('events').innerHTML=results.map(a=>{
    const [day,month]=fd(a.date).split(' ');
-   const name=a.s?a.s.meta.short:a.tags.includes('P')?'Popular':a.tags.includes('L')?'Liga':a.tags.includes('N')?'FETRI':'Europa';
-   return '<a class="eventRow" href="'+attr(a.url)+'"'+(a.s?'':' target="_blank" rel="noopener"')+'><span class="day">'+day+'<small>'+month+'</small></span><span class="city">'+esc(a.city)+'<small>'+esc(a.title)+'</small></span><span class="tag '+(a.s?.meta.id||({Liga:'wtcs',FETRI:'olympic',Popular:'t100'}[name]||''))+'">'+esc(name)+'</span>'+(a.s?'›':'↗')+'</a>';
+   const name=a.s?a.s.meta.short:a.tags.includes('L')?'Liga':a.tags.includes('N')?'FETRI':a.tags.includes('I')?'Internacional':a.tags.includes('P')?'Popular':'Autonómica';
+   const badge=distances[a.distance]||name;
+   const detail=[a.title,a.area,a.s&&a.distance?name:''].filter(Boolean).join(' · ');
+   return '<a class="eventRow" href="'+attr(a.url)+'"'+(a.s?'':' target="_blank" rel="noopener" title="'+attr(new URL(a.url).hostname)+'"')+'><span class="day">'+day+'<small>'+month+'</small></span><span class="city">'+esc(a.city)+'<small>'+esc(detail)+'</small></span><span class="tag '+({MD:'wtcs',LD:'ironman','MD+LD':'t100'}[a.distance]||a.s?.meta.id||({Liga:'wtcs',FETRI:'olympic',Popular:'t100'}[name]||''))+'">'+esc(badge)+'</span>'+(a.s?'›':'↗')+'</a>';
   }).join('')||muted('No hay citas con esos filtros.');
  };
  hub.querySelector('.filters').oninput=draw;draw();

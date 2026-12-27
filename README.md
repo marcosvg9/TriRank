@@ -2,6 +2,12 @@
 
 [Web pública](https://marcosvg9.github.io/TriRank/) · [Actualizaciones](https://github.com/marcosvg9/TriRank/actions)
 
+## Fichas y agenda española · 27/12/2026
+
+Cada nombre en las ligas abre una [ficha de club](https://marcosvg9.github.io/TriRank/#2026/espana/club/EUS045). Se cruzan las tablas por código FETRI y se conservan los cortes de cada equipo, sin sumar disciplinas ni categorías. La única equivalencia manual es Cornellà (CAT047 en la lista provisional masculina y CAT027 en resultados). El gráfico representa el puesto general. Si aún no hay resultados para 2027, se muestra el dorsal provisional y, cuando existe, el histórico de 2026 etiquetado por separado.
+
+La [agenda de media y larga distancia](https://marcosvg9.github.io/TriRank/#2027/espana/distancia) combina las sedes de los circuitos internacionales con una selección editorial de calendarios autonómicos y organizadores. Entre las fuentes están [Cataluña](https://www.triatlo.org/COMPETICIONS/default.aspx?idany=2027&mod=tot&oficial=-1), [Comunidad Valenciana](https://www.triatlocv.org/calendario/) y [Madrid](https://triatlonmadrid.org/competiciones/calendario/). No se rastrean automáticamente los calendarios autonómicos. En `source_data/spain.json`, registrar cada sede en `regions` y añadir la distancia como sexto campo de las citas D: MD, LD o MD+LD. Las pruebas T100 del circuito se distinguen con 100 km. Se mantiene una cita por prueba con ambas distancias si comparten ficha de evento.
+
 ## Ligas nacionales de clubes · 27/12/2026
 
 [España → Ligas de clubes](https://marcosvg9.github.io/TriRank/#2027/espana/triatlon/men/1) incluye triatlón y duatlón, ambas categorías y las tres divisiones. El último segmento del enlace es la división. El selector anual mantiene la liga, el sexo y la división.

@@ -1,9 +1,36 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {checkUpdate,readLeague} from './clubs.mjs';
-import {clubStandings,clubZone,leagueDays} from './club-model.mjs';
+import {clubId,clubTeams,clubStandings,clubZone,leagueDays} from './club-model.mjs';
 const {leagues,clubRosters}=JSON.parse(fs.readFileSync('triathlon_2026_data.json'));
 const archive=leagues[2026];
+for(const year of ['2026','2027']){
+ const entries=year==='2026'?{}:{...clubRosters};
+ for(const [key,t] of Object.entries(leagues[year]))entries[key]=t.rows;
+ const ids=new Set(Object.values(entries).flat().map(clubId));
+ let count=0;
+ for(const id of ids){
+  const teams=clubTeams({leagues,clubRosters},year,id);
+  count+=teams.length;
+  assert.equal(teams.length,new Set(teams.map(t=>t.sport+t.gender)).size,id+' · equipo duplicado');
+  for(const team of teams){
+   assert.equal(clubId(team.row),id);
+   const table=leagues[year][team.key];
+   assert.equal(team.history.length,table?.rounds||0);
+   if(table){
+    const result=clubStandings(table,table.rounds).find(r=>r.code===team.row.code);
+    assert.equal(team.zone,clubZone(year,team.key,result,table.rounds,table.rows.length));
+   }
+   team.history.forEach((cut,i)=>{
+    assert.equal(cut.points,team.row.points[i]);
+    if(table.official)assert.deepEqual([cut.pos,cut.total,cut.drop],team.row.cuts[i]);
+    else assert.equal(cut.rank,team.row.ranks[i]);
+   });
+  }
+ }
+ assert.equal(count,Object.values(entries).flat().length);
+ console.log(year,ids.size,'fichas ·',count,'equipos');
+}
 assert.equal(Object.keys(archive).length,12);
 assert.equal(Object.keys(clubRosters).length,8);
 const champions={triatlon:{men:['EUS045',361],women:['GAL006',337]},duatlon:{men:['EUS045',360],women:['MAD013',368]}};

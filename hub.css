@@ -96,6 +96,8 @@ footer{text-align:center;padding:20px}
 .dark .star:not([aria-pressed=true]){color:#b4c6d9}
 .switch{flex-wrap:wrap}
 .filters{margin-bottom:14px}
+@media(min-width:1200px){.agendaFilters{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(min-width:760px) and (max-width:1199px){.agendaFilters{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .clubBar,.leagueLegend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:15px 0}
 .clubBar{justify-content:space-between}
 .clubBar strong{font-size:17px}
@@ -103,6 +105,28 @@ footer{text-align:center;padding:20px}
 .leagueLegend,.preseason{font-size:12px;color:var(--sub)}
 .preseason{align-self:end;padding:13px;border-radius:8px;background:var(--wash);font-weight:bold;text-align:center}
 .leagueInfo{margin-top:14px}
+.clubLink{display:block;color:var(--accent);font-weight:750}
+.clubTeams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.clubTeams>.tile{margin-top:0!important}
+.teamResult{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px}
+.teamResult strong{font-size:23px}
+.teamCaption{margin-top:16px;font-weight:650;font-size:12px;color:var(--sub)}
+.clubTrend{width:100%;display:block;margin:10px auto;max-height:140px}
+.clubTrend line{stroke:var(--accent);stroke-width:2.5}
+.clubTrend circle{fill:var(--accent)}
+.clubTrend text{fill:var(--ink);font-size:14px;font-weight:750;text-anchor:middle}
+.clubTrend .axis{fill:var(--sub);font-weight:550}
+.clubHistory{margin-top:12px}
+.clubHistory small{display:block;color:var(--sub);font-weight:500;margin-top:2px}
+.clubHistory .dataGrid :is(td,th){height:36px;padding:5px 10px}
+.clubHistory td:last-child{font-weight:800;color:var(--accent)}
+.clubHistory td:first-child{font-weight:650}
+@media(max-width:900px){.clubTeams{grid-template-columns:1fr}}
+@media(max-width:580px){
+ .clubHistory .dataGrid :is(td,th){padding:4px;font-size:11px}
+ .clubTrend text{font-size:18px}
+ #clubProfile .tileHead h2{font-size:17px}
+}
 .leagueNotice{border-left:3px solid #eca41a;padding:10px 12px;background:var(--wash);line-height:1.55}
 .leagueScroll{--rankW:48px;--clubW:clamp(170px,25vw,325px);--netW:72px;max-height:68vh}
 .clubTable{width:100%;table-layout:auto;font-size:13px}
